@@ -1,6 +1,6 @@
 # Welcome to the Visage Wiki
 
-**Visage** allows players and GMs to instantly switch a token's appearance, disposition, and Dynamic Token Ring configuration on the fly.
+**Visage** allows players and GMs to instantly switch a token's appearance, disposition, Dynamic Token Ring configuration and size/image scale on the fly.
 
 Owners can configure and **store multiple alternate forms** (Visages) for any Actor — which are saved persistently and available to all its linked tokens across all scenes.
 
