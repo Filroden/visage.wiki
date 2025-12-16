@@ -18,8 +18,8 @@ Everything you need to know to use the module as a Player or GM.
 
 ### ⚙️ [[API Reference]]
 Technical documentation for macro writers, system developers, and power users.
-* **[Methods](https://github.com/Filroden/visage/wiki/API-Reference#api-methods)**: Detailed breakdown of `setVisage`, `getForms`, and more.
-* **[Examples](https://github.com/Filroden/visage/wiki/API-Reference#1-setvisage)**: Code snippets for switching appearances programmatically.
+* **Methods**: Detailed breakdown of `setVisage`, `getForms`, and more.
+* **Examples**: Code snippets for switching appearances programmatically.
 
 ## Key Features
 
