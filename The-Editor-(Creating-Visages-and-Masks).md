@@ -50,7 +50,7 @@ Visage supports standard wildcard matching to randomise appearances. If you poin
 
 * **Pattern:** Use `*` to match any string of characters and `?` to match any single character.
 * **Example:** `tokens/wolves/wolf_*.png`
-* **Result:** Randomly selects `wolf_01.png`, `wolf_black.png`, `wolf_alpha.png`, etc. but not "Werewolf_01.png".
+* **Result:** Randomly selects `wolf_01.png`, `wolf_black.png`, `wolf_alpha.png`, etc. but not `Werewolf_01.png`.
 
 ### Video Tokens
 
