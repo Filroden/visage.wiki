@@ -69,6 +69,8 @@ Build and preview your token's appearance before saving it.
 
 ![Mask Editor](https://github.com/Filroden/visage/blob/main/images/v2/mask_editor.png?raw=true)
 
+![Live Previews](https://github.com/Filroden/visage/blob/main/images/v2/visage_animated_preview.gif?raw=true)
+
 ### Non-Destructive Editing
 
 The module protects your data. If you open the core Token Configuration window while a Visage or Mask is active, the module intercepts the window to show you the **Original Token Data**. This prevents you from accidentally overwriting your original token's settings.
