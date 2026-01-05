@@ -1,5 +1,3 @@
-# The Visage Selector HUD
-
 The **Selector HUD** is your primary tool for controlling token appearance during gameplay. It is designed to be lightweight and fast, allowing you to swap forms or remove effects without opening a configuration window and changing settings each time.
 
 To access the Visage Selector HUD, right-click any token you own on the canvas to open the standard Foundry Token HUD, then click the **Visage Icon**.
