@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will walk you through installing Visage and creating your first transformation. By the end of this page, you will have created a specific look for a character (a **Visage**) and a generic effect for the world (a **Mask**).
 
 ## 1. Installation & Activation
