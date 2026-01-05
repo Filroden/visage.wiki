@@ -52,9 +52,7 @@ Visage features a safety net for your data:
    * **Restore:** Click the **Restore** icon to move the item back to your active library.
    * **Destroy:** Click the **Ban/Destroy** icon to permanently delete the data. *Warning: This cannot be undone.*
 
-
-
-## 4. Applying Masks (Global Library Only)
+## 4. Applying Masks (Library)
 
 The **Mask Library** (Blue) offers unique ways to apply effects to tokens quickly:
 
@@ -64,13 +62,13 @@ You can drag a card directly from the Library window and drop it onto any token 
 
 ### Multi-Select Application
 
-1. Select one or more tokens on the canvas using the robust selection tools.
+1. Select one or more tokens on the canvas using the Foundry's normal selection tools.
 2. Click the **Apply** (Tick) button on a card in the Library.
 3. The effect is applied to **all selected tokens** simultaneously.
 
-## 5. Swapping Identities (Local Gallery Only)
+## 5. Swapping Visages (Gallery)
 
-In the **Visage Gallery** (Gold), clicking the **Play/Activate** button on a card performs an **Identity Swap**.
+In the **Visage Gallery** (Gold), clicking the **Play/Activate** button on a card performs an **Identity Swap**, just like selecting it in the Visage Selector HUD.
 
 * It replaces the token's base appearance with the selected form.
 * It **preserves** any Global Masks currently active on the token (e.g., if you are "Invisible" and swap from Human to Wolf, you become an "Invisible Wolf").
