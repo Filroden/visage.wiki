@@ -5,7 +5,6 @@
 * [[The Visage Gallery & Mask Library]]
 * [[The Editor (Creating Visages and Masks)]]
 * [[Advanced Features]]
-* [[Troubleshooting & FAQ]]
 
 ## Links
 * [Main Repository](https://github.com/Filroden/visage)
