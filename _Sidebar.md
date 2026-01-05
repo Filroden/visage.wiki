@@ -1,7 +1,6 @@
 ## Documentation
 * [[Home]]
-* [[User Guide]]
-* [[API Reference]]
+* 
 
 ## Project Links
 * [Main Repository](https://github.com/Filroden/visage)
