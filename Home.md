@@ -67,7 +67,7 @@ Build and preview your token's appearance before saving it.
 * **Video Support:** Full support for `.webm` and `.mp4` animated tokens.
 * **Wildcard Support:** Use standard "*" or "?" wildcards to find pick a random image each time you apply it (e.g., `creatures/*wolf-*.png`) to randomise the appearance every time it is applied.
 
-![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/v2/visage_selector_hud.png?raw=true)
+![Mask Editor](https://github.com/Filroden/visage/blob/main/images/v2/mask_editor.png?raw=true)
 
 ### Non-Destructive Editing
 
