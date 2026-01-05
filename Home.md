@@ -47,6 +47,8 @@ Access the token's entire Visage library directly from the Token HUD to quickly 
 * **Active Stack:** See exactly what Masks are active on the token.
 * **Quick Revert:** Strip all disguises or revert specific layers with one click.
 
+![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/v2/visage_selector_hud.png?raw=true)
+
 ### The Visage Gallery & Mask Library
 
 Manage your visual assets in a beautiful, card-based interface. The Gallery and Library have all the same UI features and are distinguished by their colour. Visages use a gold theme and Masks use a blue theme.
@@ -55,12 +57,17 @@ Manage your visual assets in a beautiful, card-based interface. The Gallery and 
 * **Mask Library:** Manage generic effects usable on any token. Includes **Drag-and-Drop** support to apply masks instantly.
 * **Search & Filter:** Find the right look by name, category, or tag.
 
+![Visage Gallery](https://github.com/Filroden/visage/blob/main/images/v2/visage_gallery.png?raw=true)
+![Mask Library](https://github.com/Filroden/visage/blob/main/images/v2/mask_library.png?raw=true)
+
 ### The Editor with Live Preview
 
 Build and preview your token's appearance before saving it.
 
 * **Video Support:** Full support for `.webm` and `.mp4` animated tokens.
 * **Wildcard Support:** Use standard "*" or "?" wildcards to find pick a random image each time you apply it (e.g., `creatures/*wolf-*.png`) to randomise the appearance every time it is applied.
+
+![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/v2/visage_selector_hud.png?raw=true)
 
 ### Non-Destructive Editing
 
