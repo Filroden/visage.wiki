@@ -1,5 +1,3 @@
-# The Visage Gallery & Mask Library
-
 These are the central management interfaces for all your visual assets. Whether you are managing the many faces of a Changeling or a library of effects, the interfaces remains consistent, intuitive, and powerful.
 
 ## 1. Two Modes, One Interface
