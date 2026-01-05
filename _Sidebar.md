@@ -7,7 +7,7 @@
 * [[Advanced Features]]
 * [[Troubleshooting & FAQ]]
 
-## Project Links
+## Links
 * [Main Repository](https://github.com/Filroden/visage)
 * [Discuss Visage](https://github.com/Filroden/visage/discussions)
 * [Suggest feature ideas](https://github.com/Filroden/visage/discussions)
