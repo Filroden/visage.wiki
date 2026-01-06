@@ -2,7 +2,7 @@ The **Selector HUD** is your primary tool for controlling token appearance durin
 
 To access the Visage Selector HUD, right-click any token you own on the canvas to open the standard Foundry Token HUD, then click the **Visage Icon**.
 
-![Token HUD showing the Visage icon](https://github.com/Filroden/visage/blob/main/images/v2/token_hud.png?raw=true)
+![Token HUD showing the Visage icon](https://github.com/Filroden/visage/blob/main/images/v2/token_HUD.png?raw=true)
 
 ## 1. The Visage Tiles and Mask Stack
 
