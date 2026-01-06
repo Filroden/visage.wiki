@@ -25,7 +25,7 @@ You can access an Actor's Visage Gallery in three ways:
 
 ![Open Visage Gallery from the Actor sheet](https://github.com/Filroden/visage/blob/main/images/v2/actor-mode-appv1.png?raw=true)
 or
-![Open Visage Gallery from the Actor sheet](https://github.com/Filroden/visage/blob/main/images/v2/actor-mode-appv2.png.png?raw=true)
+![Open Visage Gallery from the Actor sheet](https://github.com/Filroden/visage/blob/main/images/v2/actor-mode-appv2.png?raw=true)
 
 * **From the Sidebar:** Right-click an Actor in the sidebar and select **Visage**.
 
