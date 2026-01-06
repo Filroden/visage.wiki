@@ -4,7 +4,7 @@ The **Editor** is where you define the look and feel of your transformations. Wh
 
 The editor is divided into three distinct columns, allowing you to configure metadata, core appearance, and ring effects simultaneously.
 
-![The Editor interface layout](https://github.com/Filroden/visage/blob/main/images/v2/mask_editor.png.png?raw=true)
+![The Editor interface layout](https://github.com/Filroden/visage/blob/main/images/v2/mask_editor.png?raw=true)
 
 ### Column 1: Preview & Identity
 
