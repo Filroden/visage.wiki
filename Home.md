@@ -56,13 +56,14 @@ Manage your visual assets in a beautiful, card-based interface. The Gallery and 
 * **Visage Gallery:** Manage forms specific to a single Actor.
 * **Mask Library:** Manage generic effects usable on any token. Includes **Drag-and-Drop** support to apply masks instantly.
 * **Search & Filter:** Find the right look by name, category, or tag.
+* **Commit to Default (New in v2.1)**: Found a permanent new look? You can now swap a Visage to become the token's new "Default" state directly from the Gallery. Visage automatically creates a backup of the previous default appearance, so you never lose your history.
 
 ![Visage Gallery](https://github.com/Filroden/visage/blob/main/images/v2/visage_gallery.png?raw=true)
 ![Mask Library](https://github.com/Filroden/visage/blob/main/images/v2/mask_library.png?raw=true)
 
 ### The Editor with Live Preview
 
-Build and preview your token's appearance before saving it.
+**Live Visualisation:** A preview of the token is shown in the Selector HUD, Gallery, Library and in the Editor so you can see a good approximation of how your Visages and Masks will look before you save or apply them (including Dynamic Ring effects and any subject textures applied). Some effects cannot be shown (such as changes to scale or dimensions) so all previews show full information on the changes included in the Visage or Mask.
 
 * **Video Support:** Full support for `.webm` and `.mp4` animated tokens.
 * **Wildcard Support:** Use standard "*" or "?" wildcards to find pick a random image each time you apply it (e.g., `creatures/*wolf-*.png`) to randomise the appearance every time it is applied.
