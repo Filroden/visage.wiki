@@ -70,3 +70,7 @@ In the **Visage Gallery** (Gold), clicking the **Play/Activate** button on a car
 
 * It replaces the token's base appearance with the selected form.
 * It **preserves** any Global Masks currently active on the token (e.g., if you are "Invisible" and swap from Human to Wolf, you become an "Invisible Wolf").
+
+## 6. Commit Visage to Default
+
+In the **Visage Gallery** (Gold), clicking the **Swap** button on a card swaps a Visage to become the token's new "Default" state automatically creating a backup of the previous default appearance and applying the "Backup" tag for easy filtering.
