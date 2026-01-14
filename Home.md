@@ -57,6 +57,7 @@ Manage your visual assets in a beautiful, card-based interface. The Gallery and 
 * **Mask Library:** Manage generic effects usable on any token. Includes **Drag-and-Drop** support to apply masks instantly.
 * **Search & Filter:** Find the right look by name, category, or tag.
 * **Commit to Default (New in v2.1)**: Found a permanent new look? You can now swap a Visage to become the token's new "Default" state directly from the Gallery. Visage automatically creates a backup of the previous default appearance, so you never lose your history.
+* **Promote Visage to the global Mask Library (New in v2.2)**: As a GM, do you like a particular look and want to use it on other tokens? Simply "Promote" (copy) it to the Mask Library.
 
 ![Visage Gallery](https://github.com/Filroden/visage/blob/main/images/v2/visage_gallery.png?raw=true)
 ![Mask Library](https://github.com/Filroden/visage/blob/main/images/v2/mask_library.png?raw=true)
