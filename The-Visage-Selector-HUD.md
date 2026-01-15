@@ -13,11 +13,11 @@ The main area of the Visage Selector HUD displays a grid of all **Local Visages*
 Each tile is a live preview of what the token will look like if you click it.
 
 * **Default Tile:** The first tile is always the **Default** form. Clicking this returns the token to its original (or prototype) appearance (stripping the active Visage but keeping any active Masks).
-* **Live Preview:** The image shown is not just a thumbnail; it renders the actual token art, including any **Dynamic Ring** effects (Pulse, Wave, etc.) and video animations.
+* **Live Preview:** The image shown is not just a thumbnail; it renders the actual token art, including any **Dynamic Ring** effects (Pulse, Wave, etc.) and video animations. It also shows the token at the selected opacity (against a chequerboard background to help see it is active).
 
 ### Badges & Indicators
 
-To help you identify forms at a glance, tiles display "Chips" and "Badges" in their corners to indicate specific data changes.
+To help you identify forms at a glance, tiles display "Chips" and "Badges" around the border to indicate specific data changes.
 
 ![Visage Tiles showing chips and badges](https://github.com/Filroden/visage/blob/main/images/v2/visage_selector_hud_chips.png?raw=true)
 
@@ -25,6 +25,7 @@ To help you identify forms at a glance, tiles display "Chips" and "Badges" in th
 * Top border: **Scale/Dimensions:** If a form changes the token's size (e.g., `2x2`) or scale (e.g., `150%`), a small chip will appear showing the new values. If the size is standard (`1x1`, `100%`), this chip is hidden to reduce clutter.
 * Top right corner: **Active Visage** A green icon is shown in the top right corner of the Visage currently applied to the token.
 
+* Middle left border: **Rotation Lock**: If the token image has its rotation locked.
 * Centre: **Token Preview and Token Name** A preview of the token image and any Dynamic Ring will be shown, along with the token name that will be applied to the token.
 
 * Bottom left corner: **Random Image** If your image includes wildcards an icon will show in the bottom left corner. Applying this Visage again will choose a random image matching your wildcard settings.
