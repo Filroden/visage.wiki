@@ -56,6 +56,9 @@ Manage your visual assets in a beautiful, card-based interface with a detailed s
 * **Visage Gallery:** Manage forms specific to a single Actor.
 * **Mask Library:** Manage generic effects usable on any token. Includes **Drag-and-Drop** support to apply masks instantly.
 
+![Visage Gallery](https://github.com/Filroden/visage/blob/main/images/v2/visage_gallery.png?raw=true)
+![Mask Library](https://github.com/Filroden/visage/blob/main/images/v2/mask_library.png?raw=true)
+
 Available actions for each Visage or Mask (some only available when you are in the Visage Gallery or the Mask Library):
 
 * **Apply**: Apply the selected Mask or Visage to the token(s).
@@ -70,8 +73,7 @@ And within the popup menu:
 * **Import/Export Visages and Masks (New in v2.3 and v2.4)**: Export your entire Mask Library so it can be transferred to another world or export them individually. Save one or all the Visages from one token so they can be added to others. Importing will prevent duplication of existing Masks or Visages if they share the same unique ID. When importing Masks or Visages created in earlier versions of the module, it will intelligently make any changes needed to the data to bring it up to date.
 * **Delete**: Soft delete (send to Recycle Bin).
 
-![Visage Gallery](https://github.com/Filroden/visage/blob/main/images/v2/visage_gallery.png?raw=true)
-![Mask Library](https://github.com/Filroden/visage/blob/main/images/v2/mask_library.png?raw=true)
+![Popout menu with more actions](https://github.com/Filroden/visage/blob/main/images/v2/more_actions.png?raw=true)
 
 ### The Editor with Live Preview
 
