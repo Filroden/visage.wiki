@@ -51,13 +51,24 @@ Access the token's entire Visage library directly from the Token HUD to quickly 
 
 ### The Visage Gallery & Mask Library
 
-Manage your visual assets in a beautiful, card-based interface. The Gallery and Library have all the same UI features and are distinguished by their colour. Visages use a gold theme and Masks use a blue theme.
+Manage your visual assets in a beautiful, card-based interface with a detailed search where you can filter by tags, categories, or name to find the right look instantly. The Gallery and Library have all the same UI features and are distinguished by their colour. Visages use a gold theme and Masks use a blue theme.
 
 * **Visage Gallery:** Manage forms specific to a single Actor.
 * **Mask Library:** Manage generic effects usable on any token. Includes **Drag-and-Drop** support to apply masks instantly.
-* **Search & Filter:** Find the right look by name, category, or tag.
+
+Available actions for each Visage or Mask (some only available when you are in the Visage Gallery or the Mask Library):
+
+* **Apply**: Apply the selected Mask or Visage to the token(s).
+* **Edit**: Edit the Mask or Visage using the Editor.
+
+And within the popup menu:
+
+* **Duplicate (New in v2.4)**: Create a copy of an existing Mask or Visage.
 * **Commit to Default (New in v2.1)**: Found a permanent new look? You can now swap a Visage to become the token's new "Default" state directly from the Gallery. Visage automatically creates a backup of the previous default appearance, so you never lose your history.
 * **Promote Visage to the global Mask Library (New in v2.2)**: As a GM, do you like a particular look and want to use it on other tokens? Simply "Promote" (copy) it to the Mask Library.
+* **Copy Mask to the local Visage Gallery of selected token(s) (New in v2.3)**: As a GM, you can also do the reverse, and transfer a Mask to the selected token(s)'s Visage Gallery.
+* **Import/Export Visages and Masks (New in v2.3 and v2.4)**: Export your entire Mask Library so it can be transferred to another world or export them individually. Save one or all the Visages from one token so they can be added to others. Importing will prevent duplication of existing Masks or Visages if they share the same unique ID. When importing Masks or Visages created in earlier versions of the module, it will intelligently make any changes needed to the data to bring it up to date.
+* **Delete**: Soft delete (send to Recycle Bin).
 
 ![Visage Gallery](https://github.com/Filroden/visage/blob/main/images/v2/visage_gallery.png?raw=true)
 ![Mask Library](https://github.com/Filroden/visage/blob/main/images/v2/mask_library.png?raw=true)
