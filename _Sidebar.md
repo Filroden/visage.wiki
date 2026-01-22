@@ -1,9 +1,10 @@
 ## Documentation
 * [[Home]]
 * [[Getting Started]]
-* [[The Visage Selector HUD]]
-* [[The Visage Gallery & Mask Library]]
-* [[The Editor (Creating Visages and Masks)]]
+* [[The User Interface]]
+  * [[The Visage Selector HUD]]
+  * [[The Visage Library]]
+  * [[The Visage Editor]]
 * [[Advanced Features]]
 
 ## Links

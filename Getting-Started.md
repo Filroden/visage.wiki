@@ -93,13 +93,6 @@ Because this is a **Mask**, it layers on top. If you apply *"Enlarged"* to your 
 
 ## Summary
 
-* **Visage Gallery (Gold):** Where you define looks for specific characters.
-* **Mask Library (Blue):** Where you define looks and effects for everyone.
-* **Selector HUD:** Where you swap Visages and manage Masks during the game.
-
-## Next Steps
-
-Now that you understand the basics, explore the interface in more detail:
-
-* [[The Visage Selector HUD]] - Learn how to manage the "Stack" and revert layers.
-* [[The Editor (Creating Visages and Masks)]] - Learn about Wildcards, Video tokens, and Mirroring.
+* **Visage Local Library (Gold):** Where the player define looks for their own characters.
+* **Visage Global Library (Blue):** Where the GM defines looks and effects for everyone.
+* **Visage Selector HUD:** Where you swap Identities and manage Overlays during the game.

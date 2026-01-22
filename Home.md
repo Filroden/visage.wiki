@@ -1,104 +1,135 @@
 # Welcome to Visage
 
-**Visage** is the ultimate token management tool for Foundry VTT. It allows players and GMs to instantly switch a token's appearance, disposition, size, scale, orientation, and Dynamic Token Ring configuration using a dedicated HUD. It works in any game system, supporting dynamic gameplay without requiring time-consuming manual edits in the core Token Configuration window.
+**Visage** is the ultimate token appearance and visual effects manager for Foundry VTT. It allows players and GMs to instantly switch token art, layer visual effects, play attached sounds, and manage complex stacks of graphical overrides through a dedicated, unified HUD.
 
-**New in v2.0:** Visage features a **Non-Destructive Stack System**. You can layer partial overrides ("Masks") on top of identity swaps ("Visages"). For example, you can change a token's image to a *Bear* (Visage), then change its size to 2x2 (Mask) to show an "enlarge" effect. When you remove them, the token returns to its original state perfectly every time. You can also swap the Visage and any Masks will continue to apply to the new identity.
+**Why use Visage?** It solves the problem of rigid token settings. Instead of manually editing a token every time a character polymorphs, casts Invisibility, or gets Enlarged, you simply click a button. Visage creates a non-destructive "stack" of changes on top of your token—allowing you to layer a disguise over a wild shape, add a rage status effect on top of that, and then peel them away one by one to reveal the original character perfectly intact underneath. It turns complex, time-consuming administrative tasks into instant, immersive gameplay moments.
+
+## Quick Start
+
+1. **Open the HUD:** Right-click your token on the canvas to open the Token HUD, then click the **Visage Icon** (Domino Mask) to open the Selector HUD.
+2. **Create a new Identity:** Click the **Cog** (Configure) icon to open the Local Library. Click **Create New Local Layer**.
+3. **Configure:** In the Editor's header, give it a Label (e.g., "Wolf Form"), select the mode (Identity) and, on the Appearance tab, click the checkbox next to image and use the filepicker to find a good image of a wolf. Make any other changes you want. Then click "Save Local Layer".
+4. **Apply:** Click the **Play** button on the card. Your token is now a Wolf! From now on, you can quickly choose which Visage to apply from the Selector HUD.
+
+<video src="https://raw.githubusercontent.com/Filroden/visage/main/images/v3/apply_visages.mp4" 
+       controls="controls" muted="muted" autoplay="autoplay" loop="loop" playsinline="playsinline" 
+       style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
+</video>
+
+---
 
 ## Core Concepts
 
-Visage separates visual changes into two distinct types to handle complex game scenarios:
+### Identities vs. Overlays
 
-### 1. The Visage (Local Identity)
+**Visage Identity (Who you are):** Replaces the token's base image. Use this for shapeshifting, disguises, or character portraits. Only one **Identity** can be active at a time.\
+**Visage Overlay (What is happening to you):** Adds a layer *on top* of the token without removing the base image. Use this for changing dispositions, conditions (Burning, Frozen), spell effects (Spirit Guardians), or environmental markers. You can stack as many **Overlays** as you want.
 
-**"Who am I?"**
+|Feature|Identity (Base Form)| Overlay (Visual Effect)|
+|:---|:---|:---|
+|Behaviour|Swaps the base token|Stacks on top of the token|
+|Stacking|Exclusive (1 at a time)|Cumulative (Unlimited)|
+|Use Cases|Wild Shape, Disguise, Polymorph|Invisibility, Fire, Fly, Conditions|
+|Sequencer|Supported|Supported|
 
-Saved on the token's **Actor**, these represent alternate forms of a specific character. When applied, a Visage becomes the token's new "Base Identity." These are typically managed by players (for tokens they own) or by GMs for specific NPCs.
+### Global vs. Local
 
-* **Examples:** A Druid's *Wild Shape*, a Changeling's personas, a Werewolf's hybrid form, or simply a character changing their outfit.
+🔵 **Global Visages** are stored in the World and are for the GM. Global Visages are themed blue.\
+🟡 **Local Visages** are stored on the token's actor and are for players. Local Visages are themed gold.
 
-### 2. The Mask (Global Override)
-
-**"What is affecting me?"**
-
-Saved in the **World**, these create a library of potential effects for the GM to apply to any token. Masks act as layers on top of the current Visage, modifying specific fields (like the scale, the Ring Colour or just the Image) without overwriting the underlying character data.
-
-* **Examples:**
-  * **"Friendly":** Override the token's disposition to keep a BBEG's real feelings a secret.
-  * **"Hidden":** Swaps the image to a "Shadow" or "Barrel" icon and change its disposition to "secret".
-  * **"Enlarged":** Changes the token's image scale or token dimensions.
-
-### 3. The Stack
-
-Visage uses a non-destructive layering engine. You never truly "overwrite" your token's data; you simply pile layers on top of it.
-
-The composition order is always:
-
-1. **Original Token:** The default data set in the Core Token Configuration.
-2. **Active Visage:** (Optional) Swaps the base identity for a specific local form.
-3. **Active Masks:** Layers applied on top (e.g., *Invisibility*, *Rage*).
+---
 
 ## Key Features
 
-### The Selector HUD
+### 1. The Selector HUD
 
-Access the token's entire Visage library directly from the Token HUD to quickly apply new looks or manage existing masks.
+Access the token's entire Visage library directly from the Token HUD to quickly apply any Visages (Identities or Overlays). Manage any existing Overlays on that token. No more having to edit the token's settings every time you want to make a change.
 
-* **Grid Layout:** Browse all available Visages visually.
-* **Active Stack:** See exactly what Masks are active on the token.
-* **Quick Revert:** Strip all disguises or revert specific layers with one click.
+* **Grid Layout:** Quickly browse all available Visages.
+* **Active Stack:** See exactly what Overlays are active on the token.
+* **Quick Revert:** Revert the Identity to your token's default or remove Overlays with one click.
 
-![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/v2/visage_selector_hud.png?raw=true)
+  ![Visage Selector HUD](images/v3/visage_selector_hud_identities.png?raw=true)
 
-### The Visage Gallery & Mask Library
+### 2. The Global (for GMs) and Local (for players) Libraries
 
-Manage your visual assets in a beautiful, card-based interface with a detailed search where you can filter by tags, categories, or name to find the right look instantly. The Gallery and Library have all the same UI features and are distinguished by their colour. Visages use a gold theme and Masks use a blue theme.
+Manage your visual assets in a beautiful, card-based interface with a detailed search where you can filter by tags, categories, or name to find the right look instantly.
 
-* **Visage Gallery:** Manage forms specific to a single Actor.
-* **Mask Library:** Manage generic effects usable on any token. Includes **Drag-and-Drop** support to apply masks instantly.
+* **Visage Local Gallery (for players):** Accessed from the HUD, from an actor's sheet header or by right-clicking an actor in the sidebar. Manage Visages specific to that token/actor.
 
-![Visage Gallery](https://github.com/Filroden/visage/blob/main/images/v2/visage_gallery.png?raw=true)
-![Mask Library](https://github.com/Filroden/visage/blob/main/images/v2/mask_library.png?raw=true)
+  ![Visage Local Library](images/v3/visage_local_library.png?raw=true)
 
-Available actions for each Visage or Mask (some only available when you are in the Visage Gallery or the Mask Library):
+* **Visage Global Library (for GMs):** Accessed via Scene Controls. Create Identities and Overlays usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect.
+
+  ![Visage Global Library](images/v3/visage_global_library.png?raw=true)
+
+Available actions (some only available when you are in the Global or Local Library):
 
 * **Apply**: Apply the selected Mask or Visage to the token(s).
 * **Edit**: Edit the Mask or Visage using the Editor.
 
 And within the popup menu:
 
-* **Duplicate (New in v2.4)**: Create a copy of an existing Mask or Visage.
+* **Apply as [Identity/Overlay]:** Apply the Visage as an Identity (if it is setup as an Overlay) and as an Overlay (if setup as an Identity).
+* **Duplicate**: Create a copy of an existing Visage.
 * **Commit to Default (New in v2.1)**: Found a permanent new look? You can now swap a Visage to become the token's new "Default" state directly from the Gallery. Visage automatically creates a backup of the previous default appearance, so you never lose your history.
-* **Promote Visage to the global Mask Library (New in v2.2)**: As a GM, do you like a particular look and want to use it on other tokens? Simply "Promote" (copy) it to the Mask Library.
-* **Copy Mask to the local Visage Gallery of selected token(s) (New in v2.3)**: As a GM, you can also do the reverse, and transfer a Mask to the selected token(s)'s Visage Gallery.
-* **Import/Export Visages and Masks (New in v2.3 and v2.4)**: Export your entire Mask Library so it can be transferred to another world or export them individually. Save one or all the Visages from one token so they can be added to others. Importing will prevent duplication of existing Masks or Visages if they share the same unique ID. When importing Masks or Visages created in earlier versions of the module, it will intelligently make any changes needed to the data to bring it up to date.
+* **Promote to Global Library**: As a GM, do you like a particular look one of your players has made and want to use it on other tokens? Simply "Promote" (copy) it to the Global Library.
+* **Copy to Local Library of selected token(s)**: As a GM, you can also do the reverse, and transfer a Global Visage to the selected token(s)'s Local Library, giving that player the freedom to use it from their Selector HUD.
+* **Export/Import Visages**: Export your entire Library so it can be transferred to another world or export them individually. Save one or all the Visages from one token so they can be added to others. Importing will prevent duplication of existing Visages if they share the same unique ID. When importing Visages created in earlier versions of the module, it will intelligently make any changes needed to the data to bring it up to date.
+* **Make Default:** Want to permanently change the look of the token? Make the selected Visage the default settings for the token (a copy of the current default settings will be added as a new Visage).
 * **Delete**: Soft delete (send to Recycle Bin).
 
-![Popout menu with more actions](https://github.com/Filroden/visage/blob/main/images/v2/more_actions.png?raw=true)
+  ![Visage popup menu](images/v3/visage_card_more_actions.png?raw=true)
 
-### The Editor with Live Preview
+### 3. The Visual Editor
 
-**Live Visualisation:** A preview of the token is shown in the Selector HUD, Gallery, Library and in the Editor so you can see a good approximation of how your Visages and Masks will look before you save or apply them (including Dynamic Ring effects and any subject textures applied). Some effects cannot be shown (such as changes to scale or dimensions) so all previews show full information on the changes included in the Visage or Mask.
+An editor that lets you build and **preview** your token's appearance before saving it.
 
-* **Video Support:** Full support for `.webm` and `.mp4` animated tokens.
-* **Wildcard Support:** Use standard "*" or "?" wildcards to find pick a random image each time you apply it (e.g., `creatures/*wolf-*.png`) to randomise the appearance every time it is applied.
+![Visage Local Editor](images/v3/visage_local_editor.png?raw=true)
 
-![Mask Editor](https://github.com/Filroden/visage/blob/main/images/v2/mask_editor.png?raw=true)
+Key Features:
 
-![Live Previews](https://github.com/Filroden/visage/blob/main/images/v2/visage_animated_preview.gif?raw=true)
+* **Visual and Audio Effects**: Add and configure visual or audio effects to Identities and Overlays, using direct filepaths or Sequencer Database Keys. Effects can be place below or above the token.
+* **Video Support:** Use `.webm` or `.mp4` files for animated transformations.
+* **Wildcard Support:** Point a Visage to a folder (e.g., `creatures/wolves/*`) or include wildcards (`*` or `?`) within the filename. Every time you apply it, a random image that matches is chosen.
 
-### Non-Destructive Editing
+### 4. The Token Previewer: Live Visualisation
 
-The module protects your data. If you open the core Token Configuration window while a Visage or Mask is active, the module intercepts the window to show you the **Original Token Data**. This prevents you from accidentally overwriting your original token's settings.
+* **Thumbnails in the Selector HUD and Libraries** provide a quick approximation of your Visages, including Dynamic Ring effects and subject textures. Since these cards cannot display changes to scale or dimensions, they include "Chips" and "Badges" to list the specific data changes.
+* **The Editor Stage:** The Editor features a fully rendered Live Stage that also accurately displays scale, dimensions, and active effects. You can pan and zoom the viewport, and enable a grid overlay to visualise the token's exact footprint on the canvas.
 
-## Ideas for Use
+---
 
-* **Polymorph, Wild Shapes & Illusions:** One click to turn a PC into a T-Rex, a tabby cat or even a table or a tank. One click to turn them back.
-* **Disguise Self:** Create a "Guard Disguise" Visage that changes the nameplate to "Town Guard" and swaps the image, fooling players. Or create different costumes to match the occasion. Or maybe set up poses, so you can show your character in a neutral stance or with weapons drawn.
-* **Status Indicators:** Create a Mask that only changes the Dynamic Ring colour to show a status (e.g., Purple for "Charmed", Red for "Bloodied").
-* **Narrative Reveals:** Change an NPC's disposition as players interact with them, visually reflecting their changing relationship.
+## Ideas for how to use the module
+
+* **Polymorph, Wild Shapes and Illusions:** One click to turn a PC into a T-Rex, a tabby cat or even a table. One click to turn them back.
+* **Costumes and Poses:** Create Visages to show your character in normal clothes, in their Sunday best, or fully armoured and ready to face adversity. Show the character in a neutral pose or with weapons drawn.
+* **Disguise Self:** Create a "Guard Disguise" Visage. The nameplate changes to "Town Guard" and the image swaps, fooling players or NPCs.
+* **Spell Effects:** Effects like Enlarge and Shrink can easily be applied.
+* **Status Indicators:** Create a Mask that only changes the Dynamic Ring colour (e.g., Purple for "Charmed", Red for "Bloodied"). Apply it to any token to visually flag their status without changing their avatar.
+* **Narrative Reveals:** Change an NPC's disposition as players interact with them, developing long term relationships or creating new enemies. Or use it as a way to hide the true intent of that BBEG masquerading as the town mayor.
+
+---
+
+## Additional Features
+
+* **Non-Destructive Stacking:** Visage never overwrites your original token data. It builds a "Stack" of effects on top of a base state. One click reverts everything to the original Token configuration.
+* **Dynamic Token Ring Support:** Full support for Foundry V12+ Dynamic Rings. Switch ring colors and effects instantly when changing Visages.
+* **Responsive UI:** The interface is fully responsive to changes in the base font size and scales naturally for users requiring larger text.
+* **Native RTL Support:** Includes full **Right-to-Left (RTL)** support for languages like Arabic and Hebrew.
+* **Ghost Edit Protection:** Visage detects if you try to edit a token while effects are active and warns you, preventing accidental data loss.
+* **Languages:** Currently supports Arabic, Catalan, Chinese (Simplified and Traditional), Czech, Dutch, English (UK and US), Finnish, French, German, Hebrew, Hungarian, Italian, Japanese, Korean, Persian, Polish, Portuguese (Brazil and Portugal), Romanian, Russian, Spanish (Latin America and Spain), Swedish, Turkish, Ukrainian and Welsh.
+
+---
+
+## Dependencies
+
+* **[Sequencer](https://foundryvtt.com/packages/sequencer)** (Recommended): Required to use Visual and Audio effects. Visage works without it, but the Effects tab will be disabled.
+
+---
 
 ## Next Steps
 
 * Read [[Getting Started]] to install the module and create your first Visage.
 * Check [[The Visage Selector HUD]] to learn how to control tokens during gameplay.
-* Visit [[The Editor (Creating Visages and Masks)]] to learn about advanced configuration options.
+* Visit [[The Visage Editor]] to learn about advanced configuration options.
