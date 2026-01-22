@@ -16,8 +16,6 @@
        style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
 </video>
 
----
-
 ## Core Concepts
 
 ### Identities vs. Overlays
@@ -36,8 +34,6 @@
 
 🔵 **Global Visages** are stored in the World and are for the GM. Global Visages are themed blue.\
 🟡 **Local Visages** are stored on the token's actor and are for players. Local Visages are themed gold.
-
----
 
 ## Key Features
 
@@ -98,8 +94,6 @@ Key Features:
 * **Thumbnails in the Selector HUD and Libraries** provide a quick approximation of your Visages, including Dynamic Ring effects and subject textures. Since these cards cannot display changes to scale or dimensions, they include "Chips" and "Badges" to list the specific data changes.
 * **The Editor Stage:** The Editor features a fully rendered Live Stage that also accurately displays scale, dimensions, and active effects. You can pan and zoom the viewport, and enable a grid overlay to visualise the token's exact footprint on the canvas.
 
----
-
 ## Ideas for how to use the module
 
 * **Polymorph, Wild Shapes and Illusions:** One click to turn a PC into a T-Rex, a tabby cat or even a table. One click to turn them back.
@@ -108,8 +102,6 @@ Key Features:
 * **Spell Effects:** Effects like Enlarge and Shrink can easily be applied.
 * **Status Indicators:** Create a Mask that only changes the Dynamic Ring colour (e.g., Purple for "Charmed", Red for "Bloodied"). Apply it to any token to visually flag their status without changing their avatar.
 * **Narrative Reveals:** Change an NPC's disposition as players interact with them, developing long term relationships or creating new enemies. Or use it as a way to hide the true intent of that BBEG masquerading as the town mayor.
-
----
 
 ## Additional Features
 
@@ -120,16 +112,12 @@ Key Features:
 * **Ghost Edit Protection:** Visage detects if you try to edit a token while effects are active and warns you, preventing accidental data loss.
 * **Languages:** Currently supports Arabic, Catalan, Chinese (Simplified and Traditional), Czech, Dutch, English (UK and US), Finnish, French, German, Hebrew, Hungarian, Italian, Japanese, Korean, Persian, Polish, Portuguese (Brazil and Portugal), Romanian, Russian, Spanish (Latin America and Spain), Swedish, Turkish, Ukrainian and Welsh.
 
----
+## Soft Dependencies
 
-## Dependencies
+* **[Sequencer](https://foundryvtt.com/packages/sequencer)**: Sequencer is required to use visual and audio effects. Visage works without it, but the Effects tab will be disabled.
 
-* **[Sequencer](https://foundryvtt.com/packages/sequencer)** (Recommended): Required to use Visual and Audio effects. Visage works without it, but the Effects tab will be disabled.
+## Recommendations
 
----
-
-## Next Steps
-
-* Read [[Getting Started]] to install the module and create your first Visage.
-* Check [[The Visage Selector HUD]] to learn how to control tokens during gameplay.
-* Visit [[The Visage Editor]] to learn about advanced configuration options.
+* **[FA - Forgotten Adventures Nexus](https://foundryvtt.com/packages/fa-nexus)**: This module is an asset browser into the extensive library of Forgotten Adventure's topdown tokens (as well as many other things). Even more assets are available from their [Patreon](https://www.patreon.com/c/forgottenadventures/posts).
+* **[JB2A - Jules & Ben's Animated Assets](https://foundryvtt.com/packages/JB2A_DnD5e)**: This module provides a ton of visual assets already registered into the Sequencer Database and ready to use in Visage. For even more assets, consider subscribing to their [Patreon](https://www.patreon.com/c/jb2a/posts).
+* **[PSFX - Peri's Sound Effects](https://foundryvtt.com/packages/psfx)**: This is the audio equivalent to JB2A. Peri has created some amazing sound effects that all registered into the Sequencer Database. He also has a [Patreon](https://www.patreon.com/c/perisfx/posts) that gives access to more variations and it is well worth subscribing.
