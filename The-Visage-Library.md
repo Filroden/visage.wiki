@@ -50,7 +50,7 @@ Each Visage Card contains actions. The first three (apply, edit and mode) are al
 
 And within the popup menu:
 
-![Visage popup menu](images/v3/https://github.com/Filroden/visage/blob/main/images/v3/visage_card_more_actions.png?raw=true)
+![Visage popup menu](https://github.com/Filroden/visage/blob/main/images/v3/visage_card_more_actions.png?raw=true)
 
 * **Apply as {Identity/Overlay}:** Apply the Visage as an Identity (if it is setup as an Overlay) and as an Overlay (if setup as an Identity).
 * **Duplicate**: Create a copy of an existing Visage.
