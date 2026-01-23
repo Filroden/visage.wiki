@@ -45,12 +45,12 @@ You can access an token's Visage Local Library in three ways:
 
 Let’s make a simple change:
 
-1. **Reset**: By default, when you create a new Local Visage, it will use the your token's default settings. If you want to make lots of changes, you can reset the Visage by clicking "Reset Settings". For this Visage, you want to reset the settings.
+1. **Reset**: By default, when you create a new Local Visage, it will use the your token's default settings. For this tutorial, click 'Reset Settings' to make sure we start with a blank slate.
 2. **Label:** Name it something distinct, e.g., *"Wolf Form"* or *"Server Disguise"*. This is the name that will only appear in the Library.
 3. **Mode:** Make sure the mode is set to "Identity" so that this Visage is applied as a change to the base token rather than as an overlay.
 4. **Image:** On the Appearance tab to the side of the preview stage, click the checkbox next to Image and click the file picker next to the image path. Find your chosen new look.
 5. **Scale (Optional):** Change the scale to `80` (smaller) or `150` (larger) to see how the preview updates.
-6. **Click "Save Local Layer":** The power of Visage is that any setting you do not set allows that Visage to inherit the property from teh default token settings. So if you do not set name, or disposition, etc. it will just use the existing token's settings.
+6. **Click "Save Local Layer":** The power of Visage is that any setting you do not set allows that Visage to inherit the property from the default token settings. So if you do not set name, or disposition, etc. it will just use the existing token's settings.
 
    ![Wolf Form settings](images/v3/wolf_form.png?raw=true)
 
@@ -84,9 +84,9 @@ Now let’s create an effect that the GM can use on *any* token, like "Enlarge".
 3. Click the **Visage's GLobal Library** tool (the domino mask icon).
 4. Notice the window is 🔵 Blue (for Global) rather than 🟡 Gold (Local).
 
-   ![Open Mask Library from the Scene Controls](https://github.com/Filroden/visage/blob/main/images/v3/global_library_scene_control.png?raw=true)
+   ![Open Visage Global Library from the Scene Controls](https://github.com/Filroden/visage/blob/main/images/v3/global_library_scene_control.png?raw=true)
 
-### Step 2: Create the Mask
+### Step 2: Create the Overlay Visage
 
 1. Click **Create New Global Layer** button.
 2. **Label:** Name it *"Enlarge"*.
@@ -96,11 +96,15 @@ Now let’s create an effect that the GM can use on *any* token, like "Enlarge".
 
    ![Enlarge settings](images/v3/enlarge.png?raw=true)
 
-### Step 3: Applying the Mask
+### Step 3: Applying the Overlay
 
-There are two ways to apply a Mask:
+There are two ways to apply a Overlay:
 
 1. **Drag and Drop:** Drag the Visage card from the Global Library window directly onto any token on the canvas.
-2. **Selection:** Select one or more tokens, then click the **Apply** (Tick/Play) button on the card in the Mask Library.
+2. **Selection:** Select one or more tokens, then click the **Apply** (Tick/Play) button on the card in the Visage Global Library.
 
 Because this is a **Overlay**, it layers on top. If you apply *"Enlarge"* to your *"Wolf Form"*, you become an even larger wolf (see how the Wolf_form's 150% scale is preserved). If you revert the token to *"Default"*, you are still Enlarged until you remove the Overlay.
+
+## Note: Ghost Edit Protection
+
+If you try to edit your token settings normally while a Visage is active, Visage will temporarily revert the token so you edit the token's default settings, not the Visage. See [[Advanced Features]] for details.

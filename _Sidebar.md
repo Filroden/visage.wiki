@@ -1,10 +1,9 @@
 ## Documentation
 * [[Home]]
 * [[Getting Started]]
-* [[The User Interface]]
-  * [[The Visage Selector HUD]]
-  * [[The Visage Library]]
-  * [[The Visage Editor]]
+* [[The Visage Selector HUD]]
+* [[The Visage Library]]
+* [[The Visage Editor]]
 * [[Advanced Features]]
 
 ## Links

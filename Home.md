@@ -8,7 +8,7 @@
 
 1. **Open the HUD:** Right-click your token on the canvas to open the Token HUD, then click the **Visage Icon** (Domino Mask) to open the Selector HUD.
 2. **Create a new Identity:** Click the **Cog** (Configure) icon to open the Local Library. Click **Create New Local Layer**.
-3. **Configure:** In the Editor's header, give it a Label (e.g., "Wolf Form"), select the mode (Identity) and, on the Appearance tab, click the checkbox next to image and use the filepicker to find a good image of a wolf. Make any other changes you want. Then click "Save Local Layer".
+3. **Configure:** In the Editor's header, give it a Label (e.g., "Wolf Form"), select the mode (**Identity**) and, on the Appearance tab, click the checkbox next to image and use the filepicker to find a good image of a wolf. Make any other changes you want. Then click "Save Local Layer".
 4. **Apply:** Click the **Play** button on the card. Your token is now a Wolf! From now on, you can quickly choose which Visage to apply from the Selector HUD.
 
 <video src="https://raw.githubusercontent.com/Filroden/visage/main/images/v3/apply_visages.mp4" 
@@ -35,15 +35,27 @@
 🔵 **Global Visages** are stored in the World and are for the GM. Global Visages are themed blue.\
 🟡 **Local Visages** are stored on the token's actor and are for players. Local Visages are themed gold.
 
+### Partial Overrides (Inheritance)
+
+When creating a Visage, you do not need to fill in every field. Visages uses a "Transparency" system:
+
+* **If a field is left blank, the token keeps its current value.**
+  * **Example:** If you create an **Overlay** called "Bloodied" and *only* set the **Ring Colour** to Red, applying it to a token will turn its ring red but keep its original Image, Name, and Scale intact.
+  * **Example:** If you create an **Identity** called "Polymorph: Bear" and *only* set the **Image** , applying it will keep the token's original height and width.
+
+If more than one **Overlay** changes the same field, the one at the top of the stack "wins".
+
+This allows you to create versatile effects that stack on top of any token.
+
 ## Key Features
 
 ### 1. The Selector HUD
 
-Access the token's entire Visage library directly from the Token HUD to quickly apply any Visages (Identities or Overlays). Manage any existing Overlays on that token. No more having to edit the token's settings every time you want to make a change.
+Access the token's entire Visage library directly from the Token HUD to quickly apply any Visages (**Identities** or **Overlays**). Manage any existing **Overlays** on that token. No more having to edit the token's settings every time you want to make a change.
 
 * **Grid Layout:** Quickly browse all available Visages.
-* **Active Stack:** See exactly what Overlays are active on the token.
-* **Quick Revert:** Revert the Identity to your token's default or remove Overlays with one click.
+* **Active Stack:** See exactly what **Overlays** are active on the token.
+* **Quick Revert:** Revert the **Identity** to its default or remove **Overlays** with one click.
 
   ![Visage Selector HUD](images/v3/visage_selector_hud_identities.png?raw=true)
 
@@ -55,18 +67,18 @@ Manage your visual assets in a beautiful, card-based interface with a detailed s
 
   ![Visage Local Library](images/v3/visage_local_library.png?raw=true)
 
-* **Visage Global Library (for GMs):** Accessed via Scene Controls. Create Identities and Overlays usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect.
+* **Visage Global Library (for GMs):** Accessed via Scene Controls. Create **Identities** and **Overlays** usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect.
 
   ![Visage Global Library](images/v3/visage_global_library.png?raw=true)
 
 Available actions (some only available when you are in the Global or Local Library):
 
-* **Apply**: Apply the selected Mask or Visage to the token(s).
-* **Edit**: Edit the Mask or Visage using the Editor.
+* **Apply**: Apply the selected Visage to the token(s).
+* **Edit**: Edit the Visage using the Editor.
 
 And within the popup menu:
 
-* **Apply as [Identity/Overlay]:** Apply the Visage as an Identity (if it is setup as an Overlay) and as an Overlay (if setup as an Identity).
+* **Apply as [Identity/Overlay]:** Apply the Visage as an **Identity** (if it is setup as an Overlay) and as an **Overlay** (if setup as an Identity).
 * **Duplicate**: Create a copy of an existing Visage.
 * **Commit to Default (New in v2.1)**: Found a permanent new look? You can now swap a Visage to become the token's new "Default" state directly from the Gallery. Visage automatically creates a backup of the previous default appearance, so you never lose your history.
 * **Promote to Global Library**: As a GM, do you like a particular look one of your players has made and want to use it on other tokens? Simply "Promote" (copy) it to the Global Library.
@@ -100,7 +112,7 @@ Key Features:
 * **Costumes and Poses:** Create Visages to show your character in normal clothes, in their Sunday best, or fully armoured and ready to face adversity. Show the character in a neutral pose or with weapons drawn.
 * **Disguise Self:** Create a "Guard Disguise" Visage. The nameplate changes to "Town Guard" and the image swaps, fooling players or NPCs.
 * **Spell Effects:** Effects like Enlarge and Shrink can easily be applied.
-* **Status Indicators:** Create a Mask that only changes the Dynamic Ring colour (e.g., Purple for "Charmed", Red for "Bloodied"). Apply it to any token to visually flag their status without changing their avatar.
+* **Status Indicators:** Create an Overlay that only changes the Dynamic Ring colour (e.g., Purple for "Charmed", Red for "Bloodied"). Apply it to any token to visually flag their status without changing their avatar.
 * **Narrative Reveals:** Change an NPC's disposition as players interact with them, developing long term relationships or creating new enemies. Or use it as a way to hide the true intent of that BBEG masquerading as the town mayor.
 
 ## Additional Features

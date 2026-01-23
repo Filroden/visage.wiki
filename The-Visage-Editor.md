@@ -1,69 +1,111 @@
-The **Editor** is where you define the look and feel of your transformations. Whether you are creating a specific look for a character (Visage) or a generic effect for the world (Mask), the interface is unified, giving you full control over every cosmetic aspect of the token.
+The **Visage Editor** is where you define the look and feel of your transformations. Whether you are creating a specific look for a character (Identity) or a generic effect for the world (Overlay), the interface is unified, giving you full control over every cosmetic aspect of the token.
 
-## 1. The Interface Layout
+## The Interface Layout
 
 The editor is divided into three distinct columns, allowing you to configure metadata, core appearance, and ring effects simultaneously.
 
-![The Editor interface layout](https://github.com/Filroden/visage/blob/main/images/v2/mask_editor.png?raw=true)
+![The Editor interface layout](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_editor.png?raw=true)
 
-### Column 1: Preview & Identity
+## Editor Header
 
-* **Live Preview:** The top of this column displays a real-time card preview of your settings. As you adjust options (like scale, ring colour, or disposition), this card updates instantly, allowing you to visualiSe the result before saving.
-* **Label:** The display name of the Visage/Mask (e.g., "Wolf Form" or "Invisibility"). This is just to help you find it. It is not applied to the token.
-* **Category:** Use this to group items in the Gallery/Library (e.g., "Dispositions", "Outfits", "Conditions").
-* **Tags:** Add searchable keywords to help find this item later (e.g., "Beast", "Fire", "Illusion").
+The header contains information about the Visage to make it easier to find in the Visage Library.
 
-### Column 2: Appearance
+![The Visage Editor header](https://github.com/Filroden/visage/blob/main/images/v3/editor_header.png?raw=true)
 
-This section controls the standard token properties:
+You can set:
 
-* **Name Override:** Changes the text displayed on the token's nameplate. This is perfect for disguises (e.g., an NPC named "Strahd" using a visage to appear as "Vasili").
-* **Image Path:** The file path to the token artwork. This supports static images (`.png`, `.webp`), video files (`.webm`, `.mp4`), and **Wildcards** (see below).
-* **Scale:** Adjusts the visual zoom of the artwork inside the token frame. Great for creating the illusion of size.
-* **Mirroring:** Flips the image Horizontally or Vertically. Useful for facing tokens left/right.
+* **Label:** The display name of the Visage (e.g., "Wolf Form" or "Invisibility"). This is just to help you find it. It is not applied to the token.
+* **Mode:** Set whether the Visage will be applied as an **Identity** or as an **Overlay**.
+* **Category:** Use this to group items in the Library (e.g., "Dispositions", "Outfits", "Conditions"). You can enter anything here. It will show you a dropdown of existing categories and try to autocomplete as you type.
+* **Tags:** Add searchable keywords to help find this item later (e.g., "Beast", "Fire", "Illusion"). You can enter anything here. It will show you a dropdown of existing categories and try to autocomplete as you type. Pressing Enter or Tab will "complete" the current tag (it will turn into a pill) and allow you start adding another.
+
+## The Live Preview Stage
+
+* **Live Preview:** The largest area is give to a live preview stage to show an approximation of how your token will look when this Visage is applied. If no token image is selected it will show the Visage icon instead (so you can still see the effects of scale, width/height or opacity changes). The stage can pan and zoom using the mouse of the icons which appear when you hover over the area. You can also reset the stage to fill the area with the token. You can also toggle a grid to show the current size of the token (in map grid units). This allows you to get a sense of how scale, width and height are affecting the token.
+
+  ![The Visage Editor live preview stage](https://github.com/Filroden/visage/blob/main/images/v3/editor_live_preview.png?raw=true)
+
+* **Visage metadata settings:** Beneath the stage is a summary of the main appearance settings showing exactly the same detail that will appear on the Visage's card inside the Library.
+
+  ![The Visage Editor metadata settings](https://github.com/Filroden/visage/blob/main/images/v3/editor_metadata_settings.png?raw=true)
+
+## The Appearance, Dynamic Ring, and Effects Settings
+
+To the side of the live preview stage are tabs where you change the appearance of the token, any dynamic ring (or alternative subject textures) and add any visual or audio effects which can appear below or above the token.
+
+### Appearance Tab
+
+This section controls the standard token properties.
+
+![The Visage Editor appearance tab](https://github.com/Filroden/visage/blob/main/images/v3/editor_appearance.png?raw=true)
+
+You can set:
+
+* **Name Override:** Changes the text displayed on the token's nameplate. This is perfect for disguises (e.g., an NPC named "Strahd" using a Visage to appear as "Vasili").
+* **Image Path:** The file path to the token artwork. This supports static images (`.png`, `.webp`), video files (`.webm`, `.mp4`), and **Wildcards**.  See [[Advanced Features]] for details.
+* **Scale:** Adjusts the visual zoom of the artwork inside the token frame. Great for creating the illusion of size without changing the token's actual size.
+* **Opacity:** Change if the token should be semi-transparent. Great for creating ghost effects, or to indicate invisibility.
 * **Disposition:** Overrides the token's border colour:
   * **Friendly:** Green
   * **Neutral:** Yellow
   * **Hostile:** Red
   * **Secret:** Purple (Appears as owner's default to them, but has no border for others).
-* **Dimensions:** Changes the physical grid size of the token (e.g., setting Width/Height to `2` makes the token take up a 2x2 space, effectively "Enlarging" it).
+* **Width/Height:** Changes the physical grid size of the token (e.g., setting Width/Height to `2` makes the token take up a 2x2 space, effectively "Enlarging" it).
+* **Rotation Lock:** Set whether the token's image should rotate as it moves.
+* **Mirroring:** Flips the image horizontally or vertically.
 
-### Column 3: Dynamic Ring
+  **Note:** Both Rotation Locks and Mirroring have three states:
 
-This section provides full control over the Foundry Dynamic Token Ring system:
+  * **Unset/no change:** this means the token will inherit these settings from the stack or the default token.
+  * **Off/Standard:** this positively sets the token to rotate or to have the standard mirroring direction. This is useful to make sure your Visage overrides whatever is set on the token beneath it.
+  * **On/Flipped:** this positively sets the token to have no rotation or to have the flipped mirroring direction.
+
+### The Dynamic Ring Tab
+
+This tab provides full control over the Foundry Dynamic Token Ring system.
+
+![The Visage Editor dynamic ring tab](https://github.com/Filroden/visage/blob/main/images/v3/editor_dynamic_ring.png?raw=true)
+
+You can set:
 
 * **Enable Ring:** Checking this box activates the dynamic ring for this Visage.
 * **Colours:** Customise the **Ring Colour** (the glowing band) and the **Background Colour** (the fill behind the token).
-* **Subject Texture:** *Advanced Feature.* You can set a separate image for the ring subject than the main token image.
-* **Subject Scale:** Adjusts how large the token appears within the ring boundary.
+* **Subject Texture Override:** *Advanced Feature.* You can set a separate image for the ring subject than the main token image. This is a core Foundry feature which allowed you to switch images by enabling and disabling the dynamic ring. Use the Appearance Tab image setting instead. Only use this override if you specifically need the Ring Subject to differ from the Token Image."
+* **Subject Scale:** Adjusts how large the subject texture appears within the ring boundary. Again, Visage does this better via the Appearance tab.
 * **Effects:** Checkboxes to apply one or more special ring animations:
-  * **Pulse:** The ring throbs rhythmically.
-  * **Gradient:** Applies a colour gradient to the ring which spins slowly.
+  * **Pulse:** The ring pulses rhythmically (using the ring colour).
+  * **Gradient:** Applies a colour gradient to the ring which spins slowly (using the ring colour and the ring background colour).
   * **Wave:** A ripple effect travels from the centre to the edge of the ring.
-  * **Invisibility:** Masks the token subject, often used for stealth effects.
+  * **Invisibility:** Masks the token subject, often used for stealth effects. This is better handled using opacity on the Appearance tab as it gives you more control.
 
-## 2. Advanced Features
+### The Effects Tab (New in v3)
 
-### Wildcards
+You can apply any number of visual or audio effects to the Visage on this tab.
 
-Visage supports standard wildcard matching to randomise appearances. If you point a Visage to a folder using `*`, it will select a random image from that folder every time the Visage is applied.
+![The Visage Editor effects tab](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects.png?raw=true)
 
-* **Pattern:** Use `*` to match any string of characters and `?` to match any single character.
-* **Example:** `tokens/wolves/wolf_*.png`
-* **Result:** Randomly selects `wolf_01.png`, `wolf_black.png`, `wolf_alpha.png`, etc. but not `Werewolf_01.png`.
+The tab opens showing all current visual and audio effects. Effects are previewed in the live stage. You can toggle each effect on and off. This only affects the preview but is useful to turn off effects to see how they are layering.
 
-### Video Tokens
+You can also delete each effect.
 
-You can use animated files (`.webm`, `.mp4`) in the Image Path field. The **Live Preview** card and the token on the canvas will automatically play the animation.
+Clicking anywhere else in the effect will open the Effects Inspector where you can see the settings.
 
-### Partial Overrides (Inheritance)
+Visual settings:
 
-When creating a **Mask**, you do not need to fill in every field. Masks uses a "Transparency" system:
+![The Visage Editor visual effects inspector](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects_inspector.png?raw=true)
 
-* **If a field is left blank, the token keeps its current value.**
-  * **Example:** If you create a Mask called "Bloodied" and *only* set the **Ring Colour** to Red, applying it to a token will turn its ring red but keep its original Image, Name, and Scale intact.
-  * **Example:** If you create a Mask called "Giant Size" and *only* set the **Dimensions** to `3x3`, applying it will make the token Huge, but keep its original artwork.
+* **Label:** Just a name to help you remember what the effect is. This will be shown in the list of effects and on the tooltip inside both the Visage Library card and the Visage Selector HUD tile.
+* **Filepath:** This can either be a normal filepath (use the file picker) or you can also use Sequencer Database Keys. Click the "book" icon to open the Sequencer Database, find the effect and copy the key. You can use partial keys and Visage will randomly select any effect that matches the partial key. So "jb2a.bonfire" will randomly show any JB2A bonfire and "jb2a.bonfire.01.orange" will show a specific orange bonfire.
+* **Scale:** How large the effect should be compared to the base token size.
+* **Opacity:** Whether the effect should have any transparency.
+* **Blend Mode:** If you are using an effect that does not have a transparent background you may need to blend the effect. You can use Screen, Multiply, Overlay, Lighten or Darken. You'll need to test which works best for any given visual effect.
+* **Rotation:** Control the angle the visual effect is oriented, or select random.
+* **Layer Priority:** Choose whether the effect is shown below or above the token image.
 
-If more than one mask changes the same field, the one at the top of the stack "wins".
+Audio settings:
 
-This allows you to create versatile effects that stack on top of any token.
+![The Visage Editor audio effects inspector](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects_inspector_audio.png?raw=true)
+
+* **Label:** Same as for visual effects.
+* **Filepath:** Same as for visual effects.
+* **Volume:** Set the volume of the effect.

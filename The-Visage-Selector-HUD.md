@@ -22,7 +22,9 @@ Each tile is a live preview of what the token will look like if you apply it.
 
 ### Badges & Indicators
 
-To help you identify forms at a glance, tiles display "Chips" and "Badges" around the border to indicate specific data changes.
+To help you identify forms at a glance, tiles display **Chips** and **Badges** around the border to indicate specific data changes.
+
+**Chip** and **Badge** locations and descriptions:
 
 * Top left corner: **Default** The top left tile is always the Default and shows a gold icon.
 * Top border: **Scale/Dimensions:** If a form changes the token's size (e.g., `2x2`) or scale (e.g., `150%`), a small chip will appear showing the new values. If the size is standard (`1x1`, `100%`), this chip is hidden to reduce clutter.

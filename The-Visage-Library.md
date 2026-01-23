@@ -1,4 +1,4 @@
-The Global and Local Libraries are the central management interfaces for all your Visages. Whether you are managing the many faces of a Changeling or a library of effects, the interfaces remains consistent, intuitive, and powerful.
+The **Global** and **Local** **Visage Libraries** are the central management interfaces for all your Visages. Whether you are managing the many faces of a Changeling or a library of effects, the interfaces remains consistent, intuitive, and powerful.
 
 ## Two Modes, One Interface
 
@@ -10,7 +10,7 @@ Accessed from the HUD, from an actor's sheet header or by right-clicking an acto
 
 ![Visage Local Library](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_library.png?raw=true)
 
-### The Mask Library (🔵 Blue Theme)
+### The Visage Global Library (🔵 Blue Theme)
 
 Accessed via Scene Controls. Create Identities and Overlays usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect.
 
@@ -40,12 +40,13 @@ How much you use Categories and Tags is up to you. If you only have a small libr
 
 ### Visage Card Actions
 
-Each Visage Card contains actions. The first two (apply and edit) are always visible. The other actions are inside a menu which is opened by clicking the third, "kebab", icon.
+Each Visage Card contains actions. The first three (apply, edit and mode) are always visible. The other actions are inside a menu which is opened by clicking the third, "kebab", icon.
 
 * **Apply:** Apply works differently depending if you are in the Global or Local Library:
   * In the Global library, you must first select one or more tokens on the canvas. The clicking the Apply (play) icon, will apply that Visage to the selected token(s). You can also drag and drop the Visage card onto a token to apply it.
   * In the Local library, clicking apply will apply it to its local token.
 * **Edit:** For existing Visages, click the **Pencil** icon on any Visage card to modify it. Note that changes to Visages update immediately for future applications, but do not retroactively change tokens that already have the Visage. If you want the changes to take effect you will need to apply it again.
+* **Mode:** You can quickly switch the Visage's mode (**Identity** or **Overlay**) without having to open the editor. Note that you can also apply the Visage in its opposite mode inside the popup menu (see below).
 
 And within the popup menu:
 

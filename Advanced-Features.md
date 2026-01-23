@@ -50,8 +50,6 @@ Visage exposes a robust API for macro writers and system developers. You can use
 
 You can access the API via `game.modules.get("visage").api` or simply `Visage`.
 
-Access via `game.modules.get('visage').api`.
-
 ### The Main API
 
 #### `apply(token, visageId, [options])`
