@@ -74,6 +74,8 @@ Now let’s create an effect that the GM can use on *any* token, like "Enlarge".
        style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
 </video>
 
+[![Tutorial video for creating an Enlarge overlay](https://img.youtube.com/vi/sc4qCHCbulw/0.jpg)](https://youtu.be/sc4qCHCbulw)
+
 ### Step 1: Open the Visage Global Library
 
 1. Look at the **Scene Controls** (the toolbar on the left of the screen).
