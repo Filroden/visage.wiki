@@ -11,7 +11,7 @@
 3. **Configure:** In the Editor's header, give it a Label (e.g., "Wolf Form"), select the mode (**Identity**) and, on the Appearance tab, click the checkbox next to image and use the filepicker to find a good image of a wolf. Make any other changes you want. Then click "Save Local Layer".
 4. **Apply:** Click the **Play** button on the card. Your token is now a Wolf! From now on, you can quickly choose which Visage to apply from the Selector HUD.
 
-<video src="https://raw.githubusercontent.com/Filroden/visage/main/images/v3/apply_visages.mp4" 
+<video src="https://github.com/Filroden/visage/raw/refs/heads/main/images/v3/apply_visages.mp4" 
        controls="controls" muted="muted" autoplay="autoplay" loop="loop" playsinline="playsinline" 
        style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
 </video>
@@ -57,7 +57,7 @@ Access the token's entire Visage library directly from the Token HUD to quickly 
 * **Active Stack:** See exactly what **Overlays** are active on the token.
 * **Quick Revert:** Revert the **Identity** to its default or remove **Overlays** with one click.
 
-  ![Visage Selector HUD](images/v3/visage_selector_hud_identities.png?raw=true)
+  ![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/v3/visage_selector_hud_identities.png?raw=true)
 
 ### 2. The Global (for GMs) and Local (for players) Libraries
 
@@ -65,11 +65,11 @@ Manage your visual assets in a beautiful, card-based interface with a detailed s
 
 * **Visage Local Gallery (for players):** Accessed from the HUD, from an actor's sheet header or by right-clicking an actor in the sidebar. Manage Visages specific to that token/actor.
 
-  ![Visage Local Library](images/v3/visage_local_library.png?raw=true)
+  ![Visage Local Library](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_library.png?raw=true)
 
 * **Visage Global Library (for GMs):** Accessed via Scene Controls. Create **Identities** and **Overlays** usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect.
 
-  ![Visage Global Library](images/v3/visage_global_library.png?raw=true)
+  ![Visage Global Library](https://github.com/Filroden/visage/blob/main/images/v3/visage_global_library.png?raw=true)
 
 Available actions (some only available when you are in the Global or Local Library):
 
@@ -87,13 +87,13 @@ And within the popup menu:
 * **Make Default:** Want to permanently change the look of the token? Make the selected Visage the default settings for the token (a copy of the current default settings will be added as a new Visage).
 * **Delete**: Soft delete (send to Recycle Bin).
 
-  ![Visage popup menu](images/v3/visage_card_more_actions.png?raw=true)
+  ![Visage popup menu](https://github.com/Filroden/visage/blob/main/images/v3/visage_card_more_actions.png?raw=true)
 
 ### 3. The Visual Editor
 
 An editor that lets you build and **preview** your token's appearance before saving it.
 
-![Visage Local Editor](images/v3/visage_local_editor.png?raw=true)
+![Visage Local Editor](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_editor.png?raw=true)
 
 Key Features:
 
