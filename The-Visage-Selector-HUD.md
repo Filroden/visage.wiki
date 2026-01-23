@@ -2,7 +2,7 @@ The **Visage Selector HUD** is your primary tool for controlling your token's ap
 
 To access the Visage Selector HUD, right-click any token you own on the canvas to open the standard Foundry Token HUD, then click the **Visage Icon**.
 
-![Visage Selector HUD](images/v3/visage_selector_hud_identities.png?raw=true)
+![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/v3/visage_selector_hud_identities.png?raw=true)
 
 ## The Visage Selector HUD layout
 
@@ -11,7 +11,7 @@ To access the Visage Selector HUD, right-click any token you own on the canvas t
 * **Local Identities:** Next is a grid of tiles which can be applied as Identities.
 * **Local Overlays:** Finally, there is a grid of tiles which can be applied as Overlays.
 
-  ![Visage Selector HUD layout](images/v3/visage_selector_layout.png?raw=true)
+  ![Visage Selector HUD layout](https://github.com/Filroden/visage/blob/main/images/v3/visage_selector_layout.png?raw=true)
 
 ### The Visage Tiles
 
