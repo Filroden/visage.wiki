@@ -13,7 +13,7 @@ This guide will walk you through installing the module and creating your first V
 
 Let’s create a "Wild Shape" or "Disguise" for a specific character. This is a **Local Visage** because it belongs to that specific Token (or Actor if the token is linked).
 
-[Tutorial video for creating a Wolf Form](https://youtu.be/K9cUl7chrfo)
+[![Tutorial video for creating a Wolf Form](https://img.youtube.com/vi/K9cUl7chrfo/0.jpg)](https://youtu.be/K9cUl7chrfo)
 
 ### Step 1: Open the token's Visage Local Library
 
