@@ -33,7 +33,7 @@ You can access an token's Visage Local Library in three ways:
 
 * **From the Sidebar:** Right-click an Actor in the sidebar and select **Visage**.
 
-  ![Accessing Local Library via Actor Sidebar](https://github.com/Filroden/visage/blob/main/images/v3/actor_mode_sidebar.png?raw=true)
+  ![Accessing Local Library via Actor Sidebar](https://github.com/Filroden/visage/blob/main/images/v3/actpr_mode_sidebar.png?raw=true)
 
 ### Step 2: Create a new Visage
 
