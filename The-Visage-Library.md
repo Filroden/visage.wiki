@@ -14,7 +14,7 @@ Accessed from the HUD, from an actor's sheet header or by right-clicking an acto
 
 Accessed via Scene Controls. Create Identities and Overlays usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect.
 
-![Visage Global Library](images/v3/visage_global_library.png?raw=true)
+![Visage Global Library](https://github.com/Filroden/visage/blob/main/images/v3/visage_global_library.png?raw=true)
 
 ## Browsing & Filtering
 
@@ -50,7 +50,7 @@ Each Visage Card contains actions. The first three (apply, edit and mode) are al
 
 And within the popup menu:
 
-![Visage popup menu](images/v3/visage_card_more_actions.png?raw=true)
+![Visage popup menu](images/v3/https://github.com/Filroden/visage/blob/main/visage_card_more_actions.png?raw=true)
 
 * **Apply as {Identity/Overlay}:** Apply the Visage as an Identity (if it is setup as an Overlay) and as an Overlay (if setup as an Identity).
 * **Duplicate**: Create a copy of an existing Visage.
