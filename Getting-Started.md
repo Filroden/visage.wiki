@@ -13,10 +13,7 @@ This guide will walk you through installing the module and creating your first V
 
 Let’s create a "Wild Shape" or "Disguise" for a specific character. This is a **Local Visage** because it belongs to that specific Token (or Actor if the token is linked).
 
-<video src="https://raw.githubusercontent.com/Filroden/visage/main/images/v3/create_wolf_form.mp4" 
-       controls="controls" muted="muted" playsinline="playsinline" 
-       style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
-</video>
+[Tutorial video for creating a Wolf Form](https://youtu.be/K9cUl7chrfo)
 
 ### Step 1: Open the token's Visage Local Library
 
