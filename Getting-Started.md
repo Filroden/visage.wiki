@@ -28,12 +28,12 @@ You can access an token's Visage Local Library in three ways:
 
 * **From the Actor Sheet:** Click the **Visage** button in the window header of any open Actor sheet. It will either be in the header or inside the header's context menu depending on your system.
 
-  ![Accessing Local Library via Actor Sheet](images/v3/actor_mode_appv1.png?raw=true)\
-  ![Accessing Local Library via Actor Sheet](images/v3/actor_mode_appv2.png?raw=true)
+  ![Accessing Local Library via Actor Sheet](https://github.com/Filroden/visage/blob/main/images/v3/actor_mode_appv1.png?raw=true)\
+  ![Accessing Local Library via Actor Sheet](https://github.com/Filroden/visage/blob/main/images/v3/actor_mode_appv2.png?raw=true)
 
 * **From the Sidebar:** Right-click an Actor in the sidebar and select **Visage**.
 
-  ![Accessing Local Library via Actor Sidebar](images/v3/actor_mode_sidebar.png?raw=true)
+  ![Accessing Local Library via Actor Sidebar](https://github.com/Filroden/visage/blob/main/images/v3/actor_mode_sidebar.png?raw=true)
 
 ### Step 2: Create a new Visage
 
@@ -52,7 +52,7 @@ Let’s make a simple change:
 5. **Scale (Optional):** Change the scale to `80` (smaller) or `150` (larger) to see how the preview updates.
 6. **Click "Save Local Layer":** The power of Visage is that any setting you do not set allows that Visage to inherit the property from the default token settings. So if you do not set name, or disposition, etc. it will just use the existing token's settings.
 
-   ![Wolf Form settings](images/v3/wolf_form.png?raw=true)
+   ![Wolf Form settings](https://github.com/Filroden/visage/blob/main/images/v3/wolf_form.png?raw=true)
 
 You will now see a new card in the Local Library representing this form.
 
@@ -94,7 +94,7 @@ Now let’s create an effect that the GM can use on *any* token, like "Enlarge".
 4. **Height and Width:** Click the checkboxes and enter 2 in each input.
 5. **Click "Save Global layer":** Again, anything left blank will inherit its settings. As an Overlay, it will inherit from any Overlay already under it in the stack, or from an Identity (if one is applied) or, finally, from the token's default settings.
 
-   ![Enlarge settings](images/v3/enlarge.png?raw=true)
+   ![Enlarge settings](https://github.com/Filroden/visage/blob/main/images/v3/enlarge.png?raw=true)
 
 ### Step 3: Applying the Overlay
 
