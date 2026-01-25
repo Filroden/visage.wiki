@@ -84,7 +84,7 @@ You can apply any number of visual or audio effects to the Visage on this tab.
 
 ![The Visage Editor effects tab](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects.png?raw=true)
 
-The tab opens showing all current visual and audio effects. Effects are previewed in the live stage. You can toggle each effect on and off. This only affects the preview but is useful to turn off effects to see how they are layering.
+The tab opens showing all current visual and audio effects. Effects are previewed in the live stage. You can toggle each effect on and off. This affects both the preview and the Visage. It allows you to create additional affects and enable/disable them without having to delete and recreate them.
 
 You can also delete each effect.
 
