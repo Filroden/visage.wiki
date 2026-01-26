@@ -13,6 +13,7 @@ This guide will walk you through installing the module and creating your first V
 
 Let’s create a "Wild Shape" or "Disguise" for a specific character. This is a **Local Visage** because it belongs to that specific Token (or Actor if the token is linked).
 
+**YouTube Tutorial:**\
 [![Tutorial video for creating a Wolf Form](https://img.youtube.com/vi/K9cUl7chrfo/0.jpg)](https://youtu.be/K9cUl7chrfo)
 
 ### Step 1: Open the token's Visage Local Library
@@ -69,11 +70,7 @@ Your token instantly transforms to match the new settings. To return to normal, 
 
 Now let’s create an effect that the GM can use on *any* token, like "Enlarge".
 
-<video src="https://raw.githubusercontent.com/Filroden/visage/main/images/v3/create_enlarge_overlay.mp4" 
-       controls="controls" muted="muted" playsinline="playsinline" 
-       style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
-</video>
-
+**YouTube Tutorial:**\
 [![Tutorial video for creating an Enlarge overlay](https://img.youtube.com/vi/sc4qCHCbulw/0.jpg)](https://youtu.be/sc4qCHCbulw)
 
 ### Step 1: Open the Visage Global Library
