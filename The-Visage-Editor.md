@@ -89,7 +89,7 @@ Effects are grouped:
 
 The order of effects can be changed within each group by dragging and dropping them. You can also move visual effects between the foreground and background groups and the module will automatically change the effect to appear either above or below the token.
 
-![The Visage Editor effects tab](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects.png?raw=true)
+![The Visage Editor effects tab](https://github.com/Filroden/visage/blob/main/images/v3/visage_reorder_effect_stack.png?raw=true)
 
 Each Effect Card has three controls:
 
