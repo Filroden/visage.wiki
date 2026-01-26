@@ -21,7 +21,7 @@ You can set:
 
 ## The Live Preview Stage
 
-* **Live Preview:** The largest area is give to a live preview stage to show an approximation of how your token will look when this Visage is applied. If no token image is selected it will show the Visage icon instead (so you can still see the effects of scale, width/height or opacity changes). The stage can pan and zoom using the mouse of the icons which appear when you hover over the area. You can also reset the stage to fill the area with the token. You can also toggle a grid to show the current size of the token (in map grid units). This allows you to get a sense of how scale, width and height are affecting the token.
+* **Live Preview:** The largest area is given to a live preview stage to show an approximation of how your token will look when this Visage is applied. If no token image is selected it will show the Visage icon instead (so you can still see the effects of scale, width/height or opacity changes). The stage can pan and zoom using the mouse of the icons which appear when you hover over the area. You can also reset the stage to fill the area with the token. You can also toggle a grid to show the current size of the token (in map grid units). This allows you to get a sense of how scale, width and height are affecting the token.
 
   ![The Visage Editor live preview stage](https://github.com/Filroden/visage/blob/main/images/v3/editor_live_preview.png?raw=true)
 
