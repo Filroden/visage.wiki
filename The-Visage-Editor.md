@@ -78,34 +78,46 @@ You can set:
   * **Wave:** A ripple effect travels from the centre to the edge of the ring.
   * **Invisibility:** Masks the token subject, often used for stealth effects. This is better handled using opacity on the Appearance tab as it gives you more control.
 
-### The Effects Tab (New in v3)
+### The Effects Tab (New in v3.0 and updated in v3.1)
 
-You can apply any number of visual or audio effects to the Visage on this tab.
+You can apply any number of visual or audio effects to the Visage on this tab. Effects are previewed in the live stage.
+
+Effects are grouped:
+* Foreground visual effects
+* Background visual effects
+* Audio effects
+
+The order of effects can be changed within each group by dragging and dropping them. You can also move visual effects between the foreground and background groups and the module will automatically change the effect to appear either above or below the token.
 
 ![The Visage Editor effects tab](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects.png?raw=true)
 
-The tab opens showing all current visual and audio effects. Effects are previewed in the live stage. You can toggle each effect on and off. This affects both the preview and the Visage. It allows you to create additional affects and enable/disable them without having to delete and recreate them.
+Each Effect Card has three controls:
 
-You can also delete each effect.
+* **Loop playback:** Toggle this control on (default) to play the effect on a continious loop. Toggle it off to only play it once, when the Visage is applied.
+* **Visibility:** You can toggle the visibility of each effect on and off. This affects both the live preview and the Visage itself. It allows you to create additional affects and enable/disable them without having to delete and recreate them.
+* **Delete effect:** You can also delete each effect. A confirmation warning will appear.
 
-Clicking anywhere else in the effect will open the Effects Inspector where you can see the settings.
+### The Effect Inspector
 
-Visual settings:
+Clicking anywhere else in the effect will open the **Effects Inspector** panel where you can cinfigure specific settings for that effect.
+
+#### Common Settings:
+
+* **Label:** An internal name for the effect to help you identify it in the stack.
+* **Path:** The file path to the effect. You can use the File Picker to select a local file, or the Sequencer Database button to browse the Sequencer library where you can find and copy either the filepath or the Sequencer Database Key. You can use partial keys and Visage will randomly select any effect that matches the partial key. So "jb2a.bonfire" will randomly show any JB2A bonfire and "jb2a.bonfire.01.orange" will show a specific orange bonfire.
+
+#### Visual settings:
 
 ![The Visage Editor visual effects inspector](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects_inspector.png?raw=true)
 
-* **Label:** Just a name to help you remember what the effect is. This will be shown in the list of effects and on the tooltip inside both the Visage Library card and the Visage Selector HUD tile.
-* **Filepath:** This can either be a normal filepath (use the file picker) or you can also use Sequencer Database Keys. Click the "book" icon to open the Sequencer Database, find the effect and copy the key. You can use partial keys and Visage will randomly select any effect that matches the partial key. So "jb2a.bonfire" will randomly show any JB2A bonfire and "jb2a.bonfire.01.orange" will show a specific orange bonfire.
-* **Scale:** How large the effect should be compared to the base token size.
-* **Opacity:** Whether the effect should have any transparency.
-* **Blend Mode:** If you are using an effect that does not have a transparent background you may need to blend the effect. You can use Screen, Multiply, Overlay, Lighten or Darken. You'll need to test which works best for any given visual effect.
-* **Rotation:** Control the angle the visual effect is oriented, or select random.
-* **Layer Priority:** Choose whether the effect is shown below or above the token image.
+* **Scale:** Adjust the size of the effect relative to the token (e.g., 100% is normal size).
+* **Opacity:** Controls the transparency of the effect (0.0 to 1.0).
+* **Blend Mode:** Changes how the effect's colors interact with the token and background (options include Normal, Screen, Multiply, Overlay, Lighten, and Darken).
+* **Rotation:** Set a static rotation in degrees. Check **Randomize** to apply a random rotation each time the effect is played.
+* **Layer Priority:** Manually switch the effect between "Above" (Foreground) and "Below" (Background).
 
 Audio settings:
 
 ![The Visage Editor audio effects inspector](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects_inspector_audio.png?raw=true)
 
-* **Label:** Same as for visual effects.
-* **Filepath:** Same as for visual effects.
-* **Volume:** Set the volume of the effect.
+* **Volume:** Controls the playback volume of the sound effect relative to your global volume settings.
