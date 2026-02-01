@@ -43,6 +43,7 @@ You can set:
 
 * **Name Override:** Changes the text displayed on the token's nameplate. This is perfect for disguises (e.g., an NPC named "Strahd" using a Visage to appear as "Vasili").
 * **Image Path:** The file path to the token artwork. This supports static images (`.png`, `.webp`), video files (`.webm`, `.mp4`), and **Wildcards**.  See [[Advanced Features]] for details.
+* **Actor Portrait:** The file path to the actor sheet portrait artwork.
 * **Scale:** Adjusts the visual zoom of the artwork inside the token frame. Great for creating the illusion of size without changing the token's actual size.
 * **Opacity:** Change if the token should be semi-transparent. Great for creating ghost effects, or to indicate invisibility.
 * **Disposition:** Overrides the token's border colour:
@@ -80,33 +81,53 @@ You can set:
 
 ### The Effects Tab (New in v3.0 and updated in v3.1)
 
-You can apply any number of visual or audio effects to the Visage on this tab. Effects are previewed in the live stage.
+![The Visage Editor effects tab](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_editor_effects.png)
 
-Effects are grouped:
-* Foreground visual effects
-* Background visual effects
-* Audio effects
+Note: if you do not have the module Sequencer enabled then the Effects tab will only show the Light source card.
 
-The order of effects can be changed within each group by dragging and dropping them. You can also move visual effects between the foreground and background groups and the module will automatically change the effect to appear either above or below the token.
+The tab is organised as follows:
 
-![The Visage Editor effects tab](https://github.com/Filroden/visage/blob/main/images/v3/visage_reorder_effect_stack.png?raw=true)
+* **Transition Timing**: If you have any visual or audio effects then this bar will be automatically enabled. You can set effect or token appearance changes to happen first and set a delay of between 0.1 and 3.0s between the two.
 
-Each Effect Card has three controls:
+  ![The Transition Timing bar](https://github.com/Filroden/visage/blob/main/images/v3/visage_transition_timing.png)
+
+* **Add Visual / Add Audio**: Buttons to create new visual and audio effects.
+* **Light source**: This card has only one control, **Visibility**. You can toggle the visibility of the light source on and off. You can only change the light source settings if you toggle visibility on.
+* **Foreground visual effects**
+* **Background visual effects**
+* **Audio effects**
+
+Each Visual and Audio Effect Card has three controls:
 
 * **Loop playback:** Toggle this control on (default) to play the effect on a continious loop. Toggle it off to only play it once, when the Visage is applied.
+
+  ![The loop playback icon](https://github.com/Filroden/visage/blob/main/images/v3/visage_loop_effect.png)
+
 * **Visibility:** You can toggle the visibility of each effect on and off. This affects both the live preview and the Visage itself. It allows you to create additional affects and enable/disable them without having to delete and recreate them.
 * **Delete effect:** You can also delete each effect. A confirmation warning will appear.
 
+Note: You can apply any number of visual or audio effects to the Visage on this tab. Effects are previewed in the live stage. Only one light source can be configured.
+
+The order of effects can be changed within each group by dragging and dropping them. You can also move visual effects between the foreground and background groups and the module will automatically change the effect to appear either above or below the token.
+
+![The Visage Editor effects tab showing effects being dragged and dropped](https://github.com/Filroden/visage/blob/main/images/v3/visage_reorder_effect_stack.png?raw=true)
+
+### The Light Source Inspector
+
+Clicking on the light source card will open the **Inspector** panel where you can configure specific settings for the light.
+
+![The Visage Editor light source effects inspector](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects_inspector_light_source.png)
+
 ### The Effect Inspector
 
-Clicking anywhere else in the effect will open the **Effects Inspector** panel where you can cinfigure specific settings for that effect.
+Clicking on the visual or audio effect card will open the **Inspector** panel where you can configure specific settings for that effect.
 
-#### Common Settings:
+#### Common Settings
 
 * **Label:** An internal name for the effect to help you identify it in the stack.
 * **Path:** The file path to the effect. You can use the File Picker to select a local file, or the Sequencer Database button to browse the Sequencer library where you can find and copy either the filepath or the Sequencer Database Key. You can use partial keys and Visage will randomly select any effect that matches the partial key. So "jb2a.bonfire" will randomly show any JB2A bonfire and "jb2a.bonfire.01.orange" will show a specific orange bonfire.
 
-#### Visual settings:
+#### Visual settings
 
 ![The Visage Editor visual effects inspector](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects_inspector.png?raw=true)
 
@@ -116,7 +137,7 @@ Clicking anywhere else in the effect will open the **Effects Inspector** panel w
 * **Rotation:** Set a static rotation in degrees. Check **Randomize** to apply a random rotation each time the effect is played.
 * **Layer Priority:** Manually switch the effect between "Above" (Foreground) and "Below" (Background).
 
-Audio settings:
+#### Audio settings
 
 ![The Visage Editor audio effects inspector](https://github.com/Filroden/visage/blob/main/images/v3/editor_effects_inspector_audio.png?raw=true)
 
