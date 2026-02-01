@@ -29,12 +29,11 @@ To help you identify forms at a glance, tiles display **Chips** and **Badges** a
 * Top left corner: **Default** The top left tile is always the Default and shows a gold icon.
 * Top border: **Scale/Dimensions:** If a form changes the token's size (e.g., `2x2`) or scale (e.g., `150%`), a small chip will appear showing the new values. If the size is standard (`1x1`, `100%`), this chip is hidden to reduce clutter.
 * Top right corner: **Active Identity** A green icon is shown in the top right corner of the Identity currently applied to the token.
-
 * Middle left border:
-  * **Effects**: If the Visage has visual or audio effects it will show a wand against a light blue badge. If you hover over the badge you will see a tooltip showing the effects.
-  * **Rotation Lock**: If the token image has its rotation locked.
+  * **Portrait**: If the Visage also changes the actor sheet portrait it will show a photo icon against a gold badge. Hovering over the icon will show the image.
+  * **Effects**: If the Visage has visual or audio effects, or has a light source configured, it will show a wand icon against a light blue badge. If you hover over the badge you will see a tooltip showing the effects.
+  * **Rotation Lock**: If the token image has its rotation set.
 * Centre: **Token Preview and Token Name** A preview of the token image and any Dynamic Ring will be shown, along with the token name that will be applied to the token.
-
 * Bottom left corner: **Random Image** If your image includes wildcards an icon will show in the bottom left corner. Applying this Visage again will choose a random image matching your wildcard settings.
 * Bottom border: **Disposition:** If a disposition is set it will be shown here in in the usual Foundry colours.
 * Bottom right corner: **Flip/Mirror** If a Horizontal or Vertical flip has been applied, a purple icon will appear in the bottom right corner.
