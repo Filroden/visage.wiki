@@ -1,6 +1,6 @@
 # Welcome to Visage
 
-**Visage** is the ultimate token appearance and visual effects manager for Foundry VTT. It allows players and GMs to instantly switch token art, layer visual effects, play attached sounds, and manage complex stacks of graphical overrides through a dedicated, unified HUD.
+**Visage** is the ultimate token appearance and visual effects manager for Foundry VTT. It allows players and GMs to instantly switch token settings (image, size, disposition, dynamic ring, light source, etc) by choosing from a library of Visages. Visages can also change portrait art, and layer visual and audio effects (requires Sequencer). Visages are non-destructive and can be applied as a base identity or be added to provide and manage complex stacks of graphical overrides through a dedicated HUD.
 
 ![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/v3/apply_visages.gif?raw=true)
 
@@ -12,6 +12,8 @@
 2. **Create a new Identity:** Click the **Cog** (Configure) icon to open the Local Library. Click **Create New Local Layer**.
 3. **Configure:** In the Editor's header, give it a Label (e.g., "Wolf Form"), select the mode (**Identity**) and, on the Appearance tab, click the checkbox next to image and use the filepicker to find a good image of a wolf. Make any other changes you want. Then click "Save Local Layer".
 4. **Apply:** Click the **Play** button on the card. Your token is now a Wolf! From now on, you can quickly choose which Visage to apply from the Selector HUD.
+
+![Applying Visages (Identities and Overlays)](https://github.com/Filroden/visage/blob/main/images/v3/apply_visages.gif?raw=true)
 
 ## Core Concepts
 
@@ -94,7 +96,8 @@ An editor that lets you build and **preview** your token's appearance before sav
 
 Key Features:
 
-* **Visual and Audio Effects**: Add and configure visual or audio effects to Identities and Overlays, using direct filepaths or Sequencer Database Keys. Effects can be place below or above the token.
+* **Light Source:** Configure the standard Foundry Light Source for the token. This is added to the Effects tab, but is treated as part of the Visage's appearance. Toggle it on and click it to edit its properties.
+* **Visual and Audio Effects**: Add and configure visual or audio effects to Identities and Overlays, using direct filepaths or Sequencer Database Keys. Effects can be place below or above the token. You can configure a delay between applying a Visage's appearance (image, scale, dynamic ring, light source, etc) and any visual and audio effects, and vice versa.
 * **Video Support:** Use `.webm` or `.mp4` files for animated transformations.
 * **Wildcard Support:** Point a Visage to a folder (e.g., `creatures/wolves/*`) or include wildcards (`*` or `?`) within the filename. Every time you apply it, a random image that matches is chosen.
 
