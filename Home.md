@@ -2,6 +2,8 @@
 
 **Visage** is the ultimate token appearance and visual effects manager for Foundry VTT. It allows players and GMs to instantly switch token settings (image, size, disposition, dynamic ring, light source, etc) by choosing from a library of Visages. Visages can also change portrait art, and layer visual and audio effects (requires Sequencer). Visages are non-destructive and can be applied as a base identity or be added to provide and manage complex stacks of graphical overrides through a dedicated HUD.
 
+![Applying a Visage](https://github.com/Filroden/visage/blob/main/images/v3/apply_visages.gif)
+
 **Why use Visage?** It solves the problem of rigid token settings. Instead of manually editing a token every time a character polymorphs, casts Invisibility, or gets Enlarged, you simply click a button. Visage creates a non-destructive "stack" of changes on top of your token—allowing you to layer a disguise over a wild shape, add a rage status effect on top of that, and then peel them away one by one to reveal the original character perfectly intact underneath. It turns complex, time-consuming administrative tasks into instant, immersive gameplay moments.
 
 ## Quick Start
@@ -50,6 +52,8 @@ Access the token's entire Visage library directly from the Token HUD to quickly 
 
 * **Grid Layout:** Quickly browse all available Visages.
 * **Active Stack:** See exactly what **Overlays** are active on the token.
+* **Stack Sorting:** You can drag and drop Overlays to re-arrange their stacking order.
+* **Show/Hide Overlays:** Show/hide an Overlay by toggling the icon inside the Selector HUD. Showing an Overlay that includes one-time effects will replay those effects.
 * **Quick Revert:** Revert the **Identity** to its default or remove **Overlays** with one click.
 
   ![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/v3/visage_selector_hud_identities.png?raw=true)
@@ -99,7 +103,7 @@ Key Features:
 
 ### 4. The Token Previewer: Live Visualisation
 
-* **Thumbnails in the Selector HUD and Libraries** provide a quick approximation of your Visages, including Dynamic Ring effects and subject textures. Since these cards cannot display changes to scale or dimensions, they include "Chips" and "Badges" to list the specific data changes.
+* **Thumbnails in the Selector HUD and Libraries** provide a quick approximation of your Visages, including Dynamic Ring effects and subject textures. Critical data (like Scale, dimensions or Disposition) are displayed clearly, while status icons are organised into a dedicated sidebar to keep the preview image unobscured. Most icons offer a tooltip providing more information.
 * **The Editor Stage:** The Editor features a fully rendered Live Stage that also accurately displays scale, dimensions, and active effects. You can pan and zoom the viewport, and enable a grid overlay to visualise the token's exact footprint on the canvas.
 
 ## Ideas for how to use the module
