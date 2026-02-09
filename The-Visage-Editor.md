@@ -52,6 +52,7 @@ You can set:
   * **Hostile:** Red
   * **Secret:** Purple (Appears as owner's default to them, but has no border for others).
 * **Width/Height:** Changes the physical grid size of the token (e.g., setting Width/Height to `2` makes the token take up a 2x2 space, effectively "Enlarging" it).
+* **X/Y Anchor Points:** Set the image offset from the centre of the token's footprint.
 * **Rotation Lock:** Set whether the token's image should rotate as it moves.
 * **Mirroring:** Flips the image horizontally or vertically.
 
@@ -79,7 +80,7 @@ You can set:
   * **Wave:** A ripple effect travels from the centre to the edge of the ring.
   * **Invisibility:** Masks the token subject, often used for stealth effects. This is better handled using opacity on the Appearance tab as it gives you more control.
 
-### The Effects Tab (New in v3.0 and updated in v3.1)
+### The Effects Tab
 
 ![The Visage Editor effects tab](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_editor_effects.png)
 
