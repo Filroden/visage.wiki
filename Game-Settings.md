@@ -1,0 +1,35 @@
+## Import Presets
+
+Import pre-made Visages into your Global Library. These will be imported into their own categories. Visage and category names will be localised on import based on the current language set within Foundry. These presets are set as overlays and are intended to addect a single setting, so they can be added to the stack on any token and then be easily toggled from the Selector HUD.
+
+![Import Visage Samples](https://github.com/Filroden/visage/blob/main/images/v3/visage-import-samples.png?raw=true)
+
+Currently the module includes the following Visage packs:
+
+* **Light Sources**: Apply light sources to simulate torches, candles, hooded/unhooded lanterns, etc. Lights use the DnD5e standard ranges but they can easily be edited once important.
+* **Token Sizes**: Presets for a range of token sizes (0.5 x0.5, 1 x 1, etc).
+* **Image Scaling**: Presets to change image scale (50%, 200%, etc).
+* **Image Orientation**: Image flips and mirrors.
+* **Dispositions:** Friendly, neutral, hostile and secret.
+* **Rotation Lock:** Lock on or off.
+
+  ![Global library showing imported samples](https://github.com/Filroden/visage/blob/main/images/v3/visage-library-with-samples.png?raw=true)
+
+## Specific System Overrides
+
+Enable Visage to be able to override system specific token appearance protections. See [[System Specific Notes]] for more details.
+
+## Disable Welcome Message
+
+Turn off the 'Welcome to Visage' chat card.
+
+## Cleanse Scene Tokens / Cleanse World Tokens
+
+Removes all Visage module data from tokens in the current scene / in the world. Use these options with caution as there is no undo.
+
+## Migrate Data
+
+Mannually trigger the data migration script.
+
+* Use this option if you have imported old actors with Visage data from earlier versions.
+* Use this setting if your Visages are not showing correctly.
