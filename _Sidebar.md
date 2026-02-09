@@ -4,6 +4,7 @@
 * [[The Visage Selector HUD]]
 * [[The Visage Library]]
 * [[The Visage Editor]]
+* [[System Specific Notes]]
 * [[Advanced Features]]
 
 ## Links
