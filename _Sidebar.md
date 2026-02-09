@@ -1,6 +1,7 @@
 ## Documentation
 * [[Home]]
 * [[Getting Started]]
+* [[Game Settings]]
 * [[The Visage Selector HUD]]
 * [[The Visage Library]]
 * [[The Visage Editor]]
