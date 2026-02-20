@@ -2,7 +2,7 @@ The **Visage Editor** is where you define the look and feel of your transformati
 
 ## The Interface Layout
 
-The editor is divided into three distinct columns, allowing you to configure metadata, core appearance, and ring effects simultaneously.
+The editor is divided into a header (for Visage metadata), a large preview stage (to see when it will look like) and a side panel with two columns allowing you to configure core appearance and effects (dynamic ring, light, and (with Sequencer) visual and audio effects).
 
 ![The Editor interface layout](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_editor.png?raw=true)
 
@@ -15,6 +15,7 @@ The header contains information about the Visage to make it easier to find in th
 You can set:
 
 * **Label:** The display name of the Visage (e.g., "Wolf Form" or "Invisibility"). This is just to help you find it. It is not applied to the token.
+* **Visibility:** [Global Visages only] In the Global Visage Editor there is an additional toggle to make the Visage public or private. Public global visages become visible inside players' Selector HUDs and they can apply them to their own tokens.
 * **Mode:** Set whether the Visage will be applied as an **Identity** or as an **Overlay**.
 * **Category:** Use this to group items in the Library (e.g., "Dispositions", "Outfits", "Conditions"). You can enter anything here. It will show you a dropdown of existing categories and try to autocomplete as you type.
 * **Tags:** Add searchable keywords to help find this item later (e.g., "Beast", "Fire", "Illusion"). You can enter anything here. It will show you a dropdown of existing categories and try to autocomplete as you type. Pressing Enter or Tab will "complete" the current tag (it will turn into a pill) and allow you start adding another.
@@ -29,7 +30,7 @@ You can set:
 
   ![The Visage Editor metadata settings](https://github.com/Filroden/visage/blob/main/images/v3/editor_metadata_settings.png?raw=true)
 
-## The Appearance, Dynamic Ring, and Effects Settings
+## The Appearance and Effects Settings
 
 To the side of the live preview stage are tabs where you change the appearance of the token, any dynamic ring (or alternative subject textures) and add any visual or audio effects which can appear below or above the token.
 
@@ -62,24 +63,6 @@ You can set:
   * **Off/Standard:** this positively sets the token to rotate or to have the standard mirroring direction. This is useful to make sure your Visage overrides whatever is set on the token beneath it.
   * **On/Flipped:** this positively sets the token to have no rotation or to have the flipped mirroring direction.
 
-### The Dynamic Ring Tab
-
-This tab provides full control over the Foundry Dynamic Token Ring system.
-
-![The Visage Editor dynamic ring tab](https://github.com/Filroden/visage/blob/main/images/v3/editor_dynamic_ring.png?raw=true)
-
-You can set:
-
-* **Enable Ring:** Checking this box activates the dynamic ring for this Visage.
-* **Colours:** Customise the **Ring Colour** (the glowing band) and the **Background Colour** (the fill behind the token).
-* **Subject Texture Override:** *Advanced Feature.* You can set a separate image for the ring subject than the main token image. This is a core Foundry feature which allowed you to switch images by enabling and disabling the dynamic ring. Use the Appearance Tab image setting instead. Only use this override if you specifically need the Ring Subject to differ from the Token Image."
-* **Subject Scale:** Adjusts how large the subject texture appears within the ring boundary. Again, Visage does this better via the Appearance tab.
-* **Effects:** Checkboxes to apply one or more special ring animations:
-  * **Pulse:** The ring pulses rhythmically (using the ring colour).
-  * **Gradient:** Applies a colour gradient to the ring which spins slowly (using the ring colour and the ring background colour).
-  * **Wave:** A ripple effect travels from the centre to the edge of the ring.
-  * **Invisibility:** Masks the token subject, often used for stealth effects. This is better handled using opacity on the Appearance tab as it gives you more control.
-
 ### The Effects Tab
 
 ![The Visage Editor effects tab](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_editor_effects.png)
@@ -93,6 +76,7 @@ The tab is organised as follows:
   ![The Transition Timing bar](https://github.com/Filroden/visage/blob/main/images/v3/visage_transition_timing.png)
 
 * **Add Visual / Add Audio**: Buttons to create new visual and audio effects.
+* **Dynamic Ring**: This card has only one control, **Visibility**. You can toggle the visibility of the dynamic ring on and off.
 * **Light source**: This card has only one control, **Visibility**. You can toggle the visibility of the light source on and off. You can only change the light source settings if you toggle visibility on.
 * **Foreground visual effects**
 * **Background visual effects**
@@ -112,6 +96,23 @@ Note: You can apply any number of visual or audio effects to the Visage on this 
 The order of effects can be changed within each group by dragging and dropping them. You can also move visual effects between the foreground and background groups and the module will automatically change the effect to appear either above or below the token.
 
 ![The Visage Editor effects tab showing effects being dragged and dropped](https://github.com/Filroden/visage/blob/main/images/v3/visage_reorder_effect_stack.png?raw=true)
+
+### The Dynamic Ring Inspector
+
+Clicking on the Dynamic Ring card will open the **Inspector** panel where you can configure specific settings for the ring.
+
+![The Visage Editor dynamic ring tab](https://github.com/Filroden/visage/blob/main/images/v3/editor_dynamic_ring.png?raw=true)
+
+You can set:
+
+* **Colours:** Customise the **Ring Colour** (the glowing band) and the **Background Colour** (the fill behind the token).
+* **Subject Texture Override:** *Advanced Feature.* You can set a separate image for the ring subject than the main token image. This is a core Foundry feature which allowed you to switch images by enabling and disabling the dynamic ring. Use the Appearance Tab image setting instead. Only use this override if you specifically need the Ring Subject to differ from the Token Image."
+* **Subject Scale:** Adjusts how large the subject texture appears within the ring boundary. Again, Visage does this better via the Appearance tab.
+* **Effects:** Checkboxes to apply one or more special ring animations:
+  * **Pulse:** The ring pulses rhythmically (using the ring colour).
+  * **Gradient:** Applies a colour gradient to the ring which spins slowly (using the ring colour and the ring background colour).
+  * **Wave:** A ripple effect travels from the centre to the edge of the ring.
+  * **Invisibility:** Masks the token subject, often used for stealth effects. This is better handled using opacity on the Appearance tab as it gives you more control.
 
 ### The Light Source Inspector
 
