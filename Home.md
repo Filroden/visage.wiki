@@ -2,7 +2,7 @@
 
 **Visage** is the ultimate token appearance and visual effects manager for Foundry VTT. It allows players and GMs to instantly switch token settings (image, size, disposition, dynamic ring, light source, etc) by choosing from a library of Visages. Visages can also change portrait art, and layer visual and audio effects (requires Sequencer). Visages are non-destructive and can be applied as a base identity or be added to provide and manage complex stacks of graphical overrides through a dedicated HUD.
 
-![Applying a Visage](https://github.com/Filroden/visage/blob/main/images/v3/apply_visages.gif)
+![Applying Visages (Identities and Overlays)](https://github.com/Filroden/visage/blob/main/images/v3/apply_visages.gif)
 
 **Why use Visage?** It solves the problem of rigid token settings. Instead of manually editing a token every time a character polymorphs, casts Invisibility, or gets Enlarged, you simply click a button. Visage creates a non-destructive "stack" of changes on top of your token—allowing you to layer a disguise over a wild shape, add a rage status effect on top of that, and then peel them away one by one to reveal the original character perfectly intact underneath. It turns complex, time-consuming administrative tasks into instant, immersive gameplay moments.
 
@@ -66,7 +66,7 @@ Manage your visual assets in a beautiful, card-based interface with a detailed s
 
   ![Visage Local Library](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_library.png?raw=true)
 
-* **Visage Global Library (for GMs):** Accessed via Scene Controls. Create **Identities** and **Overlays** usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect.
+* **Visage Global Library (for GMs):** Accessed via Scene Controls. Create **Identities** and **Overlays** usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect. There is a game setting to import one or more preset packs of Visage Overlays into the Global Library which allow you to easily set specific changes to your tokens including: Light Sources, Token Sizes, Image Scaling, Image Orientation, Dispositions, Rotation Locks.
 
   ![Visage Global Library](https://github.com/Filroden/visage/blob/main/images/v3/visage_global_library.png?raw=true)
 
