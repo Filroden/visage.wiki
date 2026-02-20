@@ -6,7 +6,7 @@ To access the Visage Selector HUD, right-click any token you own on the canvas t
 
 ## The Visage Selector HUD layout
 
-* **The Header:** This contains the Configure icon to open the Local Library for that token.
+* **The Header:** This contains the Global Visage visibility toggle (to show/hide any Visages shared by the GM) and the Configure icon to open the Local Library for that token.
 * **Current Overlays layers:** Next, if any Overlays are active on the token, they are shown at the top. Each Overlay can be dismissed individually by clicking its Close icon (X), or all Overlays removed by clicking "Remove All Layers". Local Overlays are shown in 🟡 gold, and Global Overlays (applied by the GM) are shown in 🔵 blue. Overlays can be re-ordered by dragging and dropping them. You can also toggle an Overlay on/off. If any one-time effects are set up for the Overlay, they will replay if shown again.
 * **Local Identities:** Next is a grid of tiles which can be applied as Identities.
 * **Local Overlays:** Finally, there is a grid of tiles which can be applied as Overlays.
