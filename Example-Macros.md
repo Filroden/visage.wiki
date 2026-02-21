@@ -2,7 +2,7 @@ The following are example macros using the existing API (which is still very bas
 
 ## Applying a Visage to a token
 
-Chnage the visageId = "zU9sLxeFW5uwJDnd" to the ID of your Visage.
+Change the visageId = "zU9sLxeFW5uwJDnd" to the ID of your Visage.
 
 ```
 
