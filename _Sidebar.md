@@ -7,6 +7,7 @@
 * [[The Visage Editor]]
 * [[System Specific Notes]]
 * [[Advanced Features]]
+* [[Example Macros]]
 
 ## Links
 * [Main Repository](https://github.com/Filroden/visage)
