@@ -4,7 +4,7 @@ The following are example macros using the existing API (which is still very bas
 
 Change the visageId = "zU9sLxeFW5uwJDnd" to the ID of your Visage.
 
-```
+```javascript
 
 /**
  * Apply Visage to selected tokens
@@ -45,7 +45,7 @@ applyVisage();
 
 ## Revert selected tokens to their default states
 
-```
+```javascript
 
 /**
  * Return selected tokens to their Full Default Visage

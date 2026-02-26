@@ -1,0 +1,55 @@
+The Effects tab allows you to configure dynamic rings, light sources, and (if you have the Sequencer module enabled) visual and audio effects.
+
+![Visage Local Editor Effects Tab](https://github.com/Filroden/visage/blob/main/images/local_editor_effects.png)
+
+The tab is organised as follows:
+
+- **Transition Timing**: If you have any visual or audio effects then this bar will be automatically enabled. You can set effect or token appearance changes to happen first and set a delay of between 0.1 and 3.0s between the two.
+- **Add Visual / Add Audio**: Buttons to create new visual and audio effects.
+- **Dynamic Ring**: This card has only one control, **Visibility**. You can toggle the visibility of the dynamic ring on and off.
+- **Light source**: This card has only one control, **Visibility**. You can toggle the visibility of the light source on and off. You can only change the light source settings if you toggle visibility on.
+- **Foreground visual effects**
+- **Background visual effects**
+- **Audio effects**
+
+Each Visual and Audio Effect Card has three controls:
+
+- **Loop playback:** Toggle this control on (default) to play the effect on a continuous loop. Toggle it off to only play it once, when the Visage is applied.
+- **Visibility:** You can toggle the visibility of each effect on and off. This affects both the live preview and the Visage itself. It allows you to create additional affects and enable/disable them without having to delete and recreate them.
+- **Delete effect:** You can also delete each effect. A confirmation warning will appear.
+
+   > *Note: You can apply any number of visual or audio effects to the Visage on this tab, but only one dynamic ring and one light source can be configured.*
+
+The order of effects can be changed within each group by dragging and dropping them. You can also move visual effects between the foreground and background groups and the module will automatically change the effect to appear either above or below the token.
+
+## The Inspectors
+
+Clicking on any card (Ring, Light, Visual, or Audio) opens the **Inspector** panel to configure its specific settings.
+
+### The Dynamic Ring Inspector
+
+- **Colours:** Customise the **Ring Colour** (the glowing band) and the **Background Colour** (the fill behind the token).
+- **Subject Texture Override:** Only use this override if you specifically need the Ring Subject to differ from the Token Image.
+- **Subject Scale:** Adjusts how large the subject texture appears within the ring boundary.
+- **Effects:** Checkboxes to apply special animations like **Pulse**, **Gradient**, **Wave**, or **Invisibility**.
+
+### The Light Source Inspector
+
+Configure specific settings for the light, including Dim Radius, Bright Radius, Color, and Animation Types (like Torch or Pulse).
+
+### The Visual / Audio Effect Inspector
+
+- **Label:** An internal name for the effect to help you identify it in the stack.
+- **Path:** The file path to the effect. You can use the File Picker to select a local file, or the Sequencer Database button to browse the Sequencer library and copy the Database Key. You can use partial keys and Visage will randomly select any effect that matches the partial key.
+
+**Visual Settings:**
+
+- **Scale:** Adjust the size of the effect relative to the token.
+- **Opacity:** Controls the transparency of the effect.
+- **Blend Mode:** Changes how the effect's colors interact with the token and background.
+- **Rotation:** Set a static rotation in degrees, or check **Randomize** to apply a random rotation.
+- **Layer Priority:** Manually switch the effect between "Above" (Foreground) and "Below" (Background).
+
+**Audio Settings:**
+
+- **Volume:** Controls the playback volume of the sound effect relative to your global volume settings.

@@ -13,7 +13,9 @@ Currently the module includes the following Visage packs:
 * **Dispositions:** Friendly, neutral, hostile and secret.
 * **Rotation Lock:** Lock on or off.
 
-  ![Global library showing imported samples](https://github.com/Filroden/visage/blob/main/images/v3/visage-library-with-samples.png?raw=true)
+## Export Diagnostic Log
+
+Click this button to generate a JSON file containing your environment details, active modules, and Visage data to help the developer troubleshoot bugs.
 
 ## Specific System Overrides
 
@@ -29,7 +31,7 @@ Removes all Visage module data from tokens in the current scene / in the world. 
 
 ## Migrate Data
 
-Mannually trigger the data migration script.
+Manually trigger the data migration script.
 
 * Use this option if you have imported old actors with Visage data from earlier versions.
 * Use this setting if your Visages are not showing correctly.

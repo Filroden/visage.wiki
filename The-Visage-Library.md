@@ -8,13 +8,13 @@ The module uses colour-coding to help you instantly recognise which "Mode" you a
 
 Accessed from the HUD, from an actor's sheet header or by right-clicking an actor in the sidebar. Manage Visages specific to that token/actor.
 
-![Visage Local Library](https://github.com/Filroden/visage/blob/main/images/v3/visage_local_library.png?raw=true)
+![Visage Local Library](https://github.com/Filroden/visage/blob/main/images/local_library.png)
 
 ### The Visage Global Library (🔵 Blue Theme)
 
 Accessed via Scene Controls. Create Identities and Overlays usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect.
 
-![Visage Global Library](https://github.com/Filroden/visage/blob/main/images/v3/visage_global_library.png?raw=true)
+![Visage Global Library](https://github.com/Filroden/visage/blob/main/images/global_library.png)
 
 ## Browsing & Filtering
 
@@ -46,11 +46,11 @@ Each Visage Card contains actions. The first three (apply, edit and mode) are al
   * In the Global library, you must first select one or more tokens on the canvas. The clicking the Apply (play) icon, will apply that Visage to the selected token(s). You can also drag and drop the Visage card onto a token to apply it.
   * In the Local library, clicking apply will apply it to its local token.
 * **Edit:** For existing Visages, click the **Pencil** icon on any Visage card to modify it. Note that changes to Visages update immediately for future applications, but do not retroactively change tokens that already have the Visage. If you want the changes to take effect you will need to apply it again.
-* **Mode:** You can quickly switch the Visage's mode (**Identity** or **Overlay**) without having to open the editor. Note that you can also apply the Visage in its opposite mode inside the popup menu (see below).
+* **Mode:** You can quickly switch the Visage's mode (**Identity** or **Overlay**) without having to open the editor. Note that you can also apply the Visage in its opposite mode inside the Context Menu menu (see below).
 
-And within the popup menu:
+#### Visage Card Context Menu
 
-![Visage popup menu](https://github.com/Filroden/visage/blob/main/images/v3/visage_card_more_actions.png?raw=true)
+![Visage Library popup context menu](https://github.com/Filroden/visage/blob/main/images/visage_card_more_actions.png)
 
 * **Apply as {Identity/Overlay}:** Apply the Visage as an Identity (if it is setup as an Overlay) and as an Overlay (if setup as an Identity).
 * **Duplicate**: Create a copy of an existing Visage.

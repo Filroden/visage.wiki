@@ -1,106 +1,45 @@
-This guide will walk you through installing the module and creating your first Visages. By the end of this page, you will have created a specific look for a character (an **Identity**) and a generic effect (a **Overlay**).
+# Mastering *Visage*
 
-## 1. Installation & Activation
+Welcome to the *Visage* tutorial series. It is designed to take you from your very first disguise all the way to building a fully automated, audio-visual setup.
 
-1. Open the **Add-on Modules** tab in the Foundry VTT Setup screen.
-2. Click the **Install Module** Button.
-3. Search for **Visage** and click **Install**.
-4. Launch your World.
-5. Go to the **Game Settings** tab  **Manage Modules**.
-6. Enable **Visage** and click **Save Module Settings**.
+Before you begin, here are a few things to keep in mind:
 
-## 2. Creating a Local Identity
+- **Progressive Learning:** The initial tutorials will walk you through almost every single click and menu needed to create a *Visage*. As you become more familiar with the UI, later tutorials will stop holding your hand and focus purely on the new concepts.
+- **Sequential Builds:** These tutorials are designed to be completed in order. Later tutorials might ask you to apply or modify *Visages* that you created in earlier lessons.
+- **Hidden Gems:** Pay close attention to the *Tips* sections in each tutorial. These contain useful advice that will help you unlock the true power of the module's system.
 
-Let’s create a "Wild Shape" or "Disguise" for a specific character. This is a **Local Visage** because it belongs to that specific Token (or Actor if the token is linked).
+   > **Tips:** Tips are formatted like this.
 
-**YouTube Tutorial:**\
-[![Tutorial video for creating a Wolf Form](https://img.youtube.com/vi/K9cUl7chrfo/0.jpg)](https://youtu.be/K9cUl7chrfo)
+- **Module Dependencies:** While the core features of *Visage* work out-of-the-box, *Part 2* and *Part 3* of this series will require you to use the *Sequencer* module. I also highly recommend having asset modules installed (like *JB2A* for spells/animations, *PSFX* for audio, and *FA Nexus* for token art) so you have assets available to use during the tutorials.
 
-### Step 1: Open the token's Visage Local Library
+## Tutorial Parts
 
-You can access an token's Visage Local Library in three ways:
+### Part 1: The Fundamentals (Appearances & Manual Control)
 
-* **From the Token HUD:** Right-click your token on the canvas, click the **Visage Icon** (a domino mask), and select the **Configure** button (the cog icon) at the top of the Visage Selector HUD.
+*Learn the difference between Identities and Overlays, Local and Global Visages, and how to use the Selector HUD, Visage Library, and Visage Editor.*
 
-  ![Open Visage Local Library from the Token HUD](https://github.com/Filroden/visage/blob/main/images/v3/local_library_token_control.png?raw=true)
+- **[[Tutorial 1]]: The Wolf Form (Local Identities)**
+- **[[Tutorial 2]]: The Enlarge Buff (Global Overlays)**
 
-* **From the Actor Sheet:** Click the **Visage** button in the window header of any open Actor sheet. It will either be in the header or inside the header's context menu depending on your system.
+### Part 2: Enhancing the Visuals (Lights, Dynamic Rings & Effects)
 
-  ![Accessing Local Library via Actor Sheet](https://github.com/Filroden/visage/blob/main/images/v3/actor_mode_appv1.png?raw=true)\
-  ![Accessing Local Library via Actor Sheet](https://github.com/Filroden/visage/blob/main/images/v3/actor_mode_appv2.png?raw=true)
+*Introduce Sequencer integration, and native Foundry lighting and dynamic rings.*
 
-* **From the Sidebar:** Right-click an Actor in the sidebar and select **Visage**.
+- **[[Tutorial 3]]: The Torch Bearer (Lighting & Sequencer Audio)**
+- **[[Tutorial 4]]: The Raging Barbarian (Sequencer Visuals)**
+- **[[Tutorial 5]]: The Faceless Horde (Using Wildcards)**
 
-  ![Accessing Local Library via Actor Sidebar](https://github.com/Filroden/visage/blob/main/images/v3/actpr_mode_sidebar.png?raw=true)
+### Part 3: The Automation Engine
 
-### Step 2: Create a new Visage
+*Tie Visages to real-time game events so the GM and players don't have to click anything.*
 
-1. Once the **Visage Local Library** is open, you will see it is empty.
-2. Click the **Create New Local Layer** button.
-3. The **Visage Editor** will open.
+- **[[Tutorial 6]]: The "Bloodied" Condition (Attribute Triggers)**
+- **[[Tutorial 7]]: The Magic Shield (Status / Active Effect Triggers)**
+- **[[Tutorial 8]]: Creatures of the Night (Event Triggers)**
 
-### Step 3: Configure the Visage
+### Part 4: The Power User
 
-Let’s make a simple change:
+*Manage your Visages efficiently and understand the strategy behind Automations.*
 
-1. **Reset**: By default, when you create a new Local Visage, it will use the your token's default settings. For this tutorial, click 'Reset Settings' to make sure we start with a blank slate.
-2. **Label:** Name it something distinct, e.g., *"Wolf Form"* or *"Server Disguise"*. This is the name that will only appear in the Library.
-3. **Mode:** Make sure the mode is set to "Identity" so that this Visage is applied as a change to the base token rather than as an overlay.
-4. **Image:** On the Appearance tab to the side of the preview stage, click the checkbox next to Image and click the file picker next to the image path. Find your chosen new look.
-5. **Scale (Optional):** Change the scale to `80` (smaller) or `150` (larger) to see how the preview updates.
-6. **Click "Save Local Layer":** The power of Visage is that any setting you do not set allows that Visage to inherit the property from the default token settings. So if you do not set name, or disposition, etc. it will just use the existing token's settings.
-
-   ![Wolf Form settings](https://github.com/Filroden/visage/blob/main/images/v3/wolf_form.png?raw=true)
-
-You will now see a new card in the Local Library representing this form.
-
-### Step 4: Applying the Visage
-
-Now that the form exists, let's use it during gameplay.
-
-1. Close the Gallery.
-2. Right-click your token to open the standard Foundry **Token HUD**.
-3. Click the **Visage Mask Icon**. This opens the **Selector HUD**.
-4. You will see your new *"Wolf Form"* tile next to the *"Default"* tile.
-5. **Click the Wolf Form tile.**
-
-Your token instantly transforms to match the new settings. To return to normal, open the Selector HUD again and click **Default**.
-
-## 3. Creating a Global Overlay
-
-Now let’s create an effect that the GM can use on *any* token, like "Enlarge".
-
-**YouTube Tutorial:**\
-[![Tutorial video for creating an Enlarge overlay](https://img.youtube.com/vi/sc4qCHCbulw/0.jpg)](https://youtu.be/sc4qCHCbulw)
-
-### Step 1: Open the Visage Global Library
-
-1. Look at the **Scene Controls** (the toolbar on the left of the screen).
-2. Click the **Token Controls** layer (the orange person icon).
-3. Click the **Visage's GLobal Library** tool (the domino mask icon).
-4. Notice the window is 🔵 Blue (for Global) rather than 🟡 Gold (Local).
-
-   ![Open Visage Global Library from the Scene Controls](https://github.com/Filroden/visage/blob/main/images/v3/global_library_scene_control.png?raw=true)
-
-### Step 2: Create the Overlay Visage
-
-1. Click **Create New Global Layer** button.
-2. **Label:** Name it *"Enlarge"*.
-3. **Image:** Leave this blank if you want to keep the token's original image.
-4. **Height and Width:** Click the checkboxes and enter 2 in each input.
-5. **Click "Save Global layer":** Again, anything left blank will inherit its settings. As an Overlay, it will inherit from any Overlay already under it in the stack, or from an Identity (if one is applied) or, finally, from the token's default settings.
-
-   ![Enlarge settings](https://github.com/Filroden/visage/blob/main/images/v3/enlarge.png?raw=true)
-
-### Step 3: Applying the Overlay
-
-There are two ways to apply a Overlay:
-
-1. **Drag and Drop:** Drag the Visage card from the Global Library window directly onto any token on the canvas.
-2. **Selection:** Select one or more tokens, then click the **Apply** (Tick/Play) button on the card in the Visage Global Library.
-
-Because this is a **Overlay**, it layers on top. If you apply *"Enlarge"* to your *"Wolf Form"*, you become an even larger wolf (see how the Wolf_form's 150% scale is preserved). If you revert the token to *"Default"*, you are still Enlarged until you remove the Overlay.
-
-## Note: Ghost Edit Protection
-
-If you try to edit your token settings normally while a Visage is active, Visage will temporarily revert the token so you edit the token's default settings, not the Visage. See [[Advanced Features]] for details.
+- **[[Tutorial 9]]: The Visage Librarian (Gallery Actions)**
+- **[[Tutorial 10]]: The Architect's Dilemma (Automation Strategy)**
