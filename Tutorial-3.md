@@ -1,6 +1,6 @@
 # Tutorial 3: The Torchbearer (Lighting & Audio)
 
-> **Goal:** Let's create a "Holding a Torch" effect. We are going to create an *Overlay* that adds a flickering light source to the token and plays a continuous crackling fire sound. This tutorial introduces the Effects tab inside the *Visage Editor* and the powerful *Sequencer* integration.
+**Goal:** Let's create a "Holding a Torch" effect. We are going to create an *Overlay* that adds a flickering light source to the token and plays a continuous crackling fire sound. This tutorial introduces the Effects tab inside the *Visage Editor* and the powerful *Sequencer* integration.
 
 ## Prerequisites
 
