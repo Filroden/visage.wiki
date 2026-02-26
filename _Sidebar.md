@@ -2,16 +2,16 @@
 
 - [[Home]]
 - [[Getting Started]]
-  - [[Tutorial 1]]: Creating a Local Identity (Wolf Form)
-  - [[Tutorial 2]]: Creating a Global Overlay (Enlarge)
-  - [[Tutorial 3]]: The Torch Bearer (Lighting & Sequencer Audio)
-  - [[Tutorial 4]]: The Raging Barbarian (Sequencer Visuals)
-  - [[Tutorial 5]]: The Faceless Horde (Using Wildcards)
-  - [[Tutorial 6]]: The "Bloodied" Condition (Attribute Triggers)
-  - [[Tutorial 7]]: The Magic Shield (Status / Active Effect Triggers)
-  - [[Tutorial 8]]: Creatures of the Night (Event Triggers)
-  - [[Tutorial 9]]: The Visage Librarian (Gallery Actions)
-  - [[Tutorial 10]]: The Architect's Dilemma (Automation Strategy)
+  - [[Tutorial 1]]: Creating a Local Identity
+  - [[Tutorial 2]]: Creating a Global Overlay
+  - [[Tutorial 3]]: Lighting & Sequencer Audio
+  - [[Tutorial 4]]: Sequencer Visuals
+  - [[Tutorial 5]]: Using Wildcards
+  - [[Tutorial 6]]: Attribute Conditions
+  - [[Tutorial 7]]: Status / Active Effect Conditions
+  - [[Tutorial 8]]: Event Conditions
+  - [[Tutorial 9]]: Library Actions
+  - [[Tutorial 10]]: Automation Strategy
 - [[Game Settings]]
 - [[The Visage Selector HUD]]
 - [[The Visage Library]]
