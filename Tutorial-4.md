@@ -1,6 +1,6 @@
 # Tutorial 4: The Raging Barbarian (Sequencer Visuals)
 
-> **Goal:** Let's give a barbarian a terrifying entrance when they rage! We are going to create an *Overlay* that plays a one-time effect over the token, leaves a persistent aura swirling underneath them, and slightly increases their physical size. Then, we will learn how to manipulate the *Visage Selector HUD* to control which effect takes priority when multiple overlays are stacked.
+**Goal:** Let's give a barbarian a terrifying entrance when they rage! We are going to create an *Overlay* that plays a one-time effect over the token, leaves a persistent aura swirling underneath them, and slightly increases their physical size. Then, we will learn how to manipulate the *Visage Selector HUD* to control which effect takes priority when multiple overlays are stacked.
 
 ## Prerequisites
 
