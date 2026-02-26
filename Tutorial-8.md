@@ -1,6 +1,6 @@
 # Tutorial 8: Creatures of the Night (Event Triggers)
 
-> **Goal:** Let's create a monster that only reveals its true form when the sun goes down. We are going to create an *Identity* that automatically swaps a token's artwork to a Vampire whenever the scene's darkness level gets too high.
+**Goal:** Let's create a monster that only reveals its true form when the sun goes down. We are going to create an *Identity* that automatically swaps a token's artwork to a Vampire whenever the scene's darkness level gets too high.
 
 ## Prerequisites
 
