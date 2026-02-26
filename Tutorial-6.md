@@ -1,6 +1,6 @@
 # Tutorial 6: The "Bloodied" Condition (Attribute Triggers)
 
-> **Goal:** Let's make the game react to the players. We are going to create a "Bloodied" *Overlay* that automatically applies itself whenever a token drops to 50% of its maximum hit points, and automatically removes itself when they are healed. This tutorial introduces the powerful Automation Engine and the *Attribute Picker*.
+**Goal:** Let's make the game react to the players. We are going to create a "Bloodied" *Overlay* that automatically applies itself whenever a token drops to 50% of its maximum hit points, and automatically removes itself when they are healed. This tutorial introduces the powerful Automation Engine and the *Attribute Picker*.
 
 ## Prerequisites
 
