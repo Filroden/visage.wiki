@@ -1,6 +1,6 @@
 # Tutorial 10: The Architect's Dilemma (Automation Strategy & Data Mining)
 
-> **Goal:** To master *Visage*, you need to think like an architect. This tutorial will teach you *where* to place your automations to keep your game running efficiently, how to use selective conditions, and how to use the browser console to find hidden "Derived" attributes that don't appear in the standard *Attribute Picker*.
+**Goal:** To master *Visage*, you need to think like an architect. This tutorial will teach you *where* to place your automations to keep your game running efficiently, how to use selective conditions, and how to use the browser console to find hidden "Derived" attributes that don't appear in the standard *Attribute Picker*.
 
 ## Prerequisites
 
