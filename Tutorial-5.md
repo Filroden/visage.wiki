@@ -1,6 +1,6 @@
 # Tutorial 5: The Faceless Horde (Using Wildcards)
 
-> **Goal:** Let's create a "Zombie" Identity that looks different every time it is applied. This tutorial introduces Wildcards, allowing you to instantly generate a diverse horde of monsters using a single *Visage* without having to manually assign art to every individual token.
+**Goal:** Let's create a "Zombie" Identity that looks different every time it is applied. This tutorial introduces Wildcards, allowing you to instantly generate a diverse horde of monsters using a single *Visage* without having to manually assign art to every individual token.
 
 ## Prerequisites
 
