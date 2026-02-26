@@ -1,6 +1,6 @@
 # Tutorial 2: Creating a Global Overlay (the Enlarge Buff)
 
-> **Goal:** Let's create an "Enlarge" effect that can be used on any character or monster. We are going to create a *Visage* that increases a token's size while keeping its original artwork. This is a *Global Visage* because it lives in the world's shared library, and it is an *Overlay* because it modifies the token without replacing its core identity.
+**Goal:** Let's create an "Enlarge" effect that can be used on any character or monster. We are going to create a *Visage* that increases a token's size while keeping its original artwork. This is a *Global Visage* because it lives in the world's shared library, and it is an *Overlay* because it modifies the token without replacing its core identity.
 
 ## Prerequisites
 
