@@ -1,6 +1,6 @@
 # Tutorial 7: The Magic Shield (Status / Active Effect Triggers)
 
-> **Goal:** Let's create a magical barrier that physically appears on the canvas when a character casts a shield spell. We are going to create an *Overlay* that automatically applies a visual effect whenever a token gains the "Magic Shield" status, and removes itself when the spell ends.
+**Goal:** Let's create a magical barrier that physically appears on the canvas when a character casts a shield spell. We are going to create an *Overlay* that automatically applies a visual effect whenever a token gains the "Magic Shield" status, and removes itself when the spell ends.
 
 ## Prerequisites
 
