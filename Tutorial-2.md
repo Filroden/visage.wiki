@@ -17,6 +17,8 @@
 
 ## Step-by-Step Guide
 
+![Tutorial 2 Visage settings](https://github.com/Filroden/visage/blob/main/images/tutorial_02_01.png)
+
 ### Phase 1: Creating the *Visage*
 
 1. **Open the *Global Visage Library*:** Go to the Token Controls menu on the left side of the screen and click the *Visage Icon* (the domino mask). This opens the *Global Library*(identifiable by its blue theme).

@@ -16,6 +16,8 @@
 
 ## Step-by-Step Guide
 
+![Tutorial 3 Visage settings](https://github.com/Filroden/visage/blob/main/images/tutorial_03_01.png)
+
 ### Phase 1: Setting up the Light Source
 
 1. **Create a New Visage:** Open either your *Local Library* or the *Global Library* and create a new *Visage*. Name it "Torch" and ensure the Mode is set to *Overlay*.

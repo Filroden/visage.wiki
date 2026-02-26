@@ -17,6 +17,8 @@
 
 ## Step-by-Step Guide
 
+![Tutorial 1 Visage settings](https://github.com/Filroden/visage/blob/main/images/tutorial_01_01.png)
+
 ### Phase 1: Creating the *Visage*
 
 1. **Open the token's *Visage Library*:** You can access a token's *Visage Library* in three ways:
