@@ -1,6 +1,6 @@
 # Tutorial 9: The Visage Librarian (Gallery Actions)
 
-> **Goal:** As your collection of *Visages* grows, you will need to know how to manage them efficiently. This tutorial covers the advanced actions hidden inside the *Visage Library's* popup menu, teaching you how to duplicate effects, share *Visages* between players and the GM, make permanent character changes, and safely back up your library.
+**Goal:** As your collection of *Visages* grows, you will need to know how to manage them efficiently. This tutorial covers the advanced actions hidden inside the *Visage Library's* popup menu, teaching you how to duplicate effects, share *Visages* between players and the GM, make permanent character changes, and safely back up your library.
 
 ## Prerequisites
 
