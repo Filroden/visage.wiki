@@ -17,6 +17,8 @@
 
 ## Step-by-Step Guide
 
+![Tutorial 4 Visage settings](https://github.com/Filroden/visage/blob/main/images/tutorial_04_01.png)
+
 ### Phase 1: Token Size and the Persistent Aura
 
 1. **Create a New Visage:** Open your *Local Library* or the *Global Library* and create a new *Visage*. Name it "Rage" and ensure the Mode is set to *Overlay*.
