@@ -15,6 +15,8 @@
 
 ## Step-by-Step Guide
 
+![Tutorial 5 Visage settings](https://github.com/Filroden/visage/blob/main/images/tutorial_05_01.png)
+
 ### Phase 1: Creating the Wildcard Identity
 
 1. **Create a New Visage:** Open the *Global Library* (the blue window) and click *Create New Global Layer*.
