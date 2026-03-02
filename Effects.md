@@ -4,8 +4,11 @@ The Effects tab allows you to configure dynamic rings, light sources, and (if yo
 
 The tab is organised as follows:
 
-- **Transition Timing**: If you have any visual or audio effects then this bar will be automatically enabled. You can set effect or token appearance changes to happen first and set a delay of between 0.1 and 3.0s between the two.
+- **Timeline**: Open the Effect Timeline where you can drag visual and audio effect start times relative to the token appearance change.
 - **Add Visual / Add Audio**: Buttons to create new visual and audio effects.
+
+  > Note: Timeline and the Add Visual and Add Audio buttons will only show if you have the *Sequencer* module enabled.
+
 - **Dynamic Ring**: This card has only one control, **Visibility**. You can toggle the visibility of the dynamic ring on and off.
 - **Light source**: This card has only one control, **Visibility**. You can toggle the visibility of the light source on and off. You can only change the light source settings if you toggle visibility on.
 - **Foreground visual effects**
@@ -41,6 +44,7 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 
 - **Label:** An internal name for the effect to help you identify it in the stack.
 - **Path:** The file path to the effect. You can use the File Picker to select a local file, or the Sequencer Database button to browse the Sequencer library and copy the Database Key. You can use partial keys and Visage will randomly select any effect that matches the partial key.
+- **Delay Start (s):** Set how long *before* (negative) or *after* (positive) you want the effect to start compared to the token's appearance change. This setting is in seconds.
 
 **Visual Settings:**
 
@@ -53,3 +57,10 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 **Audio Settings:**
 
 - **Volume:** Controls the playback volume of the sound effect relative to your global volume settings.
+- **Fade In/Out (ms)**: Set how quickly the audio's volume fades in or out. Set it to 0 for no fading. This setting is in milliseconds.
+
+## The Timeline
+
+Visual and audio effects can also be set using the Timeline. Drag the effect's block along the timeline. If blocks overlap, the timeline will stack them so they are always visible. Changes made inside the Timeline update each effect's delay setting.
+
+![Visage Timeline](https://github.com/Filroden/visage/blob/main/images/local_timeline.png)
