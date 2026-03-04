@@ -54,6 +54,14 @@ Each Visage Card contains actions. The first three (apply, edit and mode) are al
 
 * **Apply as {Identity/Overlay}:** Apply the Visage as an Identity (if it is setup as an Overlay) and as an Overlay (if setup as an Identity).
 * **Duplicate**: Create a copy of an existing Visage.
+* **Copy Macro API:** Copy a formatted API command to your clipboard (complete with a human-readable comment), allowing you to trigger specific Visages from your own external scripts.
+
+  Example:
+
+  ```javascript
+  game.modules.get("visage").api.apply(token.id, "rx4wAmJiS8KLAGZ7"); // Applies: "Burning Filroden"
+  ```
+
 * **Promote to Global Library**: As a GM, do you like a particular look one of your players has made and want to use it on other tokens? Simply "Promote" (copy) it to the Global Library.
 * **Copy to Local Library of selected token(s)**: As a GM, you can also do the reverse, and transfer a Global Visage to the selected token(s)'s Local Library, giving that player the freedom to use it from their Selector HUD.
 * **Export Visage**: Export the chosen Visage.

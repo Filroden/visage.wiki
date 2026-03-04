@@ -5,23 +5,24 @@ The Effects tab allows you to configure dynamic rings, light sources, and (if yo
 The tab is organised as follows:
 
 - **Timeline**: Open the Effect Timeline where you can drag visual and audio effect start times relative to the token appearance change.
-- **Add Visual / Add Audio**: Buttons to create new visual and audio effects.
+- **Add Visual / Add Audio / Add Macro**: Buttons to create new visual and audio effects or call macros.
 
-  > Note: Timeline and the Add Visual and Add Audio buttons will only show if you have the *Sequencer* module enabled.
+  > Note: The Add Visual and Add Audio buttons will only show if you have the *Sequencer* module enabled.
 
-- **Dynamic Ring**: This card has only one control, **Visibility**. You can toggle the visibility of the dynamic ring on and off.
-- **Light source**: This card has only one control, **Visibility**. You can toggle the visibility of the light source on and off. You can only change the light source settings if you toggle visibility on.
+- **Dynamic Ring**
+- **Light source**
 - **Foreground visual effects**
 - **Background visual effects**
 - **Audio effects**
+- **Macros**
 
-Each Visual and Audio Effect Card has three controls:
+Effect Cards has up to three controls:
 
 - **Loop playback:** Toggle this control on (default) to play the effect on a continuous loop. Toggle it off to only play it once, when the Visage is applied.
 - **Visibility:** You can toggle the visibility of each effect on and off. This affects both the live preview and the Visage itself. It allows you to create additional affects and enable/disable them without having to delete and recreate them.
 - **Delete effect:** You can also delete each effect. A confirmation warning will appear.
 
-   > *Note: You can apply any number of visual or audio effects to the Visage on this tab, but only one dynamic ring and one light source can be configured.*
+   > *Note: You can apply any number of visual or audio effects to the Visage or call as many macros as you want on this tab, but only one dynamic ring and one light source can be configured.*
 
 The order of effects can be changed within each group by dragging and dropping them. You can also move visual effects between the foreground and background groups and the module will automatically change the effect to appear either above or below the token.
 
@@ -44,7 +45,7 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 
 - **Label:** An internal name for the effect to help you identify it in the stack.
 - **Path:** The file path to the effect. You can use the File Picker to select a local file, or the Sequencer Database button to browse the Sequencer library and copy the Database Key. You can use partial keys and Visage will randomly select any effect that matches the partial key.
-- **Delay Start (s):** Set how long *before* (negative) or *after* (positive) you want the effect to start compared to the token's appearance change. This setting is in seconds.
+- **Start Delay (s):** Set how long *before* (negative) or *after* (positive) you want the effect to start compared to the token's appearance change. This setting is in seconds.
 
 **Visual Settings:**
 
@@ -59,8 +60,14 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 - **Volume:** Controls the playback volume of the sound effect relative to your global volume settings.
 - **Fade In/Out (ms)**: Set how quickly the audio's volume fades in or out. Set it to 0 for no fading. This setting is in milliseconds.
 
+**Macro Settings:**
+
+- **Label:** An internal name for the effect to help you identify it in the stack.
+- **Macro UUID:** The FOundry UUID for the macro (e.g., `Macro.2rLaa0AlFD9KDdgl`).
+- **Start Delay (s):** Set how long *before* (negative) or *after* (positive)  the token's appearance change you want to call the macro. This setting is in seconds.
+
 ## The Timeline
 
-Visual and audio effects can also be set using the Timeline. Drag the effect's block along the timeline. If blocks overlap, the timeline will stack them so they are always visible. Changes made inside the Timeline update each effect's delay setting.
+Visual, audio and macro effects can also be set using the Timeline. Drag the effect's block along the timeline. If blocks overlap, the timeline will stack them so they are always visible. Changes made inside the Timeline update each effect's delay setting.
 
 ![Visage Timeline](https://github.com/Filroden/visage/blob/main/images/local_timeline.png)

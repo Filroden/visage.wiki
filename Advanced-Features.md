@@ -92,6 +92,29 @@ Returns an array of all Visage data objects (Local and Global) available to this
 
 Resolves a wildcard path string or S3 URL into a concrete file path.
 
+### Broadcast Hooks
+
+Visage automatically broadcasts its state changes globally using standard Foundry Hooks. Other module developers or GM world scripts can listen to these hooks to trigger external logic (like chat messages, mechanical updates, or soundboards) without needing to attach individual macro effects to every Visage.
+
+* **`visageApplied`**: Fires when a Visage is successfully applied.
+  * **Signature:** `Hooks.on("visageApplied", (token, visageData) => { ... })`
+* **`visageRemoved`**: Fires when a specific Visage layer is removed from a token.
+  * **Signature:** `Hooks.on("visageRemoved", (token, visageId) => { ... })`
+* **`visageReverted`**: Fires when a token's stack is completely cleared and restored to its default state.
+  * **Signature:** `Hooks.on("visageReverted", (token) => { ... })`
+
+**Example Usage:**
+
+```javascript
+// Automatically announce all transformations in the chat
+Hooks.on("visageApplied", (token, visageData) => {
+    ChatMessage.create({
+        speaker: ChatMessage.getSpeaker({ token: token.document }),
+        content: `<i>${token.name} transforms into <b>${visageData.label}</b>!</i>`
+    });
+});
+```
+
 ---
 
 ### Data Schema (`changes` object)
@@ -145,7 +168,7 @@ const changes = {
     }
   },
 
-  // Sequencer Effects (New in v3.0)
+  // Sequencer & Macro Effects (Updated in v4.2)
   effects: [
     {
       id: "fire_aura",
@@ -154,13 +177,21 @@ const changes = {
       scale: 1.5,
       opacity: 0.8,
       zOrder: "below",           // "above" or "below"
-      blendMode: "screen"
+      blendMode: "screen",
+      delay: -1.0                // Starts 1 second BEFORE the token transforms
     },
     {
       id: "fire_sound",
       type: "audio",
       path: "sounds/fire_loop.ogg",
-      opacity: 0.5               // Volume
+      opacity: 0.5,              // Volume
+      delay: 0                   // Starts exactly as the token transforms
+    },
+    {
+      id: "fire_damage_macro",
+      type: "macro",
+      uuid: "Macro.a1b2c3d4e5",  // The specific Foundry Document UUID
+      delay: 1.5                 // Executes 1.5 seconds AFTER the token transforms
     }
   ]
 };
