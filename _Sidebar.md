@@ -19,7 +19,7 @@
   - [[Appearance]]
   - [[Effects]]
   - [[Automation]]
-- [[System/Module Compatibility Notes]]
+- [[System & Module Compatibility Notes]]
 - [[Advanced Features]]
 - [[Example Macros]]
 
