@@ -1,19 +1,22 @@
-The Effects tab allows you to configure dynamic rings, light sources, and (if you have the Sequencer module enabled) visual and audio effects.
+The Effects tab allows you to configure dynamic rings, light sources, and (if you have the Sequencer or Token Magic FX modules enabled) visual, audio, and shader effects.
+
+## The Effects Tab
 
 ![Visage Local Editor Effects Tab](https://github.com/Filroden/visage/blob/main/images/local_editor_effects.png)
 
 The tab is organised as follows:
 
 - **Timeline**: Open the Effect Timeline where you can drag visual and audio effect start times relative to the token appearance change.
-- **Add Visual / Add Audio / Add Macro**: Buttons to create new visual and audio effects or call macros.
+- **Add Visual / Add Audio / Add Filter / Add Macro**: Buttons to create new effects or call macros.
 
-  > Note: The Add Visual and Add Audio buttons will only show if you have the *Sequencer* module enabled.
+  > Note: The Add Visual and Add Audio buttons will only show if you have the *Sequencer* module enabled. The Add Filter button will only show if you have the *Token Magic FX* module enabled.
 
 - **Dynamic Ring**
 - **Light source**
 - **Foreground visual effects**
 - **Background visual effects**
 - **Audio effects**
+- **TokenMagic Filters**
 - **Macros**
 
 Effect Cards has up to three controls:
@@ -60,7 +63,15 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 - **Volume:** Controls the playback volume of the sound effect relative to your global volume settings.
 - **Fade In/Out (ms)**: Set how quickly the audio's volume fades in or out. Set it to 0 for no fading. This setting is in milliseconds.
 
-**Macro Settings:**
+### The TokenMagic Filter Inspector
+
+- **Label:** An internal name for the filter to help you identify it in the stack.
+- **Filter Preset:** A dropdown menu containing all registered Token Magic FX presets (including any custom ones you have created).
+- **Start Delay (s):** Set how long *before* (negative) or *after* (positive) the token's appearance change you want the filter to apply. This setting is in seconds.
+
+> **Important Preview Note:** Token Magic FX uses WebGL shaders that strictly require a physical token on the active canvas to render. Because of this, **filters cannot be previewed in the Visage Editor's Live Preview Stage**. A warning banner will appear in the inspector to remind you of this. To see the filter in action, simply apply the Visage to a token on the scene.
+
+### The Macro Inpsector
 
 - **Label:** An internal name for the effect to help you identify it in the stack.
 - **Macro UUID:** The FOundry UUID for the macro (e.g., `Macro.2rLaa0AlFD9KDdgl`).
@@ -68,6 +79,6 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 
 ## The Timeline
 
-Visual, audio and macro effects can also be set using the Timeline. Drag the effect's block along the timeline. If blocks overlap, the timeline will stack them so they are always visible. Changes made inside the Timeline update each effect's delay setting.
+Visual, audio, macro, and filter effects can also be set using the Timeline. Drag the effect's block along the timeline. If blocks overlap, the timeline will stack them so they are always visible. Changes made inside the Timeline automatically update each effect's delay setting.
 
 ![Visage Timeline](https://github.com/Filroden/visage/blob/main/images/local_timeline.png)
