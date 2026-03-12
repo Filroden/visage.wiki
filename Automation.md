@@ -41,10 +41,11 @@ This condition monitors broader environmental or system events.
 - **Event Type:** Select the event to monitor.
   - **Combat Encounter:** Set a condition for when a token starts or leaves combat.
   - **Token Elevation:** Set an elevation threshold as a condition.
+  - **Token Facing:** Set a condition if the token's rotation is between or outside two angles.
   - **Scene Darkness:** Set a condition based on scene darkness levels (to simulate day/night transitions, etc).
   - **Scene Global Illumination:** Allow a Visage to be applied if the scene's global illumination is on or off.
   - **Scene Region:** Set conditions if the token is inside or outside a region (using either the Region's ID or its name).
   - **Targeted by Player:** Automate a Visage if the token is being targeted or not.
   - **Time of Day:** Automate a Visage based on the Foundry world clock and whether it should apply when it is inside or outside the specified time window.
   - **Scene Weather:** Change your token based on the scene's current weather effect.
-- **Operator & Value:** Configure the threshold. For example, setting Scene Darkness to `> (Greater than)` `0.5` triggers the Visage when the scene transitions to twilight/night.
+- **Dynamic Inputs**: The available operator and value fields will change automatically depending on the Event Type you select. For example, setting Scene Darkness provides a mathematical threshold (`> 0.5`), whereas Scene Weather simply asks if the weather is `Active` or `Inactive`.
