@@ -45,4 +45,5 @@ This condition monitors broader environmental or system events.
   - **Scene Global Illumination:** Allow a Visage to be applied if the scene's global illumination is on or off.
   - **Scene Region:** Set conditions if the token is inside or outside a region (using either the Region's ID or its name).
   - **Targeted by Player:** Automate a Visage if the token is being targeted or not.
+  - **Time of Day:** Automate a Visage based on the Foundry world clock and whether it should apply when it is inside or outside the specified time window.
 - **Operator & Value:** Configure the threshold. For example, setting Scene Darkness to `> (Greater than)` `0.5` triggers the Visage when the scene transitions to twilight/night.

@@ -13,6 +13,13 @@ Currently the module includes the following Visage packs:
 * **Dispositions:** Friendly, neutral, hostile and secret.
 * **Rotation Lock:** Lock on or off.
 
+## Calendar Configuration
+
+If your world uses a custom calendar, you can define the fundamental passage of time here to ensure time-based Visage automations calculate correctly.
+
+* **Hours in a Day:** Defines the total hours in a single planetary day. Defaults to 24.
+* **Minutes in an Hour:** Defines the number of minutes in a standard hour. Defaults to 60.
+
 ## Export Diagnostic Log
 
 Click this button to generate a JSON file containing your environment details, active modules, and Visage data to help the developer troubleshoot bugs.
