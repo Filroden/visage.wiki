@@ -67,11 +67,24 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 
 - **Label:** An internal name for the filter to help you identify it in the stack.
 - **Filter Preset:** A dropdown menu containing all registered Token Magic FX presets (including any custom ones you have created).
+- **Custom JSON Payload:** For power users, you can input a raw JSON array to define bespoke WebGL filters. *Note: If this field is populated, it will completely override any selection made in the Filter Preset dropdown.*
 - **Start Delay (s):** Set how long *before* (negative) or *after* (positive) the token's appearance change you want the filter to apply. This setting is in seconds.
+
+> **Strict JSON Formatting for Custom Payloads:** If you are copying filter parameters directly from a standard TokenMagic FX macro, be aware that Visage requires **Strict JSON**. Standard JavaScript objects (which are often used in Foundry macros) will fail to parse and will be ignored by the module.
+>
+> **Converting Macro Code to JSON:** Visage includes an "Auto-Format" button right above the Custom Payload text box. You do not need to edit the code—simply paste the entire standard TokenMagic macro directly into the box and click the button. Visage will automatically strip away the macro wrapper, extract the core filter parameters, fix any missing quotes, and convert Hex colors to Decimal for you.
+>
+>Alternatively, if you want to convert the code yourself before pasting it into Foundry, you can use the F12 Developer Console in your browser:
+>
+>1. Press F12 to open your browser tools and navigate to the Console tab.
+>2. Type `JSON.stringify(`
+>3. Paste your raw TokenMagic array.
+>4. Type `)` and press Enter.
+>5. The console will output a perfectly formatted, strict JSON string that you can safely paste into Visage.
 
 > **Important Preview Note:** Token Magic FX uses WebGL shaders that strictly require a physical token on the active canvas to render. Because of this, **filters cannot be previewed in the Visage Editor's Live Preview Stage**. A warning banner will appear in the inspector to remind you of this. To see the filter in action, simply apply the Visage to a token on the scene.
 
-### The Macro Inpsector
+### The Macro Inspector
 
 - **Label:** An internal name for the effect to help you identify it in the stack.
 - **Macro UUID:** The FOundry UUID for the macro (e.g., `Macro.2rLaa0AlFD9KDdgl`).

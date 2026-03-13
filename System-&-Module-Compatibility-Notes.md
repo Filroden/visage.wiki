@@ -30,17 +30,31 @@ To prevent accidental data corruption, Visage features an automated safety workf
 
 * **Manual Restore (Safety Net)**: If you close the Mass Edit window and change your mind, or accidentally dismiss the final restore prompt, you can manually trigger the restoration loop by running this command in a Foundry script macro or your browser console (F12):
 
-   ```
+   ```javascript
    game.modules.get("visage").api.restoreMassEdit()
    ```
 
-### Token Magic FX
+### Token Magic FX (TMFX)
 
-Visage natively integrates with Token Magic FX, allowing you to attach advanced WebGL shader effects directly to your Visage stacks. Visage manages the complete lifecycle of these effects: when the Visage is applied, the filters are drawn on the token; when the Visage is removed or hidden, Visage automatically cleans up its specific filters without accidentally deleting any manual filters you may have applied to the token.
+#### Applying Token Magic FX: Filters vs. Macros
 
-**Note on Custom Filters:** To keep the user interface fast and clean, Visage deliberately hooks into Token Magic FX's **preset system**. It does not provide a native UI to build complex custom filters from scratch (e.g., configuring custom oscillation curves or colour matrices) inside the Visage Editor.
+Visage provides two distinct ways to trigger Token Magic FX (TMFX) visual effects, but they handle lifecycle management very differently. Understanding this difference is crucial for building clean, automated Visages.
 
-If you want to use a bespoke filter, simply configure it and save it as a custom preset within the Token Magic FX module first. It will then automatically appear in the Visage Editor's preset dropdown for you to use.
+1. The "Add Filter" Button (Recommended)
+
+   This is the native integration. When you apply a TMFX effect using the **Add Filter** button (selecting a Core Preset, a Community Gallery Preset, or pasting a Custom JSON Payload), Visage maintains complete control over that effect.
+
+   * **Lifecycle Managed:** Visage assigns a unique tracking ID to the filter.
+   * **Auto-Cleanup:** When the Visage is removed, toggled off, or overwritten by a new Identity mask, Visage explicitly commands TMFX to delete that specific filter, leaving everything else untouched.
+
+2. The "Add Macro" Button (Unmanaged)
+
+   Macros are powerful, but they act as a "black box". When you use **Add Macro** to trigger a custom TMFX script, Visage simply pushes the button to run your code. It does not know *what* your code actually does (whether it spawned a fire effect, played a sound, or sent a chat message).
+
+   * **Lifecycle Unmanaged:** Because Visage cannot read the contents of your macro, it cannot automatically clean up the effects it creates.
+   * **Manual Cleanup Required:** If you apply a TMFX effect via a macro, that effect will permanently stay on the token even after the Visage is removed, unless you manually clear it or write a secondary "On Exit" macro to remove it or an "on Entry" macro to clear pre-existing filters. It is also recommended to add a small time delay to the macro so that any token's appearance changes have been applied and the TMFX filter uses the new appearance properties.
+
+**Best Practice:** Always use **Add Filter** for TMFX effects to ensure Visage can automatically clean up the canvas when the scene changes!
 
 ### Tokenizer
 
