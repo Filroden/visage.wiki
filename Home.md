@@ -57,24 +57,6 @@ Visage was built with users in mind, offering three distinct tools:
 
    ![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/visage_selector_hud.png)
 
-## Documentation & How-To Guides
-
-Visage is a powerful tool with a lot of depth. For full tutorials, macro API documentation, and setup guides, **[please visit the Visage Wiki](https://github.com/Filroden/visage/wiki)**.
-
 ## Troubleshooting & Bug Reports
 
 If you encounter an issue, please use the **Export Diagnostic Log** button located in the Visage module settings. This will download a JSON file containing your environment details and token state, which you can attach to your bug report to help me fix it faster.
-
-## Recommended Modules
-
-To get the absolute most out of Visage, I highly recommend installing the following modules:
-
-* **[Sequencer](https://foundryvtt.com/packages/sequencer)**: Required if you wish to attach visual or audio effects to a Visage.
-* **[Token Magic FX](https://foundryvtt.com/packages/tokenmagic)**: Allows you to attach advanced WebGL filters and shader presets to your Visages.
-* **[JB2A - Jules & Ben's Animated Assets](https://foundryvtt.com/packages/JB2A_DnD5e)**: Provides a massive library of visual assets pre-registered into the Sequencer Database.
-* **[PSFX - Peri's Sound Effects](https://foundryvtt.com/packages/psfx)**: The audio equivalent to JB2A. Amazing sound effects perfectly formatted for VTT use.
-* **[FA Nexus](https://foundryvtt.com/packages/fa-nexus)**: An in-game asset browser for Forgotten Adventures' extensive top-down token library.
-
-## Licence
-
-Software and associated documentation files in this repository are covered by an [MIT License](LICENSE.md).
