@@ -1,8 +1,10 @@
-The **Visage Selector HUD** is your primary tool for controlling your token's appearance during gameplay. It is designed to be lightweight and fast, allowing you to swap Identities or add/remove Overlays without opening a configuration window and changing settings each time.
+The **Visage Selector HUD** is the main tool for controlling your token's appearance during gameplay. It is designed to be lightweight and fast, allowing you to swap Identities or add/remove/hide Overlays without opening a configuration window and changing settings each time.
 
 To access the Visage Selector HUD, right-click any token you own on the canvas to open the standard Foundry Token HUD, then click the **Visage Icon**.
 
 ![Visage icon on token HUD](https://github.com/Filroden/visage/blob/main/images/local_library_token_control.png)
+
+The Selector HUD opens as a floating panel and positions itself next to the Token, either to its left or right depending on the space available. The HUD includes a **Pin toggle**, allowing you to switch it to a standard, resizable window.
 
 ## The Visage Selector HUD layout
 
@@ -15,6 +17,9 @@ To access the Visage Selector HUD, right-click any token you own on the canvas t
 - **Current Overlays layers:** Next, if any Overlays are active on the token, they are shown at the top. Each Overlay can be dismissed individually by clicking its Close icon (X), or all Overlays removed by clicking "Remove All Layers". Local Overlays are shown in 🟡 gold, and Global Overlays (applied by the GM) are shown in 🔵 blue. Overlays can be re-ordered by dragging and dropping them. You can also toggle an Overlay on/off. If any one-time effects are set up for the Overlay, they will replay if shown again.
 - **Local Identities:** Next is a grid of tiles which can be applied as Identities.
 - **Local Overlays:** Finally, there is a grid of tiles which can be applied as Overlays.
+- **Quick Visages:** If you have selected a **Quick Visage Image Directory** in the game settings, any images in that folder or its sub-folders that match the token's name will be shown in a simple grid below the Identities and Overlays. Clicking one of these images will create a new Local Identity and apply it to the token immediately.
+
+  ![Visage Selector HUD in window mode showing the Quick Visage grid](https://github.com/Filroden/visage/blob/main/images/visage_selector_hud_quick_visages.png)
 
 ### The Visage Tiles
 
