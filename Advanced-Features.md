@@ -117,84 +117,183 @@ Hooks.on("visageApplied", (token, visageData) => {
 
 ---
 
-### Data Schema (`changes` object)
+### Data Schema Reference
 
-When manipulating Visage data directly, the `changes` object defines the visual modifications.
+When creating or manipulating Visage data directly via macros or the API, your payload must strictly conform to the unified Visage Data Model. Any deviations, incorrect data types, or unregistered properties will be rejected by the validation engine.
 
-* **name** (string): Token name override.
-* **texture** (object): `{ src: "path.png" }`.
-* **scale** (number): Atomic scale override (e.g. 1.5 for 150%).
-* **mirrorX / mirrorY** (boolean): Horizontal/Vertical flip state.
-* **alpha** (number): Token opacity (0.0 to 1.0).
-* **lockRotation** (boolean): Lock the token image rotation.
-* **width / height** (number): Grid dimensions.
-* **disposition** (number): Token disposition constant.
-* **ring** (object): Dynamic Token Ring configuration.
-* **effects** (array): List of Sequencer effects to play.
+#### 1. Root Properties
 
-### Complete Data Example
+| Property | Type | Default | Description |
+| --- | --- | --- | --- |
+| `id` | String | `null` | Unique 16-character string. Automatically generated if omitted. |
+| `label` | String | `"New Visage"` | **Required.** The human-readable name in the library. |
+| `category` | String | `null` | Folder/category grouping. |
+| `tags` | Array<String> | `[]` | Array of string tags for filtering. |
+| `mode` | String | `"identity"` | Must be `"identity"` or `"overlay"`. |
+| `public` | Boolean | `false` | If true, the Visage is visible in the player HUD. |
 
-Here is a complete example configuration illustrating a "Burning Ghost" appearance that uses Identity properties, Dynamic Ring, and Sequencer Effects.
+#### 2. Visual Changes (`changes` object)
 
-```javascript
-// Example 'changes' object structure
-const changes = {
-  // Core Token Data
-  name: "Burning Ghost",         // Name override
-  disposition: 1,                // 1=Friendly, 0=Neutral, -1=Hostile, -2=Secret
-  width: 2,                      // Grid units (2x2)
-  height: 2,
-  
-  // Visual Appearance
-  texture: {
-    src: "path/to/ghost_token.webp"
+This object defines the physical and visual modifications applied to the token.
+
+| Property | Type | Description |
+| --- | --- | --- |
+| `name` | String | Token name override. |
+| `width` / `height` / `depth` | Number | Token grid dimensions (X, Y) and V14 elevation (Z/depth). |
+| `scale` | Number | Atomic scale override (e.g., `1.5` for 150%). |
+| `alpha` | Number | Token opacity (`0.0` to `1.0`). |
+| `lockRotation` | Boolean | Locks the token image rotation so it does not turn with facing. |
+| `disposition` | Number | Token disposition (`1` Friendly, `0` Neutral, `-1` Hostile, `-2` Secret). |
+| `mirrorX` / `mirrorY` | Boolean | Forces horizontal or vertical mirroring. |
+| `portrait` | String | File path to overwrite the Actor's character sheet portrait. |
+| `texture` | Object | Standard Foundry texture object (`src`, `scaleX`, `scaleY`, `anchorX`, `anchorY`). |
+| `light` | Object | Standard Foundry light emission object. |
+| `ring` | Object | Dynamic Token Ring configuration. *See Ring Properties below.* |
+
+#### 3. Dynamic Ring Properties (`changes.ring`)
+
+| Property | Type | Description |
+| --- | --- | --- |
+| `enabled` | Boolean | Activates the dynamic ring. |
+| `colors.ring` | Hex String | Hexadecimal colour code for the ring frame (e.g., `"#FF0000"`). |
+| `colors.background` | Hex String | Hexadecimal colour code for the ring background. |
+| `subject.texture` | String | File path for the pop-out subject art. |
+| `subject.scale` | Number | Scale multiplier for the subject art. |
+| `effects` | Number | Bitmask for ring animations (`2`=Pulse, `4`=Gradient, `8`=Wave, `16`=Invis). |
+
+#### 4. Effects Array (`changes.effects`)
+
+An array of objects representing attached Sequencer, Audio, Macro, or TokenMagicFX events.
+
+| Property | Type | Description |
+| --- | --- | --- |
+| `id` | String | **Required.** Unique identifier for the effect. |
+| `type` | String | **Required.** `"visual"`, `"audio"`, `"macro"`, or `"tmfx"`. |
+| `label` | String | Human-readable name for the editor UI. |
+| `disabled` | Boolean | If `true`, the effect will not play. |
+| `delay` | Number | Start delay in seconds (can be negative). |
+| `path` | String | File path or Sequencer Database key (Visual/Audio only). |
+| `scale` | Number | Visual scale multiplier. |
+| `opacity` | Number | Visual opacity or Audio volume (`0.0` to `1.0`). |
+| `zOrder` | String | `"above"` or `"below"` the token (Visual only). |
+| `loop` | Boolean | Whether the effect loops indefinitely. |
+| `uuid` | String | The Foundry Document UUID to execute (Macro only). |
+| `tmfxPreset` | String | The name of the TokenMagic filter (TMFX only). |
+
+#### 5. Automation Properties (`automation`)
+
+This object defines the rules for when a Visage should automatically apply or remove itself.
+
+| Property | Type | Default | Description |
+| --- | --- | --- | --- |
+| `enabled` | Boolean | `false` | Master toggle for the automation block. |
+| `logic` | String | `"AND"` | How conditions are evaluated: `"AND"` (all must be true) or `"OR"` (any must be true). |
+| `onEnter.action` | String | `"apply"` | Action when conditions are met: `"apply"` or `"remove"`. |
+| `onEnter.priority` | Number | `0` | Resolution priority if multiple Visages trigger simultaneously. |
+| `onExit.action` | String | `"remove"` | Action when conditions are no longer met: `"apply"` or `"remove"`. |
+| `onExit.priority` | Number | `0` | Resolution priority. |
+| `conditions` | Array | `[]` | Array of condition objects (see below). |
+
+#### 6. Automation Conditions (`automation.conditions`)
+
+Each object in the `conditions` array must conform to this schema. The required properties change depending on the `type` of the condition.
+
+| Property | Type | Description |
+| --- | --- | --- |
+| `id` | String | **Required.** Unique identifier for the condition. |
+| `disabled` | Boolean | If `true`, this specific condition is ignored. |
+| `type` | String | **Required.** `"attribute"`, `"status"`, or `"event"`. |
+| `operator` | String | The comparison operator (e.g., `"lte"`, `"eq"`, `"includes"`, `"active"`). |
+| **Attribute Properties** |  | *(Only used if `type` is `"attribute"`)* |
+| `path` | String | The actor data path to watch (e.g., `"system.attributes.hp.value"`). |
+| `dataType` | String | `"number"`, `"string"`, or `"boolean"`. |
+| `mode` | String | `"absolute"` or `"percent"`. |
+| `denominatorPath` | String | Optional path to a maximum value for percentage calculations. |
+| `value` | Any | The target value to compare against. |
+| **Status Properties** |  | *(Only used if `type` is `"status"`)* |
+| `statusId` | String | Core status effect ID. |
+| `customStatus` | String | Name of a custom active effect. |
+| **Event Properties** |  | *(Only used if `type` is `"event"`)* |
+| `eventId` | String | `"combat"`, `"targeted"`, `"facing"`, `"elevation"`, `"globalLight"`, `"darkness"`, `"region"`, `"time"`, or `"weather"`. |
+| `value` | Number | Target value for elevation or darkness events. |
+| `startAngle` / `endAngle` | Number | Degree boundaries for facing events. |
+| `regionId` | String | Target scene region ID. |
+| `startTime` / `endTime` | String | Time boundaries (e.g., `"06:00"`). |
+| `weatherId` / `customWeather` | String | Target weather effect ID. |
+
+### Complete Data Example with Automation
+
+Here is the complete payload illustrating the "Burning Ghost" appearance, updated to automatically apply itself whenever the actor drops to 50% Hit Points or lower.
+
+```json
+{
+  "label": "Burning Ghost",
+  "category": "Undead",
+  "tags": ["Fire", "Spooky"],
+  "mode": "identity",
+  "public": true,
+  "automation": {
+    "enabled": true,
+    "logic": "AND",
+    "onEnter": { "action": "apply", "priority": 10 },
+    "onExit": { "action": "remove", "priority": 0 },
+    "conditions": [
+      {
+        "id": "hp_threshold",
+        "disabled": false,
+        "type": "attribute",
+        "path": "system.attributes.hp.value",
+        "dataType": "number",
+        "operator": "lte",
+        "mode": "percent",
+        "denominatorPath": "system.attributes.hp.max",
+        "value": 50
+      }
+    ]
   },
-  scale: 1.2,                    // Atomic Scale Override (120%)
-  mirrorX: true,                 // Horizontal Flip
-  alpha: 0.8,                    // Opacity
-  lockRotation: true,            // Face stays upright
-  
-  // Dynamic Token Ring
-  ring: {
-    enabled: true,
-    colors: {
-      ring: "#FF4400",           
-      background: "#000000"
+  "changes": {
+    "name": "Vengeful Spirit",
+    "disposition": -1,
+    "width": 2,
+    "height": 2,
+    "depth": 2,
+    "scale": 1.2,
+    "mirrorX": true,
+    "alpha": 0.8,
+    "lockRotation": true,
+    "texture": {
+      "src": "path/to/ghost_token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5
     },
-    effects: 2,                  // Bitmask: 2=Pulse, 4=Gradient, 8=Wave, 16=Invisibility
-    subject: {
-      texture: "path/to/ring_subject.webp",
-      scale: 1.0
-    }
-  },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#FF4400",
+        "background": "#000000"
+      },
+      "effects": 2,
+      "subject": {
+        "texture": "path/to/ring_subject.webp",
+        "scale": 1.0
+      }
+    },
+    "effects": [
+      {
+        "id": "fire_aura",
+        "type": "visual",
+        "label": "Flame Base",
+        "path": "jb2a.flames.01.orange",
+        "scale": 1.5,
+        "opacity": 0.8,
+        "zOrder": "below",
+        "loop": true,
+        "delay": -1.0
+      }
+    ]
+  }
+}
 
-  // Sequencer & Macro Effects (Updated in v4.2)
-  effects: [
-    {
-      id: "fire_aura",
-      type: "visual",
-      path: "jb2a.flames.01.orange",
-      scale: 1.5,
-      opacity: 0.8,
-      zOrder: "below",           // "above" or "below"
-      blendMode: "screen",
-      delay: -1.0                // Starts 1 second BEFORE the token transforms
-    },
-    {
-      id: "fire_sound",
-      type: "audio",
-      path: "sounds/fire_loop.ogg",
-      opacity: 0.5,              // Volume
-      delay: 0                   // Starts exactly as the token transforms
-    },
-    {
-      id: "fire_damage_macro",
-      type: "macro",
-      uuid: "Macro.a1b2c3d4e5",  // The specific Foundry Document UUID
-      delay: 1.5                 // Executes 1.5 seconds AFTER the token transforms
-    }
-  ]
-};
 ```
 
 ## 5. Data Management (The Bin)
