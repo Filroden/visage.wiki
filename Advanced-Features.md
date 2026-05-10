@@ -139,7 +139,7 @@ This object defines the physical and visual modifications applied to the token.
 | Property | Type | Description |
 | --- | --- | --- |
 | `name` | String | Token name override. |
-| `width` / `height` / `depth` | Number | Token grid dimensions (X, Y) and V14 elevation (Z/depth). |
+| `width` / `height` / `depth` | Number | Token grid dimensions (X, Y, Z). |
 | `scale` | Number | Atomic scale override (e.g., `1.5` for 150%). |
 | `alpha` | Number | Token opacity (`0.0` to `1.0`). |
 | `lockRotation` | Boolean | Locks the token image rotation so it does not turn with facing. |
