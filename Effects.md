@@ -53,9 +53,13 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 **Visual Settings:**
 
 - **Scale:** Adjust the size of the effect relative to the token.
+- **Rotation:** Set a static rotation in degrees, or check **Randomize** to apply a random rotation.
+- **Bind Rotation:** Set if the effect should rotate with the token or remain fixed in place. Default is true.
+- **Offset X/Y:** Adjust the position of the effect. Units are in `token units` where a value of `1` moves the effect 100% of the token's width.
+- **Bind to Sprite:** Set if the effect should follow the token's image or remain attached to the token's logical position (the grid). Default is true.
 - **Opacity:** Controls the transparency of the effect.
 - **Blend Mode:** Changes how the effect's colors interact with the token and background.
-- **Rotation:** Set a static rotation in degrees, or check **Randomize** to apply a random rotation.
+- **Tint:** Apply a colour tint to the effect (whether it is an image or video file).
 - **Layer Priority:** Manually switch the effect between "Above" (Foreground) and "Below" (Background).
 
 **Audio Settings:**
@@ -87,7 +91,7 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 ### The Macro Inspector
 
 - **Label:** An internal name for the effect to help you identify it in the stack.
-- **Macro UUID:** The FOundry UUID for the macro (e.g., `Macro.2rLaa0AlFD9KDdgl`).
+- **Macro UUID:** The Foundry UUID for the macro (e.g., `Macro.2rLaa0AlFD9KDdgl`).
 - **Start Delay (s):** Set how long *before* (negative) or *after* (positive)  the token's appearance change you want to call the macro. This setting is in seconds.
 
 ## The Timeline
