@@ -19,10 +19,10 @@ The tab is organised as follows:
 - **TokenMagic Filters**
 - **Macros**
 
-Effect Cards has up to three controls:
+Effect Cards have up to three controls:
 
 - **Loop playback:** Toggle this control on (default) to play the effect on a continuous loop. Toggle it off to only play it once, when the Visage is applied.
-- **Visibility:** You can toggle the visibility of each effect on and off. This affects both the live preview and the Visage itself. It allows you to create additional affects and enable/disable them without having to delete and recreate them.
+- **Visibility:** You can toggle the visibility of each effect on and off. This affects both the live preview and the Visage itself. It allows you to create additional effects and enable/disable them without having to delete and recreate them.
 - **Delete effect:** You can also delete each effect. A confirmation warning will appear.
 
    > *Note: You can apply any number of visual or audio effects to the Visage or call as many macros as you want on this tab, but only one dynamic ring and one light source can be configured.*
@@ -42,7 +42,7 @@ Clicking on any card (Ring, Light, Visual, or Audio) opens the **Inspector** pan
 
 ### The Light Source Inspector
 
-Configure specific settings for the light, including Dim Radius, Bright Radius, Color, and Animation Types (like Torch or Pulse).
+Configure specific settings for the light, including Dim Radius, Bright Radius, Colour, and Animation Types (like Torch or Pulse).
 
 ### The Visual / Audio Effect Inspector
 
@@ -57,10 +57,20 @@ Configure specific settings for the light, including Dim Radius, Bright Radius, 
 - **Bind Rotation:** Set if the effect should rotate with the token or remain fixed in place. Default is true.
 - **Offset X/Y:** Adjust the position of the effect. Units are in `token units` where a value of `1` moves the effect 100% of the token's width.
 - **Bind to Sprite:** Set if the effect should follow the token's image or remain attached to the token's logical position (the grid). Default is true.
+
 - **Opacity:** Controls the transparency of the effect.
 - **Blend Mode:** Changes how the effect's colors interact with the token and background.
 - **Tint:** Apply a colour tint to the effect (whether it is an image or video file).
+
 - **Layer Priority:** Manually switch the effect between "Above" (Foreground) and "Below" (Background).
+
+- **Advanced Sequencer Settings:**
+
+  - **Rendering:** Toggle Mask to Token (clips the effect to the token's artwork) and Constrained by Walls (prevents the effect from bleeding through line-of-sight blockers).
+  - **Fade In Transitions:** Duration (ms) and Animation Easing.
+  - **Scale In Transitions:** Duration (ms), Scale Multiplier and Animation Easing.
+
+    > Note: Setting a value for Scale Multiplier larger than one will make the visual effect start large and then reduce in size over the duration using the chosen easing curve. A value less than one will start smaller and then increase in size.
 
 **Audio Settings:**
 
