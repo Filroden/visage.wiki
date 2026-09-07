@@ -34,6 +34,10 @@ The sidebar and top bar provides powerful tools to help you organise and find yo
 - **Search Bar:** Filters items by **Name** or **Tag**. This is a real-time filter that updates as you type.
 - **Categories:** Click a category name (e.g., "Disguises", "Dispositions") to view only items in that group.
 - **Tags:** Tags appear as interactive pills on the cards and in the sidebar. Click a tag to filter by it. You can select multiple tags to refine your search (e.g., finding items tagged "Beast" and "Fire").
+- **Quick Filters:** There are three quick filters in the top bar:
+  - Public Visages: This filter is only active in the Global Library and shows the GM which Global Visages they are sharing with players (Visages with sharing set to "Public")
+  - Locked and Hidden Visages: This filter is only active in the Local Library if viewed by the GM. It shows the GM all Local Visages that have restrictions applied (set to "Locked" or "Hidden").
+  - Automated Visages: This filter is always available to all users and shows any Visage where an automation is configured (whether they are enabled or not).
 
 How much you use Categories and Tags is up to you. If you only have a small library they are not needed, but they become more and more powerful the bigger the library becomes.
 

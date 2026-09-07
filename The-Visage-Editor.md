@@ -13,7 +13,13 @@ The header contains information about the Visage to make it easier to find in th
 You can set:
 
 - **Label:** The display name of the Visage (e.g., "Wolf Form" or "Invisibility"). This is just to help you find it; it is not applied to the token.
-- **Visibility:** [Global Visages only] In the Global Visage Editor there is an additional toggle to make the Visage public or private. Public global visages become visible inside players' Selector HUDs and they can apply them to their own tokens.
+- **Visibility:**
+  - [Global Visages only] In the Global Visage Editor there is an additional toggle to make the Visage "Public" or "Private" (the default). Public global visages become visible inside players' Selector HUDs and they can apply them to their own tokens.
+  - [Local Visages and GM only] In the Local Visage Editor there is an additional toggle to make the Visage "Visible", "Locked" or "Hidden".
+    - "Visible" Visages can be seen and edited by the owning player (the default).
+    - "Locked" Visages can be seen by the owning player but not edited.
+    - "Hidden" Visages cannot be seen by the owning player unless they have been applied by the GM to their token.
+       > Note: When a "Hidden" Visage is applied it will show in the player's Selector HUD with the label "GM Applied Identity" or "GM Applied Overlay". Players cannot remove any "Hidden" Visages applied by the GM.
 - **Mode:** Set whether the Visage will be applied as an **Identity** or as an **Overlay**.
 - **Category:** Use this to group items in the Library (e.g., "Dispositions", "Outfits", "Conditions"). You can enter anything here. It will show you a dropdown of existing categories and try to autocomplete as you type.
 - **Tags:** Add searchable keywords to help find this item later (e.g., "Beast", "Fire", "Illusion"). You can enter anything here. It will show you a dropdown of existing categories and try to autocomplete as you type. Pressing Enter or Tab will "complete" the current tag (it will turn into a pill) and allow you start adding another.
