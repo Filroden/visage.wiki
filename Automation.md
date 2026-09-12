@@ -48,4 +48,5 @@ This condition monitors broader environmental or system events.
   - **Targeted by Player:** Automate a Visage if the token is being targeted or not.
   - **Time of Day:** Automate a Visage based on the Foundry world clock and whether it should apply when it is inside or outside the specified time window.
   - **Scene Weather:** Change your token based on the scene's current weather effect.
+  - **Hide/Show Token:** Automate a Visage when a token is hidden or revealed via the token HUD. Note: This automation only triggers on visibility changes made after the Visage is activated, preventing it from immediately applying to all tokens on a scene.
 - **Dynamic Inputs**: The available operator and value fields will change automatically depending on the Event Type you select. For example, setting Scene Darkness provides a mathematical threshold (`> 0.5`), whereas Scene Weather simply asks if the weather is `Active` or `Inactive`.
