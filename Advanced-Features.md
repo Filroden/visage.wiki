@@ -149,6 +149,7 @@ This object defines the physical and visual modifications applied to the token.
 | `texture` | Object | Standard Foundry texture object (`src`, `scaleX`, `scaleY`, `anchorX`, `anchorY`). |
 | `light` | Object | Standard Foundry light emission object. |
 | `ring` | Object | Dynamic Token Ring configuration. *See Ring Properties below.* |
+| `flags` | Object | Module-specific integration flags (e.g., RMU Lighting, Dylan's Animated Tokens). See Integration Flags below. |
 
 #### 3. Dynamic Ring Properties (`changes.ring`)
 
@@ -161,7 +162,30 @@ This object defines the physical and visual modifications applied to the token.
 | `subject.scale` | Number | Scale multiplier for the subject art. |
 | `effects` | Number | Bitmask for ring animations (`2`=Pulse, `4`=Gradient, `8`=Wave, `16`=Invis). |
 
-#### 4. Effects Array (`changes.effects`)
+#### 4. Third-Party Integration Flags (`changes.flags`)
+
+Visage stores integration data for supported third-party modules inside the `changes.flags` object.
+
+**Lighting and Vision for RMU (`changes.flags["rmu-lighting-vision"]`)**
+
+| Property | Type | Description |
+| --- | --- | --- |
+| `baseIllumination` | String | The numerical string representing the illumination tier (`"-1"` to `"6"`). |
+| `isMagical` | Boolean | Flags the light as magical. |
+| `isUtter` | Boolean | Flags the light as an utterlight or utterdark source. |
+| `isConstant` | Boolean | Flags the light as a constant environmental source. |
+
+**Dylan's Animated Tokens (`changes.flags["dylans-animated-tokens"]`)**
+
+| Property | Type | Description |
+| --- | --- | --- |
+| `spritesheet` | Boolean | Activates DAT sprite sheet handling. |
+| `sheetstyle` | String | The layout style of the sprite sheet (e.g., `"dlru"`). |
+| `sheetsrc` | String | The file path to the sprite sheet image. |
+| `separateidle` | Boolean | Flags if the sheet uses separated idle animations. |
+| `animationframes` | Number | The number of frames per animation sequence. |
+
+#### 5. Effects Array (`changes.effects`)
 
 An array of objects representing attached Sequencer, Audio, Macro, or TokenMagicFX events.
 
@@ -180,7 +204,7 @@ An array of objects representing attached Sequencer, Audio, Macro, or TokenMagic
 | `uuid` | String | The Foundry Document UUID to execute (Macro only). |
 | `tmfxPreset` | String | The name of the TokenMagic filter (TMFX only). |
 
-#### 5. Automation Properties (`automation`)
+#### 6. Automation Properties (`automation`)
 
 This object defines the rules for when a Visage should automatically apply or remove itself.
 
@@ -194,7 +218,7 @@ This object defines the rules for when a Visage should automatically apply or re
 | `onExit.priority` | Number | `0` | Resolution priority. |
 | `conditions` | Array | `[]` | Array of condition objects (see below). |
 
-#### 6. Automation Conditions (`automation.conditions`)
+#### 7. Automation Conditions (`automation.conditions`)
 
 Each object in the `conditions` array must conform to this schema. The required properties change depending on the `type` of the condition.
 
@@ -204,16 +228,16 @@ Each object in the `conditions` array must conform to this schema. The required 
 | `disabled` | Boolean | If `true`, this specific condition is ignored. |
 | `type` | String | **Required.** `"attribute"`, `"status"`, or `"event"`. |
 | `operator` | String | The comparison operator (e.g., `"lte"`, `"eq"`, `"includes"`, `"active"`). |
-| **Attribute Properties** |  | *(Only used if `type` is `"attribute"`)* |
+| **Attribute Properties** | | *(Only used if `type` is `"attribute"`)* |
 | `path` | String | The actor data path to watch (e.g., `"system.attributes.hp.value"`). |
 | `dataType` | String | `"number"`, `"string"`, or `"boolean"`. |
 | `mode` | String | `"absolute"` or `"percent"`. |
 | `denominatorPath` | String | Optional path to a maximum value for percentage calculations. |
 | `value` | Any | The target value to compare against. |
-| **Status Properties** |  | *(Only used if `type` is `"status"`)* |
+| **Status Properties** | | *(Only used if `type` is `"status"`)* |
 | `statusId` | String | Core status effect ID. |
 | `customStatus` | String | Name of a custom active effect. |
-| **Event Properties** |  | *(Only used if `type` is `"event"`)* |
+| **Event Properties** | | *(Only used if `type` is `"event"`)* |
 | `eventId` | String | `"combat"`, `"targeted"`, `"facing"`, `"elevation"`, `"globalLight"`, `"darkness"`, `"region"`, `"time"`, or `"weather"`. |
 | `value` | Number | Target value for elevation or darkness events. |
 | `startAngle` / `endAngle` | Number | Degree boundaries for facing events. |

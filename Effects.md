@@ -44,6 +44,15 @@ Clicking on any card (Ring, Light, Visual, or Audio) opens the **Inspector** pan
 
 Configure specific settings for the light, including Dim Radius, Bright Radius, Colour, and Animation Types (like Torch or Pulse).
 
+**Lighting and Vision for RMU Integration:** If you have the *Lighting and Vision for RMU* module active in your world, Visage integrates its custom ruleset directly into the Light Source Inspector. When active, you will see additional settings:
+
+- **Base Illumination:** A dropdown to set the light's tier (from *Pitch Black* to *Bright*).
+- **RMU Modifiers:** Checkboxes to flag the light as **Magical**, **Utterlight/dark**, or **Constant**.
+
+Visage natively enforces the mutually exclusive rules of the RMU lighting engine to prevent invalid configurations. For example, checking *Utter* will automatically check *Magical*, and checking *Constant* will automatically strip any *Magical* or *Utter* properties.
+
+*Note: When an RMU Light Source is configured on a Visage, the Selector HUD and Gallery tooltips will automatically display the specific RMU Base Illumination tier (e.g., "RMU Light Source: Extremely Dark") instead of the standard Foundry dim/bright radii.*
+
 ### The Visual / Audio Effect Inspector
 
 - **Label:** An internal name for the effect to help you identify it in the stack.
