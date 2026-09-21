@@ -48,11 +48,26 @@ To prevent accidental data corruption, Visage features an automated safety workf
 
 ### Dylan's Animated Tokens
 
-If Dylan's Animated Tokens is enabled, Visage will display a dedicated settings group within the Appearance tab. This allows you to configure any Visage as a sprite sheet.
+If the *Dylan's Animated Tokens* module is enabled, Visage will display a dedicated settings group within the Appearance tab. This allows you to configure any Visage as a sprite sheet.
 
 Because DAT relies on user-interface interactions to calculate its image offsets, Visage cannot trigger DAT's internal calculations directly. Instead, Visage automatically replicates this logic behind the scenes to determine the exact anchor offsets and layout adjustments required. This makes sure any Visage applying a sprite sheet achieves the same canvas alignment as a native DAT token. Furthermore, Visage entirely bypasses this logic when applying standard static tokens, ensuring both modules run together without conflict.
 
 ![Dylan's Animated Tokens](https://github.com/Filroden/visage/blob/main/images/dylans_animated_tokens.png)
+
+### Lighting and Vision for RMU
+
+If the *Lighting and Vision for RMU* module is enabled (v2.2 or higher), Visage displays configuration settings inside the Effects tab's Light Inspector. These settings allow you to create fully RMU-compliant light sources that apply and remove with your Visages.
+
+- **Mundane Lights:** Select the correct Base Illumination tier.
+- **Magical & Utter Lights:** Select the Base Illumination tier, check the *Magical* and/or *Utter* boxes, and define the reach using the **Dim** radius.
+- **Environmental Lights:** Select the Base Illumination tier, check the *Constant* box, and define the reach using the **Dim** radius.
+
+*Note: Visage actively enforces the module's mutual exclusivity rules in the editor. Checking 'Constant' will automatically clear the 'Magical' and 'Utter' checkboxes to prevent invalid combinations.*
+
+**Applying Standard Foundry Lights**
+If you want to apply a standard Foundry light to an RMU token, simply set the Base Illumination to **"Not an RMU light"** and leave the three RMU checkboxes empty. Visage will completely bypass the RMU lighting engine and apply your exact Dim and Bright radii natively.
+
+![Lighting and Vision for RMU](https://github.com/Filroden/visage/blob/main/images/lighting_vision_rmu.png)
 
 ### Token Magic FX (TMFX)
 

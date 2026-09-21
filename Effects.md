@@ -53,6 +53,8 @@ Visage natively enforces the mutually exclusive rules of the RMU lighting engine
 
 *Note: When an RMU Light Source is configured on a Visage, the Selector HUD and Gallery tooltips will automatically display the specific RMU Base Illumination tier (e.g., "RMU Light Source: Extremely Dark") instead of the standard Foundry dim/bright radii.*
 
+See [[System & Module Compatibility Notes]] for more information.
+
 ### The Visual / Audio Effect Inspector
 
 - **Label:** An internal name for the effect to help you identify it in the stack.
