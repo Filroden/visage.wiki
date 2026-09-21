@@ -58,7 +58,7 @@ Because DAT relies on user-interface interactions to calculate its image offsets
 
 If the *Lighting and Vision for RMU* module is enabled (v2.2 or higher), Visage displays configuration settings inside the Effects tab's Light Inspector. These settings allow you to create fully RMU-compliant light sources that apply and remove with your Visages.
 
-- **Mundane Lights:** Select the correct Base Illumination tier.
+- **Mundane RMU Lights:** Select the correct Base Illumination tier.
 - **Magical & Utter Lights:** Select the Base Illumination tier, check the *Magical* and/or *Utter* boxes, and define the reach using the **Dim** radius.
 - **Environmental Lights:** Select the Base Illumination tier, check the *Constant* box, and define the reach using the **Dim** radius.
 
