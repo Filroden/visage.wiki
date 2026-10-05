@@ -32,9 +32,9 @@ The solution is a **Selective Global Rule**:
 
 1. Build the *Visage* in the *Global Library*.
 2. Add your primary trigger (e.g., `Attribute: system.attributes.hp.value <= 0`).
-3. Click *Add Attribute* again to add a second condition.
-4. Set the path to `name`, the *Data Type* to `String`, the *Operator* to `includes`, and the *Value* to `Zombie`.
-5. Ensure the Logic Toggle at the top is set to *AND*.
+3. Click the **Attribute** button again to add a second condition.
+4. Set the path to `name`, read as `text`, the comparison to `contains`, and the value to `Zombie`.
+5. Make sure the rule's sentence says *"Apply this Visage while **all** of these are true"*.
 
 Now, your *Global Library* remains clean, *Local Libraries* remain empty, and the effect *only* fires when a token dies if their name contains "Zombie".
 
@@ -59,7 +59,7 @@ You can still use Derived attributes in *Visage* automations, but you have to fi
 
    > **Tip:** The path is case-sensitive and you must include any symbols (derived data paths often contain a leading `_` symbol).
 
-7. **Use it in *Visage*:** Go back to the *Visage Editor*, create a condition, and manually type `system.attributes.ac.value` into the Data Path box. You have successfully hacked the matrix.
+7. **Use it in *Visage*:** Go back to the *Visage Editor*, create a condition, and manually type `system.attributes.ac.value` into the data path field. You have successfully hacked the matrix.
 
 ## Testing It Out
 
@@ -70,6 +70,6 @@ You can still use Derived attributes in *Visage* automations, but you have to fi
 ## Pro-Tips & Creative Ideas
 
 - **Exploring Flags:** Not everything is in the `system` folder. Many modules (like Midi-QOL or condition managers) store their data in a folder called `flags`. If you expand `flags` in the console, you might find a path like `flags.midi-qol.advantage.all`. You can use this path in *Visage* just like any other.
-- **Data Type Safety:** When manually typing a custom path, make sure you set the **Data Type** dropdown correctly in the *Visage Editor's* trigger tab. If the value in the console is a word (like `"poisoned"`), set it to String. If it is `true` or `false`, set it to Boolean.
+- **Data Type Safety:** When manually typing a custom path, make sure you set the condition's **read as** dropdown correctly in the *Visage Editor's* *Automation* view. If the value in the console is a word (like `"poisoned"`), set it to `text`. If it is `true` or `false`, set it to `true or false`.
 
    > **Tip:** *Visage* can only test `number`, `boolean` and `string` data types.

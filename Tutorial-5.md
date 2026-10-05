@@ -21,7 +21,7 @@
 
 1. **Create a New Visage:** Open the *Global Library* (the blue window) and click *Create New Global Layer*.
 2. **Set the Metadata:** Name it "Zombie Horde" and ensure the Mode is set to *Identity*. (Since a zombie completely replaces the base creature, we want this to act as an identity). Set sharing to "Private" (so we can see how it interacts with the *Selector HUD* later).
-3. **Use a Wildcard Path:** On the *Appearance* tab, check the box for Image. Instead of selecting a single specific file, we are going to use an asterisk (`*`).
+3. **Use a Wildcard Path:** With *Token Appearance* selected in the Layers list, tick the box for *Image* in the *Identity* section. Instead of selecting a single specific file, we are going to use an asterisk (`*`).
    - If your zombie images are stored in a folder called `monsters/zombies/` and are named `zombie_01.png`, `zombie_02.png`, etc., you would type: `monsters/zombies/zombie_*.png`
    - *Alternative:* You can use the File Picker to select one of your zombie images, and then manually replace the number with an `*` inside the text box.
 4. **Check the Preview:** The Live Preview will immediately select a random matching image to prove your wildcard path is working.

@@ -1,122 +1,116 @@
-The Effects tab allows you to configure dynamic rings, light sources, and (if you have the Sequencer or Token Magic FX modules enabled) visual, audio, and shader effects.
+Beyond the token's own appearance, a Visage can switch on a **Dynamic Ring** and a **Light Source**, and (with the *Sequencer* or *Token Magic FX* modules) add **visual effects**, **audio effects**, **TokenMagic filters** and **macros**. Each of these is a layer in the Layers list of [[The Visage Editor]].
 
-## The Effects Tab
+![Visage Local Editor showing a visual effect's settings](https://github.com/Filroden/visage/blob/main/images/local_editor_effects.png)
 
-![Visage Local Editor Effects Tab](https://github.com/Filroden/visage/blob/main/images/local_editor_effects.png)
+## Working with Layers
 
-The tab is organised as follows:
+- **Adding an effect:** Click the **+** button at the top of the Layers list and choose **Visual effect**, **Audio effect**, **TokenMagic filter** or **Macro**. The new effect is selected so you can set it up straight away.
 
-- **Timeline**: Open the Effect Timeline where you can drag visual and audio effect start times relative to the token appearance change.
-- **Add Visual / Add Audio / Add Filter / Add Macro**: Buttons to create new effects or call macros.
+  > **Note:** Visual effects are only offered when the *Sequencer* module is active, and TokenMagic filters only when the *Token Magic FX* module is active. Audio effects work without *Sequencer* when you give them a normal file path; only the Sequencer Database button needs it. You can also add a macro by dragging it from Foundry's sidebar onto the editor.
 
-  > Note: The Add Visual and Add Audio buttons will only show if you have the *Sequencer* module enabled. The Add Filter button will only show if you have the *Token Magic FX* module enabled.
+- **Where effects appear:** Visual effects are listed under **Above Token** or **Below Token**, depending on their **Layer Priority** setting. Audio effects have their own group, and TokenMagic filters and macros are listed under **Not shown in preview**, because they only run on a real token.
+- **Order:** Drag effects to change their order within their group.
+- **Switching on and off:** Click the eye on a layer to switch it on or off. This affects both the preview and the saved Visage.
+  - The **Dynamic Ring** and **Light Source** are always in the list and cannot be deleted. They start switched off; switch them on to use them.
+  - A switched-off layer keeps its settings and is saved with the Visage, but does not play or apply until you switch it on again. This lets you keep alternative effects ready without deleting them.
+- **Effect controls:** When an effect is selected, the header of its settings has:
+  - **Loop Effect** (visual and audio effects only): on by default, so the effect plays continuously while the Visage is applied. Switch it off to play the effect once, when the Visage is applied.
+  - **Switch on or off:** the same as the eye in the Layers list.
+  - **Delete layer:** removes the effect after asking you to confirm.
 
-- **Dynamic Ring**
-- **Light source**
-- **Foreground visual effects**
-- **Background visual effects**
-- **Audio effects**
-- **TokenMagic Filters**
-- **Macros**
+  > **Note:** You can add as many visual effects, audio effects, filters and macros as you like, but a Visage has only one Dynamic Ring and one Light Source.
 
-Effect Cards have up to three controls:
+## The Dynamic Ring
 
-- **Loop playback:** Toggle this control on (default) to play the effect on a continuous loop. Toggle it off to only play it once, when the Visage is applied.
-- **Visibility:** You can toggle the visibility of each effect on and off. This affects both the live preview and the Visage itself. It allows you to create additional effects and enable/disable them without having to delete and recreate them.
-- **Delete effect:** You can also delete each effect. A confirmation warning will appear.
+- **Colours:** The **Ring Colour** (the glowing band) and the **Background Colour** (the fill behind the token).
+- **Subject:** The **Subject Texture Override** (only use this if the ring's subject needs to differ from the token image) and the **Subject Scale** (how large the subject appears within the ring).
+- **Ring Effects:** Checkboxes for **Pulse**, **Gradient**, **Background Wave** and **Invisibility**.
 
-   > *Note: You can apply any number of visual or audio effects to the Visage or call as many macros as you want on this tab, but only one dynamic ring and one light source can be configured.*
+The header has a copy button (fill the ring settings from a token) and a clear button (reset the ring and switch it off). Copying does not switch the ring on.
 
-The order of effects can be changed within each group by dragging and dropping them. You can also move visual effects between the foreground and background groups and the module will automatically change the effect to appear either above or below the token.
+## The Light Source
 
-## The Inspectors
+- **Light:** Dim Radius, Bright Radius, Colour, Colour Intensity, Luminosity (positive values create light, negative values create darkness), Emission Angle and Priority.
+- **Animation:** The Animation Type, with its Speed and Intensity. Only animation types marked with an asterisk (\*) are animated in the preview; all types work on the canvas.
 
-Clicking on any card (Ring, Light, Visual, or Audio) opens the **Inspector** panel to configure its specific settings.
+The header has a copy button (fill the light settings from a token) and a clear button (reset the light and switch it off). Copying does not switch the light on.
 
-### The Dynamic Ring Inspector
+**Lighting and Vision for RMU:** If the *Lighting and Vision for RMU* module is active, the Light section also shows:
 
-- **Colours:** Customise the **Ring Colour** (the glowing band) and the **Background Colour** (the fill behind the token).
-- **Subject Texture Override:** Only use this override if you specifically need the Ring Subject to differ from the Token Image.
-- **Subject Scale:** Adjusts how large the subject texture appears within the ring boundary.
-- **Effects:** Checkboxes to apply special animations like **Pulse**, **Gradient**, **Wave**, or **Invisibility**.
+- **Base Illumination:** The light's tier (from *Pitch Black* to *Bright*).
+- **RMU Modifiers:** Checkboxes to flag the light as **Magical**, **Utterlight/dark** or **Constant**.
 
-### The Light Source Inspector
+Visage follows the RMU lighting rules to prevent invalid combinations. For example, ticking *Utter* also ticks *Magical*, and ticking *Constant* clears *Magical* and *Utter*. Copying the light from a token also copies these RMU settings.
 
-Configure specific settings for the light, including Dim Radius, Bright Radius, Colour, and Animation Types (like Torch or Pulse).
-
-**Lighting and Vision for RMU Integration:** If you have the *Lighting and Vision for RMU* module active in your world, Visage integrates its custom ruleset directly into the Light Source Inspector. When active, you will see additional settings:
-
-- **Base Illumination:** A dropdown to set the light's tier (from *Pitch Black* to *Bright*).
-- **RMU Modifiers:** Checkboxes to flag the light as **Magical**, **Utterlight/dark**, or **Constant**.
-
-Visage natively enforces the mutually exclusive rules of the RMU lighting engine to prevent invalid configurations. For example, checking *Utter* will automatically check *Magical*, and checking *Constant* will automatically strip any *Magical* or *Utter* properties.
-
-*Note: When an RMU Light Source is configured on a Visage, the Selector HUD and Gallery tooltips will automatically display the specific RMU Base Illumination tier (e.g., "RMU Light Source: Extremely Dark") instead of the standard Foundry dim/bright radii.*
+*Note: When an RMU light is configured on a Visage, the Selector HUD and Gallery tooltips show its RMU Base Illumination tier (for example "RMU Light Source: Extremely Dark") instead of the standard dim and bright radii.*
 
 See [[System & Module Compatibility Notes]] for more information.
 
-### The Visual / Audio Effect Inspector
+## Visual and Audio Effects
 
-- **Label:** An internal name for the effect to help you identify it in the stack.
-- **Path:** The file path to the effect. You can use the File Picker to select a local file, or the Sequencer Database button to browse the Sequencer library and copy the Database Key. You can use partial keys and Visage will randomly select any effect that matches the partial key.
-- **Start Delay (s):** Set how long *before* (negative) or *after* (positive) you want the effect to start compared to the token's appearance change. This setting is in seconds.
+**Source** (both types):
 
-**Visual Settings:**
+- **Label:** A name for the effect, to help you identify it in the Layers list.
+- **File Path:** The file to play. Use the file picker to choose a file, or the Sequencer Database button to browse the Sequencer library and copy a database key. You can use partial keys, and Visage will randomly pick any effect that matches.
+- **Start Delay (s):** How long before (negative) or after (positive) the token's appearance change the effect starts, in seconds.
 
-- **Scale:** Adjust the size of the effect relative to the token.
-- **Rotation:** Set a static rotation in degrees, or check **Randomize** to apply a random rotation.
-- **Bind Rotation:** Set if the effect should rotate with the token or remain fixed in place. Default is true.
-- **Offset X/Y:** Adjust the position of the effect. Units are in `token units` where a value of `1` moves the effect 100% of the token's width.
-- **Bind to Sprite:** Set if the effect should follow the token's image or remain attached to the token's logical position (the grid). Default is true.
+**Placement** (visual effects):
 
-- **Opacity:** Controls the transparency of the effect.
-- **Blend Mode:** Changes how the effect's colors interact with the token and background.
-- **Tint:** Apply a colour tint to the effect (whether it is an image or video file).
+- **Layer Priority:** Whether the effect is drawn **Above Token** or **Below Token**.
+- **Scale (%):** The size of the effect relative to the token.
+- **Rotation (°):** A fixed rotation in degrees, or tick **Randomize** for a random rotation.
+- **Bind Rotation:** Whether the effect rotates with the token. On by default.
+- **Offset X / Offset Y:** Moves the effect, in token units (a value of `1` moves it by the token's full width or height). Both accept any number typed into their box.
+- **Bind to Sprite:** Whether the effect follows the token's image or stays attached to the token's position on the grid. On by default.
 
-- **Layer Priority:** Manually switch the effect between "Above" (Foreground) and "Below" (Background).
+**Look** (visual effects):
 
-- **Advanced Sequencer Settings:**
+- **Opacity:** The transparency of the effect.
+- **Blend Mode:** How the effect's colours mix with the token and background.
+- **Tint Colour:** A colour tint for the effect (image or video).
 
-  - **Rendering:** Toggle Mask to Token (clips the effect to the token's artwork) and Constrained by Walls (prevents the effect from bleeding through line-of-sight blockers).
-  - **Fade In Transitions:** Duration (ms) and Animation Easing.
-  - **Scale In Transitions:** Duration (ms), Scale Multiplier and Animation Easing.
+**Advanced Sequencer Settings** (visual effects, collapsed by default and highlighted when any of them are set):
 
-    > Note: Setting a value for Scale Multiplier larger than one will make the visual effect start large and then reduce in size over the duration using the chosen easing curve. A value less than one will start smaller and then increase in size.
+- **Rendering & Playback:** **Mask to Token** (clips the effect to the token's artwork) and **Constrained by Walls** (stops the effect showing through walls).
+- **Fade In Transitions:** Duration (ms) and Animation Easing.
+- **Scale In Transitions:** Duration (ms), Scale Multiplier and Animation Easing.
 
-**Audio Settings:**
+  > **Note:** A Scale Multiplier greater than one makes the effect start large and shrink to its normal size over the duration, using the chosen easing. A value less than one makes it start small and grow.
 
-- **Volume:** Controls the playback volume of the sound effect relative to your global volume settings.
-- **Fade In/Out (ms)**: Set how quickly the audio's volume fades in or out. Set it to 0 for no fading. This setting is in milliseconds.
+**Playback** (audio effects):
 
-### The TokenMagic Filter Inspector
+- **Volume:** The volume of the sound, relative to your own volume settings.
+- **Fade In / Fade Out (ms):** How quickly the sound fades in or out, in milliseconds. Set it to 0 for no fading.
 
-- **Label:** An internal name for the filter to help you identify it in the stack.
-- **Filter Preset:** A dropdown menu containing all registered Token Magic FX presets (including any custom ones you have created).
-- **Custom JSON Payload:** For power users, you can input a raw JSON array to define bespoke WebGL filters. *Note: If this field is populated, it will completely override any selection made in the Filter Preset dropdown.*
-- **Start Delay (s):** Set how long *before* (negative) or *after* (positive) the token's appearance change you want the filter to apply. This setting is in seconds.
+## TokenMagic Filters
 
-> **Strict JSON Formatting for Custom Payloads:** If you are copying filter parameters directly from a standard TokenMagic FX macro, be aware that Visage requires **Strict JSON**. Standard JavaScript objects (which are often used in Foundry macros) will fail to parse and will be ignored by the module.
+- **Label:** A name for the filter, to help you identify it in the Layers list.
+- **TMFX Preset:** A list of every registered Token Magic FX preset (core presets, Community Gallery presets and any you have made yourself).
+- **Custom JSON Payload:** For power users, a raw JSON array that defines your own filter. *Note: If this field is filled in, it overrides the preset chosen above.*
+- **Start Delay (s):** How long before (negative) or after (positive) the token's appearance change the filter is applied, in seconds.
+
+> **Strict JSON for custom payloads:** If you copy filter parameters from a standard TokenMagic FX macro, be aware that Visage needs **strict JSON**. Standard JavaScript objects (which Foundry macros often use) cannot be read and are ignored.
 >
-> **Converting Macro Code to JSON:** Visage includes an "Auto-Format" button right above the Custom Payload text box. You do not need to edit the code—simply paste the entire standard TokenMagic macro directly into the box and click the button. Visage will automatically strip away the macro wrapper, extract the core filter parameters, fix any missing quotes, and convert Hex colors to Decimal for you.
+> **Converting macro code to JSON:** Paste the whole TokenMagic macro into the Custom JSON Payload box and click **Format as JSON**. Visage removes the macro wrapper, extracts the filter parameters, adds any missing quotes and converts hex colours to decimal for you.
 >
->Alternatively, if you want to convert the code yourself before pasting it into Foundry, you can use the F12 Developer Console in your browser:
+> Alternatively, you can convert the code yourself with your browser's developer console:
 >
->1. Press F12 to open your browser tools and navigate to the Console tab.
->2. Type `JSON.stringify(`
->3. Paste your raw TokenMagic array.
->4. Type `)` and press Enter.
->5. The console will output a perfectly formatted, strict JSON string that you can safely paste into Visage.
+> 1. Press F12 to open your browser tools and go to the Console tab.
+> 2. Type `JSON.stringify(`
+> 3. Paste your TokenMagic array.
+> 4. Type `)` and press Enter.
+> 5. The console shows a strict JSON string that you can paste into Visage.
 
-> **Important Preview Note:** Token Magic FX uses WebGL shaders that strictly require a physical token on the active canvas to render. Because of this, **filters cannot be previewed in the Visage Editor's Live Preview Stage**. A warning banner will appear in the inspector to remind you of this. To see the filter in action, simply apply the Visage to a token on the scene.
+> **Preview note:** Token Magic FX filters need a real token on the canvas to render, so **they cannot be shown on the preview stage** (which is why they are listed under *Not shown in preview*). To see the filter, apply the Visage to a token on the scene.
 
-### The Macro Inspector
+## Macros
 
-- **Label:** An internal name for the effect to help you identify it in the stack.
-- **Macro UUID:** The Foundry UUID for the macro (e.g., `Macro.2rLaa0AlFD9KDdgl`).
-- **Start Delay (s):** Set how long *before* (negative) or *after* (positive)  the token's appearance change you want to call the macro. This setting is in seconds.
+- **Label:** A name for the macro, to help you identify it in the Layers list.
+- **Macro UUID:** The Foundry UUID of the macro (for example `Macro.2rLaa0AlFD9KDdgl`). Dragging a macro onto the editor fills this in for you.
+- **Start Delay (s):** How long before (negative) or after (positive) the token's appearance change the macro runs, in seconds.
 
 ## The Timeline
 
-Visual, audio, macro, and filter effects can also be set using the Timeline. Drag the effect's block along the timeline. If blocks overlap, the timeline will stack them so they are always visible. Changes made inside the Timeline automatically update each effect's delay setting.
+Click **Timeline** at the top of the Layers list to open the Effect Timeline. Drag an effect's block along the timeline to change when it starts. If blocks overlap, the timeline stacks them so they are always visible. Changes made in the timeline update each effect's Start Delay.
 
 ![Visage Timeline](https://github.com/Filroden/visage/blob/main/images/local_timeline.png)

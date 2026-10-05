@@ -1,6 +1,6 @@
 # Tutorial 3: The Torchbearer (Lighting & Audio)
 
-**Goal:** Let's create a "Holding a Torch" effect. We are going to create an *Overlay* that adds a flickering light source to the token and plays a continuous crackling fire sound. This tutorial introduces the Effects tab inside the *Visage Editor* and the powerful *Sequencer* integration.
+**Goal:** Let's create a "Holding a Torch" effect. We are going to create an *Overlay* that adds a flickering light source to the token and plays a continuous crackling fire sound. This tutorial introduces the effect layers inside the *Visage Editor* and the powerful *Sequencer* integration.
 
 ## Prerequisites
 
@@ -10,7 +10,7 @@
 ## Concepts Covered
 
 - Configuring the built-in Foundry Light Source via *Visage*
-- Using the Effects Tab
+- Using the Layers list
 - Adding an Audio Effect and adjusting volume
 - Using *Sequencer* Database Keys
 
@@ -24,31 +24,31 @@
 
    > **Tip:** We are using an *Overlay* as this is an effect and also to take advantage of the fact that once applied, the effect can be toggled on and off from the *Selector HUD* without needing to remove and re-apply the *Visage*.
 
-2. **Open the Effects Tab:** In the *Visage Editor*, look to the right side of the live preview stage and click the *Effects* tab.
-3. **Enable the Light Source:** You will see a card labelled *Light Source*. Click the *Visibility toggle* (the eye icon) on this card to turn the light on.
-4. **Configure the Light:** Click anywhere on the *Light Source* card to open its *Inspector* panel.
+2. **Select the Light Source:** In the *Visage Editor*, look at the Layers list on the left of the live preview stage. Under *Token* you will find *Light Source*. Click it to show its settings on the right.
+3. **Switch on the Light Source:** Click the eye on the *Light Source* layer (or in the header of its settings) to switch the light on.
+4. **Configure the Light:** In the *Light* section of its settings:
    - Set the *Dim Radius* to `40` and the *Bright Radius* to `10`.
    - Pick a warm orange or yellow *Color*.
 
      > **Tip:** Pick a darker shade of the colour you want as Foundry's light engine can make lighter shades look too bright. Test what works for you.
 
-   - Under the *Animation Type* dropdown, select *Torch (\*)*.
+   - In the *Animation* section, under the *Animation Type* dropdown, select *Torch (\*)*.
 
      > **Tip:** You will instantly see the light source appear and flicker around your token in the Live Preview stage! Note that only animation types with an asterisk `(*)` after their name are fully animated in the Live Preview. All animation types will still apply their effects when the *Visage* is applied.
 
 ### Phase 2: Adding the Audio Effect
 
-1. **Add an Audio Effect:** Back on the main *Effects* tab, click the **Add Audio** button. A new effect card will appear under the *Audio effects* group.
-2. **Open the Audio Inspector:** Click the new Audio card to open its settings.
-3. **Set the Audio Path:** In the *Path* field, we need to provide a valid audio file. If you have the PSFX module installed, copy and paste this exact Sequencer Database Key into the box: `psfx.ambient.firesources.fireplace.001`
+1. **Add an Audio Effect:** Click the **+** button at the top of the Layers list and choose **Audio effect**. A new layer appears under the *Audio* group, and its settings open on the right.
+2. **Give it a Label:** In the *Source* section, type "Fire crackle" into the *Label* field so you can recognise it in the Layers list.
+3. **Set the Audio Path:** In the *File Path* field, we need to provide a valid audio file. If you have the PSFX module installed, copy and paste this exact Sequencer Database Key into the box: `psfx.ambient.firesources.fireplace.001`
 
-   > **Tip:** To the side of the filepath input is a *Sequencer Database Key picker* icon. If you click this it will open *Sequencer's* database and you can search through any installed effects and copy the database key ready to paste into the filepath input.
+   > **Tip:** To the side of the file path input is a *Sequencer Database* button. If you click this it will open *Sequencer's* database and you can search through any installed effects and copy the database key ready to paste into the filepath input.
 
    > **Tip:** You can also enter a standard filepath for a file that is stored inside you "data" folder.
 
-4. **Adjust the Volume:**  Set the *Volume* slider to `0.5` (50%) so the fire crackle isn't too loud.
-5. **Ensure it Loops:** Back out of the *Inspector* panel to return to the *Effects* tab. Look at the audio card itself. Ensure the *Loop playback* icon (the circular arrows) is toggled ON so the fire crackles continuously while the *Visage* is active.
-6. **Save:** Click the **Save Layer** button.
+4. **Adjust the Volume:** In the *Playback* section, set the *Volume* slider to `0.5` (50%) so the fire crackle isn't too loud.
+5. **Check it Loops:** In the header of the audio effect's settings, the *Loop Effect* button (the circular arrows) is switched on by default, so the fire crackles continuously while the *Visage* is active. Leave it on.
+6. **Save:** Click the **Save** button in the bottom corner of the editor.
 
 ## Testing It Out
 

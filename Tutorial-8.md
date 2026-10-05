@@ -18,26 +18,25 @@
 ### Phase 1: Creating the Vampire Identity
 
 1. **Create a New Visage:** Open the *Local Library* and create a new *Visage*.
-2. **Set the Metadata:** Name it "Vampire Form", set the Mode to **Identity**, and set sharing to *Private*.
-3. **Set the Appearance:** Check the box for **Image** and use the file picker to select a terrifying vampire token. (If you want them to look bigger and scarier, you can also check the *Scale* box and set it to 120%).
+2. **Set the Label and Mode:** Name it "Vampire Form" and check the Mode is **Identity**.
+3. **Set the Appearance:** With *Token Appearance* selected in the Layers list, tick the box for **Image** in the *Identity* section and use the file picker to select a terrifying vampire token. (If you want them to look bigger and scarier, you can also tick the *Scale* box in the *Size & Fit* section and set it to 120%.)
 
 ### Phase 2: The Event Condition
 
-1. **Open the Automation Tab:** In the *Visage Editor*, click the *Automation* tab.
-2. **Enable Automation:** Click the *Enable Automation* toggle at the top.
-3. **Add a Condition:** Click the **Add Event** button. A new condition card will appear. Click it to open the *Inspector*.
+1. **Open the Automation View:** In the header of the *Visage Editor*, switch the *View* to *Automation*.
+2. **Enable Automation:** Click the *Apply automatically* power button at the top so it turns green.
+3. **Add a Condition:** Under *Add a condition*, click the **Event** button. A new condition appears in the list.
 4. **Configure the Event:**
-   - **Event ID:** Click the dropdown and select **Scene Darkness**.
-   - **Operator:** Change this to **> (Greater than)**.
+   - **Event Type:** Click the dropdown and select **Scene Darkness**.
+   - **Comparison:** Change this to **above**.
    - **Value:** Type `0.5`.
 
    > **Tip:** Foundry's scene darkness is measured on a scale of `0` (bright daylight) to `1` (pitch black). By setting the value to `0.5`, this *Visage* will trigger as soon as the scene crosses into twilight/nighttime!
 
-5. **Limit the Target (Optional but Recommended):** If you save this right now, *every* token on the map will turn into a vampire when it gets dark! To fix this:
-   - Click the back arrow to exit the Event Inspector.
-   - Click **Add Attribute** and open its *Inspector*.
-   - Set the Data Path to `name` (the token's name), Operator to `contains`, Data Type to `String`, and Value to `Strahd` (or whatever your NPC is named).
-   - Now, *Visage* will only apply the Vampire Form if the token is named Strahd AND it is dark out.
+5. **Limit the Target (Optional):** Because this is a *Local Visage*, it only ever applies to tokens of this actor. If you built the same rule in the *Global Library*, *every* token on the map would turn into a vampire when it got dark! To limit a global rule:
+   - Click the **Attribute** button to add a second condition.
+   - Set the data path to `name` (the token's name), read as `text`, the comparison to `contains`, and the value to `Strahd` (or whatever your NPC is named).
+   - Keep the rule set to **all**. Now, *Visage* will only apply the Vampire Form if the token is named Strahd **and** it is dark out.
 6. **Save:** Save your *Visage*.
 
 ## Testing It Out
@@ -49,5 +48,5 @@
 
 ## Pro-Tips & Creative Ideas
 
-- **The Combat Event:** You can use Event triggers for more than just the environment! If you set the Event ID to **Combat** and the Operator to **Active**, you can create a *Visage* that automatically gives a token a "weapons drawn" appearance the moment the GM rolls initiative for them.
-- **The Elevation Event:** If you play in a system with lots of verticality, create an *Overlay* with the Event ID set to **Elevation**, Operator `> (Greater than)`, and Value `0`. Add a dark, semi-transparent circle as a background visual effect. Now, whenever a token flies up into the air, they automatically get a drop-shadow on the ground beneath them!
+- **The Combat Event:** You can use Event triggers for more than just the environment! If you set the Event Type to **Combat Encounter** and the state to *the token is in combat*, you can create a *Visage* that automatically gives a token a "weapons drawn" appearance the moment the GM rolls initiative for them.
+- **The Elevation Event:** If you play in a system with lots of verticality, create an *Overlay* with the Event Type set to **Token Elevation**, the comparison set to **above**, and the value `0`. Add a dark, semi-transparent circle as a visual effect below the token. Now, whenever a token flies up into the air, they automatically get a drop-shadow on the ground beneath them!

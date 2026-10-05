@@ -24,16 +24,16 @@
 1. **Open the *Global Visage Library*:** Go to the Token Controls menu on the left side of the screen and click the *Visage Icon* (the domino mask). This opens the *Global Library*(identifiable by its blue theme).
 2. **Create New:** Click the **Create New Global Layer** button at the bottom of the window to open the *Visage Editor*.
 
-   > **Tip:** Unlike *Local Visages*, a new *Global Visage* will start with no settings applied so there is no need to press *Reset Settings*.
+   > **Tip:** Every new *Visage* starts with nothing ticked, so it only changes what you choose.
 
 ### Phase 2: Configuring the Appearance
 
-1. **Set the Metadata:** In the header, type "Enlarge" into the *Label* field. Ensure the *Mode* dropdown is set to **Overlay**.
+1. **Set the Label and Mode:** In the header, type "Enlarge" into the *Label* field. Check the *Mode* is set to **Overlay** (the default for new *Global Visages*).
 
    > **Tip:** *Overlays* stack on top of *Identities* and the base token, allowing you to combine multiple effects.
 
 2. **Leave the Image Blank:** Do not select an image in the image field. By leaving it blank, the *Visage* will automatically inherit the token's current artwork.
-3. **Change the Size:** Under the Appearance tab, click the checkboxes next to *Width* and *Height* to activate those fields. Enter `2` in both inputs.
+3. **Change the Size:** *Token Appearance* is selected in the Layers list. In its *Size & Fit* section, tick the checkboxes next to *X Dimension* and *Y Dimension* to activate those fields. Enter `2` in both inputs.
 
    > **Tip:** Foundry requires an absolute size value, so a size of `2` will only increase the size of the token if the original token's size was smaller. You can quickly make multiple *Visages* with different token sizes. A sample of re-size Visages can be imported from Foundry's *Game Setting* under *Visage*.
 
@@ -52,5 +52,5 @@ There are two ways a GM can apply a *Global Visage*:
 
 ## Pro-Tips & Creative Ideas
 
-- **Public vs. Private:** In the *Visage Editor's* header, there is a **Public/Private** toggle. If you set it to **Public**, your players will be able to see this "Enlarge" *Visage* in their own *Selector HUDs* and apply it for themselves!
-- **The Invisibility Overlay:** You can duplicate this *Visage* to easily create an "Invisibility" buff. Just uncheck the Width and Height boxes, check the *Opacity* box, set the slider to 50%, and rename it.
+- **Public vs. Private:** In the *Visage Editor's* header, the *Sharing* setting switches between **Private** and **Public**. If you set it to **Public**, your players will be able to see this "Enlarge" *Visage* in their own *Selector HUDs* and apply it for themselves!
+- **The Invisibility Overlay:** You can duplicate this *Visage* to easily create an "Invisibility" buff. Just untick the *X Dimension* and *Y Dimension* boxes, tick the *Opacity* box in the *Presentation* section, set the slider to 50%, and rename it.

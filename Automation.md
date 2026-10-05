@@ -1,53 +1,64 @@
-The Automation tab allows you to set up rules that tell Visage to actively monitor the game and automatically apply or remove the Visage when specific conditions are met.
+Automation tells Visage to watch the game and apply or remove the Visage by itself. To set it up, switch the **View** in the header of [[The Visage Editor]] to **Automation**.
 
-![Visage Global Editor Automation Tab](https://github.com/Filroden/visage/blob/main/images/global_editor_automation.png)
+![Visage Global Editor Automation view](https://github.com/Filroden/visage/blob/main/images/global_editor_automation.png)
 
-- **Enable Automation:** Click the toggle at the top to activate the automation engine for this Visage.
-- **Logic Toggle:** If you add multiple conditions, you can use the Logic Toggle to dictate how they interact. Setting it to **AND** means all conditions must be met for the Visage to trigger. Setting it to **OR** means the Visage triggers if *any* condition is met.
+## How a Rule Works
 
-## Condition Types
+Each Visage has one rule, written as a sentence: *"Apply this Visage while **all** (or **any**) of these are true, and remove it when they stop being true"*, followed by a list of conditions.
 
-There are three types of conditions you can add:
+- **All or any:** Click **all** or **any** in the sentence. With **all**, every condition must be true for the Visage to apply. With **any**, one true condition is enough.
+- **A state, not a moment:** The conditions describe a state rather than an event. The Visage stays applied for as long as the rule is true and is removed as soon as it stops being true. To react to a different situation (for example one look during combat and another once it ends), duplicate the Visage and give the copy its own conditions.
+- **In words:** Underneath the conditions, the **In words** panel describes the whole rule in plain language (for example "Applied while the token is in combat and system.attributes.hp.value is at or below 50% of its maximum. Removed when that stops being true."). It updates as you edit, so you can check the rule reads the way you expect. The same description appears as a tooltip on the automation button of the Visage's card in the Visage Library.
 
-### 1. Attribute Conditions
+## The Automation Header
 
-This condition checks the numerical, string, or boolean data stored on an actor's sheet (like Hit Points, AC, or Name).
+- **Apply automatically:** The green power button switches automation on or off for this Visage. It is the same button shown on the Visage's card in the Visage Library, so you can also switch automation on or off there without opening the editor. While automation is off, you can still edit the rule; it just does not apply until you switch it back on.
+- **Priority Level:** Decides what happens when several automated Visages apply to a token at the same time. For Identities, the one with the highest number wins. For Overlays, higher numbers are placed higher in the token's stack.
 
-- **Data Path:** The specific path to the data you want to check (e.g., `system.attributes.hp.value`).
-- **Data Type:** Set this to `Number`, `String`, or `Boolean` depending on what kind of data the path holds.
-- **Operator:** Choose how to compare the data (e.g., `<= (Less than or equal)`, `includes`, `==`).
-- **Value:** The target value to test against (e.g., `50`, `Zombie`).
-- **Mode:** For numbers, choose whether to test the `Absolute` value or a `Percentage (Calculates vs Max)`.
-- **Denominator Path:** If using Percentage mode, you can manually type the maximum path (e.g., `system.attributes.hp.max`), or leave it blank to let Visage guess the maximum automatically.
+## Conditions
+
+Add a condition with the **Attribute**, **Effect** or **Event** buttons under the list. Each condition is a short sentence you edit in place. Every condition has two buttons:
+
+- **Switch on or off:** A switched-off condition is ignored by the rule, but kept so you can switch it back on later.
+- **Delete condition:** Removes the condition.
+
+### Attribute Conditions
+
+Checks data stored on the actor (like hit points, armour class or name). The sentence reads: *[data path] read as [type] is [comparison] [value]*.
+
+- **Actor Data Path:** The path to the data (for example `system.attributes.hp.value`). Click the button next to the field to open the **Attribute Picker**.
+- **Read as:** Whether the data is **a number**, **text** or **true or false**. The rest of the sentence changes to match.
+  - **Numbers** are compared with **at or below**, **below**, **equal to**, **not equal to**, **above** or **at or above**. A number can be compared **(as a value)** or as a **percent** of a maximum. In percent mode, the sentence adds *"of [maximum path]"*: type the path of the maximum (for example `system.attributes.hp.max`) or leave it empty and Visage will find the maximum automatically.
+  - **Text** is compared with **is**, **is not** or **contains**.
+  - **True or false** is compared with **true** or **false**.
 
 #### The Attribute Picker
 
-To help find Data Paths, click the **List icon** next to the path field to open the Attribute Picker. It displays a searchable list of data stored on the actor.
+The Attribute Picker shows a searchable list of the data stored on the actor, so you do not need to know the path in advance.
 
-> *Note: The Attribute Picker only displays "Base" attributes (permanently saved data). To trigger off "Derived" attributes (temporary calculated numbers), you must manually find the path in the browser console (`F12`) and type it into the Data Path box. See [[Tutorial 10]] for more information on this.*
+> *Note: The Attribute Picker only shows "base" attributes (data permanently saved on the actor). To use a "derived" attribute (a value the game system calculates while you play), find its path in your browser's console (`F12`) and type it into the data path field. See [[Tutorial 10]] for how to do this.*
 
-### 2. Status Conditions
+### Effect Conditions
 
-This condition monitors the active effects and statuses applied to the token.
+Checks the status effects and Active Effects on the token. The sentence reads: *[status] or [effect name] is [applied / not applied]*.
 
-- **Status ID:** A dropdown containing all the core status effects built into your game system (like *Magic Shield* or *Prone*). It automatically populates with any Active Effects currently applied to the selected token.
-- **Custom Status Name:** If your effect isn't in the dropdown, leave the dropdown blank and manually type the exact name here.
-- **Operator:** Select **Is Applied** to trigger when the status is gained, or **Is Removed** to trigger when the status is removed.
+- **Status Effect ID:** A list of your game system's status effects (like *Prone* or *Invisible*). It also includes any Active Effects on the token currently selected on the canvas.
+- **Or Name of Active Effect:** If the effect you want is not in the list, leave the list on *Custom or None* and type the effect's exact name here.
+- **Trigger State:** **applied** (the rule is true while the token has the effect) or **not applied** (the rule is true while it does not).
 
-### 3. Event Conditions
+### Event Conditions
 
-This condition monitors broader environmental or system events.
+Checks something about the token or the scene. Choose the **Event Type**, and the rest of the sentence changes to suit it:
 
-- **Event Type:** Select the event to monitor.
-  - **Combat Encounter:** Set a condition for when a token starts or leaves combat.
-  - **Token Elevation:** Set an elevation threshold as a condition.
-  - **Token Facing:** Set a condition if the token's rotation is between or outside two angles.
-  - **Scene Darkness:** Set a condition based on scene darkness levels (to simulate day/night transitions, etc).
-  - **Scene Global Illumination:** Allow a Visage to be applied if the scene's global illumination is on or off.
-  - **Scene Region:** Set conditions if the token is inside or outside a region (using either the Region's ID or its name).
-  - **Targeted by Player:** Automate a Visage if the token is being targeted or not.
-  - **Time of Day:** Automate a Visage based on the Foundry world clock and whether it should apply when it is inside or outside the specified time window.
-  - **Scene Weather:** Change your token based on the scene's current weather effect.
-  - **Hide/Show Token:** Automate a Visage when a token is hidden or revealed via the token HUD. Tip: To trigger effects for both hiding and revealing, you must create two separate Visages (use the "Duplicate Visage" action to do this quickly).
-    > **Note:** This automation only triggers on visibility changes made after the Visage is activated, preventing it from immediately applying to all tokens on a scene.
-- **Dynamic Inputs**: The available operator and value fields will change automatically depending on the Event Type you select. For example, setting Scene Darkness provides a mathematical threshold (`> 0.5`), whereas Scene Weather simply asks if the weather is `Active` or `Inactive`.
+- **Combat Encounter:** Whether the token is in combat.
+- **Token Elevation:** Compares the token's elevation with a value.
+- **Token Facing:** Whether the token's rotation is between (or outside) two angles.
+- **Scene Darkness:** Compares the scene's darkness level (from `0` to `1`) with a value, to follow day and night.
+- **Scene Global Illumination:** Whether the scene's global illumination is on.
+- **Scene Region:** Whether the token is inside (or outside) a region, chosen by the region's ID or name.
+- **Targeted by Player:** Whether the token is targeted.
+- **Time of Day:** Whether Foundry's world time is inside (or outside) a time window.
+- **Scene Weather:** Whether a weather effect is active in the scene. Choose it from the list or type a custom weather ID.
+- **Hide/Show Token:** Whether the token is hidden from players.
+
+  > **Note:** This condition only reacts to the token being hidden or revealed after the Visage's automation is switched on, so it does not immediately apply to every hidden token on the scene.

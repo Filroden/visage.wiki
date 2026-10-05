@@ -22,27 +22,28 @@
 ### Phase 1: Token Size and the Persistent Aura
 
 1. **Create a New Visage:** Open your *Local Library* or the *Global Library* and create a new *Visage*. Name it "Rage" and ensure the Mode is set to *Overlay*.
-2. **Change the Size:** In the *Visage Editor*, on the *Appearance* tab, check the boxes for *Width* and *Height* and set them both to `1.2`. This will make the barbarian look slightly more imposing when they rage.
+2. **Change the Size:** In the *Visage Editor*, with *Token Appearance* selected in the Layers list, tick the boxes for *X Dimension* and *Y Dimension* in the *Size & Fit* section and set them both to `1.2`. This will make the barbarian look slightly more imposing when they rage.
 
-   > **Tip:** Changing the token image scale to 120% would be better here, but to illustrate how *Overlays* stack, we are using *Width* and *Height* as we already have another Visage that affects these settings.
+   > **Tip:** Changing the token image scale to 120% would be better here, but to illustrate how *Overlays* stack, we are using *X Dimension* and *Y Dimension* as we already have another Visage that affects these settings.
 
-3. **Add the Background Aura:** Switch to the *Effects* tab and click **Add Visual**. Click the new card to open the *Inspector*.
-   - In the *Path* field, paste: `jb2a.aura_themed.01.orbit.loop.metal.01.red` or find another effect from the *Sequencer Database*.
-   - Set the *Layer Priority* to **Below Token**.
-   - **Increase the Scale:** Because this effect sits underneath the token, increase the *Scale* slider to `1.5` or `2.0` so it extends visibly beyond the token's borders.
+3. **Add the Background Aura:** Click the **+** button at the top of the Layers list and choose **Visual effect**. Its settings open on the right.
+   - In the *File Path* field, paste: `jb2a.aura_themed.01.orbit.loop.metal.01.red` or find another effect from the *Sequencer Database*.
+   - In the *Placement* section, set the *Layer Priority* to **Below Token**. The effect moves to the *Below Token* group in the Layers list.
+   - **Increase the Scale:** Because this effect sits underneath the token, increase the *Scale (%)* to `150` or `200` so it extends visibly beyond the token's borders.
+   - **Check it Loops:** In the header of the effect's settings, the *Loop Effect* button (the circular arrows) is switched on by default, so the aura keeps swirling while the *Visage* is applied.
 
-     > **Tip:** Because we are not setting an image appearance in this *Overlay*, the Live Preview shows a "Domino" mask icon as a placeholder so you can see how it would look. Inside the Live Preview area, in the bottom right corner is a "Show Grid" toggle. If you turn this on, it shows the size of the token square.
+     > **Tip:** Because we are not setting an image appearance in this *Overlay*, the Live Preview shows a "Domino" mask icon as a placeholder so you can see how it would look. When you hover over the Live Preview area, a grid button appears among the stage controls. If you turn this on, it shows the size of the token square.
 
 ### Phase 2: The One-Time Burst
 
-1. **Add the Foreground Burst:** Back on the *Effects* tab, click **Add Visual** again to create a second visual effect. Open its *Inspector*.
-   - In the *Path* field, paste: `jb2a.condition.boon.01.004.red`
-   - Set the *Layer Priority* to **Above Token**.
-2. **Turn Off Looping:** We only want this fiery explosion to happen the moment the barbarian enters their rage. Close the *Inspector* to return to the *Effects* tab. On your new foreground effect card, click the **Loop playback** icon (the circular arrows) to toggle it OFF.
+1. **Add the Foreground Burst:** Click **+** and choose **Visual effect** again to create a second visual effect.
+   - In the *File Path* field, paste: `jb2a.condition.boon.01.004.red`
+   - Check the *Layer Priority* is set to **Above Token** (the default).
+2. **Turn Off Looping:** We only want this fiery explosion to happen the moment the barbarian enters their rage. In the header of the effect's settings, click the *Loop Effect* button (the circular arrows) to switch it off.
 
-   > **Tip:** You can also drag and drop visual effects between Foreground and Background if you want to change their positions. This saves you going into each effect's *Inspector*.
+   > **Tip:** To move a visual effect between *Above Token* and *Below Token*, change its *Layer Priority*. Dragging a layer in the Layers list only changes its order within its group.
 
-3. **Save:** Click the **Save Layer** button.
+3. **Save:** Click the **Save** button in the bottom corner of the editor.
 
 ## Testing It Out (The Active Stack)
 
@@ -57,7 +58,7 @@ Let's see how *Visage* handles conflicting instructions!
 
 ## Pro-Tips & Creative Ideas
 
-- **Blend Modes:** Inside the visual effect *Inspector*, you will see a setting for *Blend Mode*. All JB2A animations have built-in transparency, so they look great on *Normal*. However, if you ever use your own video files that have a solid black background, change the Blend Mode to *Screen* or *Lighten*. This will turn the black background invisible. For a solid white background, use *Multiply* or *Darken*.
+- **Blend Modes:** In the *Look* section of a visual effect's settings, you will see a setting for *Blend Mode*. All JB2A animations have built-in transparency, so they look great on *Normal*. However, if you ever use your own video files that have a solid black background, change the Blend Mode to *Screen* or *Lighten*. This will turn the black background invisible. For a solid white background, use *Multiply* or *Darken*.
 - **Replaying One-Time Effects:** If you want to see your fiery burst again without having to completely remove and re-apply the Rage *Visage*, simply open the *Selector HUD* and toggle the "Show/Hide" icon (the eye) on the Rage overlay off and back on. Showing an overlay will automatically replay any of its one-time effects.
 
    > **Tip:** If you refresh the canvas, the module will only re-enable persistent effects. After all, they've already made their entrance.

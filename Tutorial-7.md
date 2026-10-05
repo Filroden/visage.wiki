@@ -18,19 +18,19 @@
 ### Phase 1: Creating the Shield Visuals
 
 1. **Create a New Visage:** Open the *Global Library* and create a new *Visage*.
-2. **Set the Metadata:** Name it "Magic Shield" and set the Mode to *Overlay*.
-3. **Set the Appearance:** Switch to the *Effects* tab.
-   - *If you have Sequencer/JB2A:* Click **Add Visual**, open the *Inspector*, and paste a shield animation path (e.g., `jb2a.shield.01.loop.blue`). Set it to loop.
-   - *If you do not have Sequencer:* Toggle on the *Dynamic Ring* and set its colour to a bright, glowing blue.
+2. **Set the Label and Mode:** Name it "Magic Shield" and check the Mode is *Overlay*.
+3. **Set the Appearance:**
+   - *If you have Sequencer/JB2A:* Click the **+** button at the top of the Layers list, choose **Visual effect**, and paste a shield animation path into its *File Path* (e.g., `jb2a.shield.01.loop.blue`). *Loop Effect* is switched on by default, so the shield keeps shimmering while the *Visage* is applied.
+   - *If you do not have Sequencer:* Select the *Dynamic Ring* in the Layers list, switch it on with its eye, and set its colour to a bright, glowing blue.
 
 ### Phase 2: The Status Condition
 
-1. **Open the Automation Tab:** In the *Visage Editor*, click the *Automation* tab.
-2. **Enable Automation:** Click the *Enable Automation* toggle at the top.
-3. **Add a Condition:** Click the *Add Status* button. A new condition card will appear. Click it to open the *Inspector*.
+1. **Open the Automation View:** In the header of the *Visage Editor*, switch the *View* to *Automation*.
+2. **Enable Automation:** Click the *Apply automatically* power button at the top so it turns green.
+3. **Add a Condition:** Under *Add a condition*, click the **Effect** button. A new condition appears in the list.
 4. **Configure the Status:**
-   - **Status ID:** Click the dropdown. This menu contains all the core status effects built into your game system. Scroll down and select *Magic Shield*.
-   - **Operator:** Make sure this is set to *Is Applied*. This tells *Visage*: *"Apply this Overlay when the Magic Shield status becomes active."*
+   - **Status:** Click the dropdown. This menu contains all the core status effects built into your game system. Scroll down and select *Magic Shield*.
+   - **State:** Make sure this is set to *applied*. This tells *Visage*: *"Apply this Overlay while the token has the Magic Shield status."*
 5. **Save:** Save your *Visage*.
 
 ## Testing It Out
@@ -42,5 +42,5 @@
 
 ## Pro-Tips & Creative Ideas
 
-- **Active Effects:** What if your system uses an active effect that isn't in the standard dropdown list? No problem. The dropdown automatically populates with any Active Effects that are currently applied to the token you are looking at. You can also leave the dropdown blank and manually type the exact name of the effect into the *Custom Status Name* box.
-- **The "Inactive" Operator:** You can use the Operator dropdown to trigger a *Visage* when a status is **removed**. For example, you could create a one-time "Shatter" visual effect that plays specifically when the Magic Shield status becomes *Inactive*!
+- **Active Effects:** What if your system uses an active effect that isn't in the standard dropdown list? No problem. The dropdown automatically populates with any Active Effects that are currently applied to the token you are looking at. You can also leave the dropdown on *Custom or None* and type the exact name of the effect into the field next to it.
+- **The "not applied" State:** Set the state to *not applied* to make the condition true while the token does **not** have the status (for example, a "Mundane" look that shows only while a token is not *Enchanted*). Remember that every token without the status matches, so combine it with another condition (keeping the rule set to **all**) to limit which tokens it affects.

@@ -48,7 +48,7 @@ To prevent accidental data corruption, Visage features an automated safety workf
 
 ### Dylan's Animated Tokens
 
-If the *Dylan's Animated Tokens* module is enabled, Visage will display a dedicated settings group within the Appearance tab. This allows you to configure any Visage as a sprite sheet.
+If the *Dylan's Animated Tokens* module is enabled, Visage will display a dedicated settings group in the *Identity* section of the *Token Appearance* layer in the Visage Editor. This allows you to configure any Visage as a sprite sheet.
 
 Because DAT relies on user-interface interactions to calculate its image offsets, Visage cannot trigger DAT's internal calculations directly. Instead, Visage automatically replicates this logic behind the scenes to determine the exact anchor offsets and layout adjustments required. This makes sure any Visage applying a sprite sheet achieves the same canvas alignment as a native DAT token. Furthermore, Visage entirely bypasses this logic when applying standard static tokens, ensuring both modules run together without conflict.
 
@@ -56,7 +56,7 @@ Because DAT relies on user-interface interactions to calculate its image offsets
 
 ### Lighting and Vision for RMU
 
-If the *Lighting and Vision for RMU* module is enabled (v2.2 or higher), Visage displays configuration settings inside the Effects tab's Light Inspector. These settings allow you to create fully RMU-compliant light sources that apply and remove with your Visages.
+If the *Lighting and Vision for RMU* module is enabled (v2.2 or higher), Visage displays extra settings in the *Light* section of the *Light Source* layer in the Visage Editor. These settings allow you to create fully RMU-compliant light sources that apply and remove with your Visages.
 
 - **Mundane RMU Lights:** Select the correct Base Illumination tier.
 - **Magical & Utter Lights:** Select the Base Illumination tier, check the *Magical* and/or *Utter* boxes, and define the reach using the **Dim** radius.
@@ -75,21 +75,21 @@ If you want to apply a standard Foundry light to an RMU token, simply set the Ba
 
 Visage provides two distinct ways to trigger Token Magic FX (TMFX) visual effects, but they handle lifecycle management very differently. Understanding this difference is crucial for building clean, automated Visages.
 
-1. The "Add Filter" Button (Recommended)
+1. TokenMagic Filter Layers (Recommended)
 
-   This is the native integration. When you apply a TMFX effect using the **Add Filter** button (selecting a Core Preset, a Community Gallery Preset, or pasting a Custom JSON Payload), Visage maintains complete control over that effect.
+   This is the native integration. When you apply a TMFX effect using a **TokenMagic filter** layer (added from the **+** menu of the Layers list) (selecting a Core Preset, a Community Gallery Preset, or pasting a Custom JSON Payload), Visage maintains complete control over that effect.
 
    - **Lifecycle Managed:** Visage assigns a unique tracking ID to the filter.
    - **Auto-Cleanup:** When the Visage is removed, toggled off, or overwritten by a new Identity mask, Visage explicitly commands TMFX to delete that specific filter, leaving everything else untouched.
 
-2. The "Add Macro" Button (Unmanaged)
+2. Macro Layers (Unmanaged)
 
-   Macros are powerful, but they act as a "black box". When you use **Add Macro** to trigger a custom TMFX script, Visage simply pushes the button to run your code. It does not know *what* your code actually does (whether it spawned a fire effect, played a sound, or sent a chat message).
+   Macros are powerful, but they act as a "black box". When you use a **Macro** layer to trigger a custom TMFX script, Visage simply pushes the button to run your code. It does not know *what* your code actually does (whether it spawned a fire effect, played a sound, or sent a chat message).
 
    - **Lifecycle Unmanaged:** Because Visage cannot read the contents of your macro, it cannot automatically clean up the effects it creates.
    - **Manual Cleanup Required:** If you apply a TMFX effect via a macro, that effect will permanently stay on the token even after the Visage is removed, unless you manually clear it or write a secondary "On Exit" macro to remove it or an "on Entry" macro to clear pre-existing filters. It is also recommended to add a small time delay to the macro so that any token's appearance changes have been applied and the TMFX filter uses the new appearance properties.
 
-**Best Practice:** Always use **Add Filter** for TMFX effects to ensure Visage can automatically clean up the canvas when the scene changes!
+**Best Practice:** Always use a **TokenMagic filter** layer for TMFX effects to ensure Visage can automatically clean up the canvas when the scene changes!
 
 ### Tokenizer
 

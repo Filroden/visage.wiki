@@ -18,7 +18,7 @@ Instead of selecting a specific file (e.g., `cultist_01.png`), you can use speci
 ### Usage
 
 1. Open the **Editor** for a Visage.
-2. In the **Image Path** field, manually type your wildcard path or use the filepicker to select one that closely matches what you want and then edit it in the field.
+2. In the **Image** field (in the *Identity* section of *Token Appearance*), manually type your wildcard path or use the filepicker to select one that closely matches what you want and then edit it in the field.
 3. The **Live Preview** will immediately select a random image to show you it is working.
 4. **Save.** Now, every time you apply this Visage to a token, Visage will roll on the wildcard table and pick a new image.
 
@@ -26,7 +26,7 @@ Instead of selecting a specific file (e.g., `cultist_01.png`), you can use speci
 
 ## 2. Animated Tokens (Video)
 
-Visage natively supports animated token art. You can use video files in the **Image Path** field just like static images.
+Visage natively supports animated token art. You can use video files in the **Image** field just like static images.
 
 * **Supported Formats:** `.webm`, `.mp4`
   * **Behaviour:** Video tokens automatically loop, play without sound (muted), and autoplay.
