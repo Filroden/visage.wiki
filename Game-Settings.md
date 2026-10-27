@@ -31,7 +31,7 @@ Click this button to generate a JSON file containing your environment details, a
 
 ## Specific System Overrides
 
-Enable Visage to be able to override system specific token appearance protections. See [[System Specific Notes]] for more details.
+Enable Visage to be able to override system specific token appearance protections. See [[System & Module Compatibility Notes]] for more details.
 
 ## Disable Welcome Message
 
