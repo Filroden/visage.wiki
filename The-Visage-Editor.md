@@ -4,7 +4,7 @@ The Visage Editor is themed gold when you are editing a Local Visage and blue wh
 
 ## The Interface Layout
 
-![Visage Global Editor](https://github.com/Filroden/visage/blob/main/images/global_editor.png)
+![Visage Global Editor](https://raw.githubusercontent.com/wiki/Filroden/visage/images/global_editor.png)
 
 The Visage Editor has four areas:
 
@@ -67,6 +67,7 @@ The right-hand panel shows the settings of the selected layer. In every layer, s
   - In the Global Visage Editor it copies from the token selected on the canvas, so it is only available while exactly one token is selected. You can change your selection between copies to take each section from a different token.
   - Copying the ring or light does not switch it on.
 - **Clear:** Next to each copy button is a clear button. It unticks every setting in that section (or in all of Token Appearance), or resets the Dynamic Ring or Light Source and switches it off.
+- **Make in Tokenizer 2:** When the *Tokenizer 2* module is active, GMs have an extra button at the start of the Identity heading. It opens Tokenizer 2 and fills the Visage with the images you save there. The editor can't be saved or closed until Tokenizer 2 is closed. See [[System & Module Compatibility Notes]].
 
 > **Tip:** New Visages start with nothing ticked, so they only change what you choose. This keeps them working as the token changes: a Visage that sets only a new image will still use the token's current size, ring and light. Use the copy buttons when you do want to start from the token's current look.
 

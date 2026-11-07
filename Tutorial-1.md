@@ -17,7 +17,7 @@
 
 ## Step-by-Step Guide
 
-![Tutorial 1 Visage settings](https://github.com/Filroden/visage/blob/main/images/tutorial_01_01.png)
+![Tutorial 1 Visage settings](https://raw.githubusercontent.com/wiki/Filroden/visage/images/tutorial_01_01.png)
 
 ### Phase 1: Creating the *Visage*
 

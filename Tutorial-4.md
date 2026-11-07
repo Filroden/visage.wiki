@@ -17,7 +17,7 @@
 
 ## Step-by-Step Guide
 
-![Tutorial 4 Visage settings](https://github.com/Filroden/visage/blob/main/images/tutorial_04_01.png)
+![Tutorial 4 Visage settings](https://raw.githubusercontent.com/wiki/Filroden/visage/images/tutorial_04_01.png)
 
 ### Phase 1: Token Size and the Persistent Aura
 

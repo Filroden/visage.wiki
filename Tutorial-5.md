@@ -15,7 +15,7 @@
 
 ## Step-by-Step Guide
 
-![Tutorial 5 Visage settings](https://github.com/Filroden/visage/blob/main/images/tutorial_05_01.png)
+![Tutorial 5 Visage settings](https://raw.githubusercontent.com/wiki/Filroden/visage/images/tutorial_05_01.png)
 
 ### Phase 1: Creating the Wildcard Identity
 

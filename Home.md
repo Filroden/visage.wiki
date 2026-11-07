@@ -7,7 +7,7 @@ Please install the correct version of the module:
 - **v4.x is compatible with v13 of FoundryVTT:** This version is only being updated for bug fixes and will not contain features added to v5.
 - **v5.x is compatible with v14 of FoundryVTT.**
 
-![Visage](https://github.com/Filroden/visage/blob/main/images/apply_visages.gif)
+![Visage](https://raw.githubusercontent.com/wiki/Filroden/visage/images/apply_visages.gif)
 
 ### The Brass Tacks
 
@@ -50,15 +50,15 @@ Visage was built with User Experience in mind, offering three distinct tools:
 
 1. **The Visage Library:** The central hub for browsing, filtering, and organising Visages. GMs manage the world's "Global Library," while players manage their personal "Local Library."
 
-   ![Visage Local Library](https://github.com/Filroden/visage/blob/main/images/local_library.png)
+   ![Visage Local Library](https://raw.githubusercontent.com/wiki/Filroden/visage/images/local_library.png)
 
 2. **The Visage Editor:** A powerful workstation to build Visages. A Layers list shows everything the Visage contains, a live preview stage shows the token's appearance and effects before you ever save or apply them, and the settings of the selected layer sit alongside. Automation rules are written as plain sentences in their own view.
 
-   ![Visage Global Editor](https://github.com/Filroden/visage/blob/main/images/global_editor.png)
+   ![Visage Global Editor](https://raw.githubusercontent.com/wiki/Filroden/visage/images/global_editor.png)
 
 3. **The Selector HUD:** A transient quick-menu that appears next to a token on the canvas. It allows players to quickly swap their active Visages, toggle visibility, reorder their active stack via drag-and-drop and create **Quick Visages**. The HUD includes a **Pin toggle**, allowing you to switch it from a floating panel to a standard, resizable window.
 
-   ![Visage Selector HUD](https://github.com/Filroden/visage/blob/main/images/visage_selector_hud.png)
+   ![Visage Selector HUD](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_selector_hud.png)
 
 ## Troubleshooting & Bug Reports
 

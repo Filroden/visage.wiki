@@ -1,6 +1,6 @@
 Beyond the token's own appearance, a Visage can switch on a **Dynamic Ring** and a **Light Source**, and (with the *Sequencer* or *Token Magic FX* modules) add **visual effects**, **audio effects**, **TokenMagic filters** and **macros**. Each of these is a layer in the Layers list of [[The Visage Editor]].
 
-![Visage Local Editor showing a visual effect's settings](https://github.com/Filroden/visage/blob/main/images/local_editor_effects.png)
+![Visage Local Editor showing a visual effect's settings](https://raw.githubusercontent.com/wiki/Filroden/visage/images/local_editor_effects.png)
 
 ## Working with Layers
 
@@ -113,4 +113,4 @@ See [[System & Module Compatibility Notes]] for more information.
 
 Click **Timeline** at the top of the Layers list to open the Effect Timeline. Drag an effect's block along the timeline to change when it starts. If blocks overlap, the timeline stacks them so they are always visible. Changes made in the timeline update each effect's Start Delay.
 
-![Visage Timeline](https://github.com/Filroden/visage/blob/main/images/local_timeline.png)
+![Visage Timeline](https://raw.githubusercontent.com/wiki/Filroden/visage/images/local_timeline.png)

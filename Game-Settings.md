@@ -2,7 +2,7 @@
 
 Import pre-made Visages into your Global Library. These will be imported into their own categories. Visage and category names will be localised on import based on the current language set within Foundry. These presets are set as overlays and are intended to affect a single setting, so they can be added to the stack on any token and then be easily toggled from the Selector HUD.
 
-![Import Visage Samples](https://github.com/Filroden/visage/blob/main/images/v3/visage-import-samples.png?raw=true)
+![Import Visage Samples](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage-import-samples.png)
 
 Currently the module includes the following Visage packs:
 

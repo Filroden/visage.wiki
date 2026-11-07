@@ -8,7 +8,7 @@ The module uses colour-coding to help you instantly recognise which "Mode" you a
 
 Accessed from the HUD, from an actor's sheet header or by right-clicking an actor in the sidebar. Manage Visages specific to that token/actor.
 
-![Visage Local Library](https://github.com/Filroden/visage/blob/main/images/local_library.png)
+![Visage Local Library](https://raw.githubusercontent.com/wiki/Filroden/visage/images/local_library.png)
 
 ### The Visage Global Library (🔵 Blue Theme)
 
@@ -16,7 +16,7 @@ Accessed via Scene Controls. Create Identities and Overlays usable by the GM on 
 
 The Global Gallery has a Token Manager which can be opened using the button in the top right of the window. This shows all tokens in the current scene, their Visage Identity and a count of any Overlays applied. You can filter the list by typing in the search bar or clicking "Active Visages Only".
 
-![Visage Global Library showing the Token Manager open](https://github.com/Filroden/visage/blob/main/images/global_library_token_manager.png)
+![Visage Global Library showing the Token Manager open](https://raw.githubusercontent.com/wiki/Filroden/visage/images/global_library_token_manager.png)
 
 Each token card has two buttons:
 
@@ -25,7 +25,7 @@ Each token card has two buttons:
 
 If you click the token card it will reveal a detailed view of the token's active stack and show available Local Visages which can be applied to the token (just like using [[The Visage Selector HUD]]).
 
-![Visage Global Library showing the token's detailed view](https://github.com/Filroden/visage/blob/main/images/global_library_token_inspector.png)
+![Visage Global Library showing the token's detailed view](https://raw.githubusercontent.com/wiki/Filroden/visage/images/global_library_token_inspector.png)
 
 ## Browsing & Filtering
 
@@ -65,7 +65,7 @@ Each Visage Card contains actions. The first three (apply, edit and mode) are al
 
 #### Visage Card Context Menu
 
-![Visage Library popup context menu](https://github.com/Filroden/visage/blob/main/images/visage_card_more_actions.png)
+![Visage Library popup context menu](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_card_more_actions.png)
 
 - **Apply as {Identity/Overlay}:** Apply the Visage as an Identity (if it is setup as an Overlay) and as an Overlay (if setup as an Identity).
 - **Duplicate**: Create a copy of an existing Visage.

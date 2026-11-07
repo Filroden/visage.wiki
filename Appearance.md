@@ -1,10 +1,10 @@
 The **Token Appearance** layer controls the standard token properties. Select it in the Layers list of [[The Visage Editor]] to see its settings.
 
-![Visage Local Editor Token Appearance settings](https://github.com/Filroden/visage/blob/main/images/local_editor_appearance.png)
+![Visage Local Editor Token Appearance settings](https://raw.githubusercontent.com/wiki/Filroden/visage/images/local_editor_appearance.png)
 
 Tick the checkbox next to a setting to make the Visage change it. Anything left unticked is inherited from the token (and from any other Visages applied to it), which is what lets you stack Visages on top of each other.
 
-The settings are grouped into four sections. Each section can be collapsed; while it is collapsed, its heading shows how many properties it changes and lists their values. The **Identity**, **Size & Fit** and **Presentation** sections each have a copy button (fill the section from a token) and a clear button (untick the whole section) in their heading. The same two buttons in the panel's header copy or clear all of Token Appearance. See [[The Visage Editor]] for how copying chooses its token.
+The settings are grouped into four sections. Each section can be collapsed; while it is collapsed, its heading shows how many properties it changes and lists their values. The **Identity**, **Size & Fit** and **Presentation** sections each have a copy button (fill the section from a token) and a clear button (untick the whole section) in their heading. The same two buttons in the panel's header copy or clear all of Token Appearance. See [[The Visage Editor]] for how copying chooses its token. When the *Tokenizer 2* module is active, GMs also have a **Make in Tokenizer 2** button at the start of the **Identity** heading (see below).
 
 ## Identity
 
@@ -12,6 +12,8 @@ The settings are grouped into four sections. Each section can be collapsed; whil
 - **Image:** The file path to the token artwork. This supports static images (`.png`, `.webp`), video files (`.webm`, `.mp4`) and **wildcards** (see [[Advanced Features]]). Use the file picker button to browse for a file.
 - **Dylan's Animated Tokens:** Only shown when the *Dylan's Animated Tokens* module is active. Sets the image up as a sprite sheet. See [[System & Module Compatibility Notes]].
 - **Actor Portrait:** The file path to the artwork shown on the actor's sheet.
+
+> **Tip:** With the *Tokenizer 2* module active, GMs can click **Make in Tokenizer 2** in the Identity heading to make a new token image and portrait. When you save and close Tokenizer 2, the saved images fill in **Image** and **Actor Portrait**, and a Dynamic Ring or oversized design updates the ring and Scale to match. See [[System & Module Compatibility Notes]].
 
 ## Size & Fit
 

@@ -16,7 +16,7 @@
 
 ## Step-by-Step Guide
 
-![Tutorial 3 Visage settings](https://github.com/Filroden/visage/blob/main/images/tutorial_03_01.png)
+![Tutorial 3 Visage settings](https://raw.githubusercontent.com/wiki/Filroden/visage/images/tutorial_03_01.png)
 
 ### Phase 1: Setting up the Light Source
 

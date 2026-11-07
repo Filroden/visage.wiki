@@ -1,6 +1,6 @@
 Automation tells Visage to watch the game and apply or remove the Visage by itself. To set it up, switch the **View** in the header of [[The Visage Editor]] to **Automation**.
 
-![Visage Global Editor Automation view](https://github.com/Filroden/visage/blob/main/images/global_editor_automation.png)
+![Visage Global Editor Automation view](https://raw.githubusercontent.com/wiki/Filroden/visage/images/global_editor_automation.png)
 
 ## How a Rule Works
 
