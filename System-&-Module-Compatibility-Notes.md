@@ -7,7 +7,7 @@ Systems:
 Modules:
 
 - Baileywiki's Mass Edit and Scenescapes
-- Dylan's Automated Tokens
+- Dylan's Animated Tokens
 - Lighting and Vision for RMU
 - Token Magic FX (TMFX)
 - Tokenizer 2
