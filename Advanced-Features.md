@@ -198,6 +198,10 @@ An array of objects representing attached Sequencer, Audio, Macro, or TokenMagic
 | `delay` | Number | Start delay in seconds (can be negative). |
 | `path` | String | File path or Sequencer Database key (Visual/Audio only). |
 | `scale` | Number | Visual scale multiplier. |
+| `sizeMode` | String | `"scale"` (the default) or `"radius"` (Visual only). |
+| `radius` | Number | The radius in scene units, measured from the token's centre, when `sizeMode` is `"radius"`. Used when `radiusPath` can't be read. |
+| `radiusPath` | String | Optional path to the radius: `@effect.<path>` (the active effect that triggered the automation) or `@actor.<path>`. |
+| `fitArt` | Boolean | When `sizeMode` is `"radius"`, whether the art is measured and scaled so its edge sits on the radius (default `true`). |
 | `opacity` | Number | Visual opacity or Audio volume (`0.0` to `1.0`). |
 | `zOrder` | String | `"above"` or `"below"` the token (Visual only). |
 | `loop` | Boolean | Whether the effect loops indefinitely. |

@@ -28,7 +28,7 @@ Checks data stored on the actor (like hit points, armour class or name). The sen
 
 - **Actor Data Path:** The path to the data (for example `system.attributes.hp.value`). Click the button next to the field to open the **Attribute Picker**.
 - **Read as:** Whether the data is **a number**, **text** or **true or false**. The rest of the sentence changes to match.
-  - **Numbers** are compared with **at or below**, **below**, **equal to**, **not equal to**, **above** or **at or above**. A number can be compared **(as a value)** or as a **percent** of a maximum. In percent mode, the sentence adds *"of [maximum path]"*: type the path of the maximum (for example `system.attributes.hp.max`) or leave it empty and Visage will find the maximum automatically.
+  - **Numbers** are compared with **at or below**, **below**, **equal to**, **not equal to**, **above** or **at or above**. A number stored as text (such as `"15"`) counts as a number; empty text and true or false don't. A number can be compared **(as a value)** or as a **percent** of a maximum. In percent mode, the sentence adds *"of [maximum path]"*: type the path of the maximum (for example `system.attributes.hp.max`) or leave it empty and Visage will find the maximum automatically.
   - **Text** is compared with **is**, **is not** or **contains**.
   - **True or false** is compared with **true** or **false**.
 
@@ -45,6 +45,8 @@ Checks the status effects and Active Effects on the token. The sentence reads: *
 - **Status Effect ID:** A list of your game system's status effects (like *Prone* or *Invisible*). It also includes any Active Effects on the token currently selected on the canvas.
 - **Or Name of Active Effect:** If the effect you want is not in the list, leave the list on *Custom or None* and type the effect's exact name here.
 - **Trigger State:** **applied** (the rule is true while the token has the effect) or **not applied** (the rule is true while it does not).
+
+> **Tip:** A visual effect sized by a radius can read its radius from the effect that triggers the Visage, using an `@effect.` path. The first enabled **applied** Effect condition that matches the token's effects supplies them. See [[Effects]].
 
 ### Event Conditions
 

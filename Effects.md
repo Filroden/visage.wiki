@@ -51,17 +51,19 @@ See [[System & Module Compatibility Notes]] for more information.
 **Source** (both types):
 
 - **Label:** A name for the effect, to help you identify it in the Layers list.
-- **File Path:** The file to play. Use the file picker to choose a file, or the Sequencer Database button to browse the Sequencer library and copy a database key. You can use partial keys, and Visage will randomly pick any effect that matches.
+- **File Path:** The file to play. Use the file picker to choose a file, or the Sequencer Database button to browse the Sequencer library and copy a database key. You can use partial keys, and Visage will randomly pick any effect that matches. (An effect sized by a radius picks one file for each token and keeps it: see [Effects Sized by a Radius](#effects-sized-by-a-radius).)
 - **Start Delay (s):** How long before (negative) or after (positive) the token's appearance change the effect starts, in seconds.
 
 **Placement** (visual effects):
 
 - **Layer Priority:** Whether the effect is drawn **Above Token** or **Below Token**.
-- **Scale (%):** The size of the effect relative to the token.
+- **Size:** Choose **Scale** or **Radius**.
+  - **Scale (%):** The size of the effect relative to the token.
+  - **Radius:** The effect is sized by a distance on the scene instead, for auras and other areas. See [Effects Sized by a Radius](#effects-sized-by-a-radius).
 - **Rotation (°):** A fixed rotation in degrees, or tick **Randomize** for a random rotation.
 - **Bind Rotation:** Whether the effect rotates with the token. On by default.
 - **Offset X / Offset Y:** Moves the effect, in token units (a value of `1` moves it by the token's full width or height). Both accept any number typed into their box.
-- **Bind to Sprite:** Whether the effect follows the token's image or stays attached to the token's position on the grid. On by default.
+- **Bind to Sprite:** Whether the effect follows the token's image or stays attached to the token's position on the grid. On by default. (Not offered for an effect sized by a radius, which always stays centred on the token's position.)
 
 **Look** (visual effects):
 
@@ -81,6 +83,48 @@ See [[System & Module Compatibility Notes]] for more information.
 
 - **Volume:** The volume of the sound, relative to your own volume settings.
 - **Fade In / Fade Out (ms):** How quickly the sound fades in or out, in milliseconds. Set it to 0 for no fading.
+
+## Effects Sized by a Radius
+
+A visual effect sized by a **Radius** covers a circle of that radius on the scene, measured from the centre of the token, whatever the token's size or image scale. This is ideal for auras, and especially for auras whose size comes from the game itself (for example, a spell whose radius depends on its level).
+
+When you set **Size** to **Radius**, the Placement section shows:
+
+- **Radius:** A radius in the scene's units (for example feet or metres, as set in the scene's grid settings).
+- **Read from:** An optional path to a number in the game's data, which is used instead of the typed radius. While a path is entered, the radius above is labelled *(fallback value)*: it is only used when the path can't be read. Click the button next to the field to open the **Attribute Picker**.
+  - `@effect.` paths (for example `@effect.flags.world.aura.radius`) read from the active effect that triggered the Visage. The Visage needs an [[Automation]] rule with an **Effect** condition for this: it is that condition's effect that the path is read from.
+  - `@actor.` paths (for example `@actor.system.aura.radius`) read from the token's actor.
+- **Reads as:** A line under the path showing what it reads as on the token selected on the canvas (or, without one, the Visage's own actor), and which effect the value came from. When the path can't be read, it says why (for example the Visage has no Effect condition, the token has no matching effect, or the value isn't a number) and what happens instead.
+- **Fit the art to the radius:** On by default. See [Fitting the Art](#fitting-the-art) below.
+
+How the radius is worked out:
+
+- **The path comes first.** If it gives a number, that number is used. A number stored as text (such as `"15"`) counts.
+- **Otherwise the typed radius is used.**
+- **With neither, the effect isn't played.** Both fields are outlined, a warning shows under them, and the effect's row in the Layers list shows a warning icon. Visage never guesses a size, because an aura drawn at the wrong size looks real and would mislead your players.
+- **Several matching effects:** If the Visage's condition matches more than one effect on the token, the largest radius is used. When that effect ends, the next largest takes over.
+- **Changing values:** Visage checks the value whenever the token's effects change, and redraws the effect at its new size.
+
+> **Note:** The radius is in the same units as the scene. The preview has no scene, so it assumes 5 units per square and draws a dashed ring at the radius, so you can compare the art with it.
+
+### Fitting the Art
+
+Sequencer sizes an effect by its whole frame, but most effect art doesn't reach the edge of its frame. A glowing ring, for example, may be drawn at only half the frame's width. With **Fit the art to the radius** on, Visage measures where the art actually ends when the Visage is applied, and scales the effect so that edge sits on the radius. Faint haze and the odd stray speck beyond the edge are ignored.
+
+- The line under the setting shows how far the art reaches (for example "The art reaches 62% of the way to its frame's edge"). The refresh button measures the art again, if you have replaced the file since.
+- **Art with a clearly defined edge works best.** Art with a wide, soft glow is fitted to the outside of its glow, so its bright part can sit a little inside the radius.
+- Turn the setting off for art that is drawn right up to the edge of its frame.
+- **Database paths that name several files:** each token is given one of the files and keeps it, even when the effect is redrawn or the Visage is removed and applied again. Different tokens can get different files. The preview shows the file the selected token would get.
+- **File patterns** (such as `folder/aura-*.webm`) are picked by Sequencer itself, so their art can't be measured. The frame's edge sits on the radius instead.
+
+### The Attribute Picker for Radius Paths
+
+When you open the Attribute Picker from **Read from**, it lists only numbers, and lets you choose where to browse:
+
+- **Triggering effect:** Choose an effect on the sample token from the list. Effects that match the Visage's Effect condition come first. The path you pick is read from whichever effect triggers the Visage, not only the one you browsed.
+- **Actor:** The actor's own data.
+
+Picking a value fills in the full path, with its `@effect.` or `@actor.` prefix.
 
 ## TokenMagic Filters
 
