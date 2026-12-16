@@ -42,7 +42,7 @@ To help you identify forms at a glance, tiles display **Chips** and **Badges** a
 To the side of the image are additional icons, which show additional data changes:
 
 - **Portrait**: If the Visage also changes the actor sheet portrait it will show a photo icon against a gold badge. Hovering over the icon will show the image.
-- **Effects**: If the Visage has visual or audio effects, or has a light source configured, it will show a wand icon against a light blue badge. If you hover over the badge you will see a tooltip showing the effects.
+- **Effects**: If the Visage has visual or audio effects, switches a light source on, or switches the token's ring or light off, it will show a wand icon against a light blue badge. If you hover over the badge you will see a tooltip showing the effects.
 - **Automation:** If the Visage has automation conditions attached, it will show a power icon. This icon is green if the automation is currently active and grey if it is disabled.
 - **Rotation Lock**: If the token image has its rotation set.
 - **Random Image:** If your image includes wildcards an icon will show in the bottom left corner. Applying this Visage again will choose a random image matching your wildcard settings.

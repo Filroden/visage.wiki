@@ -57,6 +57,8 @@ Still inside the *Visage Editor*:
 
    > **Tip**: Leave all other appearance settings blank so your token inherits them from the base token. This is a powerful feature of Visage and is how you can later stack Visages on top of each other.
 
+   > **Tip**: Does your token use a *Dynamic Ring*? A Visage inherits the token's ring unless you tell it otherwise, and if the ring has a *Subject Texture Override*, Foundry shows that texture inside the ring instead of your new image. Select *Dynamic Ring* in the Layers list and choose *Off* to remove the ring while the wolf form is applied, or *On* to give the wolf its own ring. The ring is drawn at the image's scale, so changing *Scale* also changes the ring's size. See [[Effects]].
+
 3. **Save the Visage:** As soon as you make any change to settings inside the *Visage Editor* the *Save Local Layer* button in the bottom corner will light up to tell you that you have unsaved changes. Click the button to save the Visage. This will close the *Visage Editor*.
 
 You can now see your new *Visage* in the *Visage Library* and in the *Selector HUD*.

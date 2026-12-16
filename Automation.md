@@ -40,13 +40,26 @@ The Attribute Picker shows a searchable list of the data stored on the actor, so
 
 ### Effect Conditions
 
-Checks the status effects and Active Effects on the token. The sentence reads: *[status] or [effect name] is [applied / not applied]*.
+Checks the status effects on the token (Visage's name for Foundry's "Active Effects", which include statuses such as Prone as well as effects from spells and items). The sentence reads: *[status] or [effect name] is [applied / not applied]*.
 
-- **Status Effect ID:** A list of your game system's status effects (like *Prone* or *Invisible*). It also includes any Active Effects on the token currently selected on the canvas.
+- **Status Effect ID:** A list of your game system's status effects (like *Prone* or *Invisible*). It also includes the status effects on the actor of the token selected on the canvas (or, with no token selected, a local Visage's own actor), so a global Visage can use them too. A status the condition already uses always stays in the list, even after its effect ends.
 - **Or Name of Active Effect:** If the effect you want is not in the list, leave the list on *Custom or None* and type the effect's exact name here.
 - **Trigger State:** **applied** (the rule is true while the token has the effect) or **not applied** (the rule is true while it does not).
 
-> **Tip:** A visual effect sized by a radius can read its radius from the effect that triggers the Visage, using an `@effect.` path. The first enabled **applied** Effect condition that matches the token's effects supplies them. See [[Effects]].
+#### Testing a Value on the Status Effect
+
+An Effect condition set to **applied** can also test a value stored on the status effect it matches, for example *"Blessed is applied, where the status effect's `flags.world.level` read as a number is at or above 3"*.
+
+> **Note:** Not all game systems have values on their status effects. The Attribute Picker shows what yours do.
+
+- **Add a test:** Click **Add a test on the status effect** at the end of the condition's sentence. The test reads like an [Attribute Condition](#attribute-conditions): a data path, what to read it as, a comparison and a value (a number can also be compared as a percent of a maximum).
+- **The path is inside the status effect** (for example `flags.world.level` or `system.level`), with no prefix. Click the button next to the field to open the **Attribute Picker**, which lists the values on the status effects of the selected token's actor (or the Visage's own actor), with the ones this condition matches first. The path is read from whichever status effect matches the condition, not only the one you browsed.
+- **When it's met:** The condition is met while at least one matching status effect passes the test. A status the token has without an effect behind it (rare, but some systems do this) has nothing to read, so it doesn't meet a condition with a test.
+- **Remove the test:** Click the **✕** at the end of the test.
+
+> **Note:** A test only makes sense for **applied**, so it's hidden while the condition is set to **not applied**. It isn't lost: switch back to **applied** and it reappears.
+
+> **Tip:** A visual effect sized by a radius can read its radius from the effect that triggers the Visage, using an `@effect.` path. The first enabled **applied** Effect condition that matches the token's effects supplies them (with a test, only the matching effects that pass it). While the Visage stays applied, a change to that value resizes the effect where it is. See [[Effects]].
 
 ### Event Conditions
 

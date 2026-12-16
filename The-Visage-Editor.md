@@ -46,7 +46,8 @@ The Layers list shows everything the Visage contains, in the order it is drawn o
 Click a layer to see its settings in the right-hand panel. Each layer shows a short summary under its name (for example the radii of the light, or how many Token Appearance properties are changed).
 
 - **Adding layers:** Click the **+** button at the top of the list and choose **Visual effect**, **Audio effect**, **TokenMagic filter** or **Macro**. Visual effects need the *Sequencer* module, and filters need the *Token Magic FX* module. You can also drag a macro from Foundry's sidebar and drop it anywhere on the editor.
-- **Switching layers on and off:** Click the eye on a layer to switch it on or off. The Dynamic Ring and Light Source are always in the list and start switched off; switch them on to use them. Every switched-off layer keeps its settings and is saved with the Visage, but has no effect until you switch it on again. This lets you keep variations of an effect ready without deleting them.
+- **Switching effects on and off:** Click the eye on an effect to switch it on or off. A switched-off effect keeps its settings and is saved with the Visage, but has no effect until you switch it on again. This lets you keep variations of an effect ready without deleting them.
+- **The Dynamic Ring and Light Source:** These are always in the list and have no eye. In their settings, choose what the Visage does to the token's ring or light: **Inherit** (the default: leave it as the token, or a Visage beneath this one, has it), **On** (replace it with these settings) or **Off** (remove it, with all its settings). Their row says *Inherited*, *Off*, or for the light its radii. The settings are kept whichever you choose. See [[Effects]].
 - **Reordering:** Drag effects to change their order within their group. To move a visual effect between Above Token and Below Token, change its **Layer Priority** setting.
 - **Timeline:** The **Timeline** button at the top of the list opens the Effect Timeline, where you can drag the start time of each effect. See [[Effects]].
 
@@ -54,7 +55,8 @@ Click a layer to see its settings in the right-hand panel. Each layer shows a sh
 
 The stage shows an approximation of how your token will look with this Visage applied, including its ring, light and visual effects. If the Visage does not set an image, the stage shows the Visage icon instead, so you can still see the effect of scale, size or opacity changes.
 
-- **Pan and zoom:** Drag the stage to pan and scroll to zoom. The buttons that appear when you hover over the stage let you zoom in and out, reset the view, show a grid (showing the token's size in grid units) and replay the effects.
+- **Pan and zoom:** Drag the stage to pan and scroll to zoom. The buttons that appear when you hover over the stage let you zoom in and out, reset the view, show a grid (showing the token's size in grid units) and **Replay and re-pick**.
+- **Picks from several files:** Anything that picks from several files (a wildcard image, portrait or ring subject, a Sequencer database path or a file pattern) keeps its pick while you edit, so the preview doesn't change every time you change a setting. **Replay and re-pick** plays the effects and sounds again and picks again for all of them.
 - **Applied values:** A small panel in the bottom-left corner of the stage lists the values that cannot be seen in the preview: scale, XYZ dimensions, rotation lock, wildcard, disposition and mirroring (one row for each axis). Values the Visage does not change are faded.
 
 ## The Settings Panel
@@ -65,8 +67,8 @@ The right-hand panel shows the settings of the selected layer. In every layer, s
 - **Copy from token:** Token Appearance, the Dynamic Ring and the Light Source each have a copy button in their header, and each Token Appearance section has one in its heading. It fills that layer or section with the token's settings as it looks right now (including any Visages already applied to it).
   - In the Local Visage Editor it copies from the Visage's own token.
   - In the Global Visage Editor it copies from the token selected on the canvas, so it is only available while exactly one token is selected. You can change your selection between copies to take each section from a different token.
-  - Copying the ring or light does not switch it on.
-- **Clear:** Next to each copy button is a clear button. It unticks every setting in that section (or in all of Token Appearance), or resets the Dynamic Ring or Light Source and switches it off.
+  - Copying the ring or light doesn't change whether the Visage inherits it, switches it on or switches it off.
+- **Clear:** Next to each copy button is a clear button. It unticks every setting in that section (or in all of Token Appearance), or resets the Dynamic Ring or Light Source and sets it back to **Inherit**.
 - **Make in Tokenizer 2:** When the *Tokenizer 2* module is active, GMs have an extra button at the start of the Identity heading. It opens Tokenizer 2 and fills the Visage with the images you save there. The editor can't be saved or closed until Tokenizer 2 is closed. See [[System & Module Compatibility Notes]].
 
 > **Tip:** New Visages start with nothing ticked, so they only change what you choose. This keeps them working as the token changes: a Visage that sets only a new image will still use the token's current size, ring and light. Use the copy buttons when you do want to start from the token's current look.
@@ -75,7 +77,7 @@ The right-hand panel shows the settings of the selected layer. In every layer, s
 
 - **Category:** Groups Visages in the Library (for example "Dispositions", "Outfits" or "Conditions"). Type anything, or pick an existing category from the list that appears as you type.
 - **Tags:** Searchable keywords that help you find the Visage later (for example "Beast", "Fire" or "Illusion"). Press Enter or a comma to finish a tag and start the next one. Existing tags are suggested as you type.
-- **Reset All Settings:** Clears every Token Appearance setting, switches off and resets the Dynamic Ring and Light Source, and removes every effect. The label, category, tags, sharing, mode and automation are kept. You are asked to confirm first, and nothing is saved until you press Save.
+- **Reset All Settings:** Clears every Token Appearance setting, resets the Dynamic Ring and Light Source and sets them back to **Inherit**, and removes every effect. The label, category, tags, sharing, mode and automation are kept. You are asked to confirm first, and nothing is saved until you press Save.
 - **Save:** Saves the Visage and closes the editor. The button lights up as soon as you have unsaved changes.
 
 ## Further Reading

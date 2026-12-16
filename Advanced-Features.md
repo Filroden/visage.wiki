@@ -19,10 +19,12 @@ Instead of selecting a specific file (e.g., `cultist_01.png`), you can use speci
 
 1. Open the **Editor** for a Visage.
 2. In the **Image** field (in the *Identity* section of *Token Appearance*), manually type your wildcard path or use the filepicker to select one that closely matches what you want and then edit it in the field.
-3. The **Live Preview** will immediately select a random image to show you it is working.
-4. **Save.** Now, every time you apply this Visage to a token, Visage will roll on the wildcard table and pick a new image.
+3. The **Live Preview** will immediately select a random image to show you it is working. It keeps that image while you edit; click **Replay and re-pick** on the stage to see another.
+4. **Save.** Now, every time you apply this Visage to a token, Visage will roll on the wildcard table and pick a new image. The token keeps it until the Visage is applied again.
 
-*Note: Visage also supports S3 bucket wildcards if you host your assets externally.*
+Wildcards also work in the **Actor Portrait** and in the Dynamic Ring's **Subject Texture Override**.
+
+> **Note:** Visage also supports S3 bucket wildcards if you host your assets externally.
 
 ## 2. Animated Tokens (Video)
 
@@ -50,6 +52,8 @@ Visage exposes a robust API for macro writers and system developers. You can use
 
 You can access the API via `game.modules.get("visage").api` or simply `Visage`.
 
+> **Note:** Every change to a token's Visages is written by the active GM's client. When a player (or another GM) calls the API, the change is sent to the active GM, who checks it and writes it, so `await` each call before relying on its result. If no GM is connected, the player's client writes the change itself; if the GM doesn't reply within 5 seconds, it does the same.
+
 ### The Main API
 
 #### `apply(token, visageId, [options])`
@@ -60,7 +64,7 @@ Adds a Visage (Identity or Overlay) to the token's active stack.
 * **visageId**: `string` - The UUID of the item to apply.
 * **options**: Object containing modification flags:
   * `switchIdentity` (boolean): If `true`, forces this item to act as an **Identity** (swaps base texture). If `false`, forces **Overlay** (stacks on top). *Default: Auto-detected from item's `mode`.*
-  * `clearStack` (boolean): If `true`, removes all existing layers before applying. *Default: `false`.*
+  * `clearStack` (boolean): If `true`, removes all existing layers before applying. *Default: `false`.* For a player, this is refused while the token has Visages the GM has hidden from them.
 * **Returns**: `Promise<boolean>`
 
 #### `remove(token, visageId)`
