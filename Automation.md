@@ -43,7 +43,7 @@ The Attribute Picker shows a searchable list of the data stored on the actor, so
 Checks the status effects on the token (Visage's name for Foundry's "Active Effects", which include statuses such as Prone as well as effects from spells and items). The sentence reads: *[status] or [effect name] is [applied / not applied]*.
 
 - **Status Effect ID:** A list of your game system's status effects (like *Prone* or *Invisible*). It also includes the status effects on the actor of the token selected on the canvas (or, with no token selected, a local Visage's own actor), so a global Visage can use them too. A status the condition already uses always stays in the list, even after its effect ends.
-- **Or Name of Active Effect:** If the effect you want is not in the list, leave the list on *Custom or None* and type the effect's exact name here.
+- **Or Name of Status Effect:** If the effect you want is not in the list, leave the list on *Custom or None* and type the effect's exact name here.
 - **Trigger State:** **applied** (the rule is true while the token has the effect) or **not applied** (the rule is true while it does not).
 
 #### Testing a Value on the Status Effect
