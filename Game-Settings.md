@@ -13,6 +13,10 @@ Currently the module includes the following Visage packs:
 - **Dispositions:** Friendly, neutral, hostile and secret.
 - **Rotation Lock:** Lock on or off.
 
+## Players Can Set Audiences
+
+On by default. Lets players give an overlay on a token they own an audience, so it is shown to only some tokens or to everyone except some. Turn it off to keep audiences for the GM only: players' **Show to** buttons are then disabled and say why. A Visage's own region audience (set in the Editor) applies whoever applies the Visage. See [[Audiences]].
+
 ## Calendar Configuration
 
 If your world uses a custom calendar, you can define the fundamental passage of time here to ensure time-based Visage automations calculate correctly.

@@ -9,16 +9,20 @@ The Visage Editor is themed gold when you are editing a Local Visage and blue wh
 The Visage Editor has four areas:
 
 - **The header** across the top, for the Visage's label, view, sharing and mode.
-- **The workstation** in the middle, made of three panels:
-  - the **Layers** list on the left, showing everything the Visage contains,
-  - the **live preview stage** in the centre,
-  - the **settings** of the selected layer on the right.
+- **The workstation** in the middle.
+  - In the **Design** view it has three panels:
+    - the **Layers** list on the left, showing everything the Visage contains,
+    - the **live preview stage** in the centre,
+    - the **settings** of the selected layer on the right.
+
+  - The **Automation** view shows the automation rules beside the stage.
+  - The **Audience** view fills the workstation with the audience settings.
 - **The footer** along the bottom, for the category, tags, reset and save buttons.
 
 ## The Header
 
 - **Label:** The name of the Visage (for example "Wolf Form" or "Invisibility"). It helps you find the Visage in the Visage Library and the Selector HUD; it is not applied to the token. New Visages are called "New Visage" until you rename them.
-- **View:** Switches the workstation between **Design** (building how the Visage looks) and **Automation** (setting up when it applies itself). See [[Automation]].
+- **View:** Switches the workstation between **Design** (building how the Visage looks), **Automation** (setting up when it applies itself, see [[Automation]]) and **Audience** (who sees it, see [The Audience View](#the-audience-view)). Audience is greyed out for an Identity, because identities are seen by everyone; hover over it to see why.
 - **Sharing:**
   - In the Global Visage Editor you can make the Visage **Private** (the default) or **Public**. Public Global Visages appear in players' Selector HUDs, so they can apply them to their own tokens.
   - In the Local Visage Editor, GMs can set the Visage to **Visible**, **Locked** or **Hidden**.
@@ -80,8 +84,25 @@ The right-hand panel shows the settings of the selected layer. In every layer, s
 - **Reset All Settings:** Clears every Token Appearance setting, resets the Dynamic Ring and Light Source and sets them back to **Inherit**, and removes every effect. The label, category, tags, sharing, mode and automation are kept. You are asked to confirm first, and nothing is saved until you press Save.
 - **Save:** Saves the Visage and closes the editor. The button lights up as soon as you have unsaved changes.
 
+## The Audience View
+
+![The Editor's Audience view](https://raw.githubusercontent.com/wiki/Filroden/visage/images/audiences_editor.png)
+
+The **Audience** view sets who sees this Visage wherever it is applied. It is for overlays only. For what audiences are and how they work, see [[Audiences]].
+
+- **Everyone:** The default. When the Visage is applied, **Show to** in the Selector HUD or the Library can still limit who sees it.
+- **Tokens inside its region:** Only tokens inside a region attached to the token wearing the Visage see it. This is made for auras that the game system draws as a scene region.
+  - **Region name:** Type the region's name, or pick it from the suggestions (for a Local Visage, the regions attached to its own token; for a Global Visage, the regions on the current scene attached to any token). A region that isn't attached to a token, such as a trap drawn on the scene, can't be used. Leave it empty for any region attached to the token. The region doesn't need to exist yet.
+- **The heading and In words** describe the rule in a sentence, and update as you change it.
+- **What an audience can change:** Lists every kind of change this Visage makes. Changes an audience can show have a green tick. Changes it can't show (size, disposition, light, rotation lock, portrait and Token Magic FX filters) are marked *left out for everyone*: nobody gets them while the Visage has an audience. The list follows your unsaved changes, so you can see the effect of adding a light, say, before you save.
+
+Visage won't save a region audience on an Identity, or on a Visage that only changes things an audience can't show, and says why. The rule is kept while you edit, so switching **Mode** back to **Overlay** (or choosing **Everyone**) lets you save.
+
+> **Tip:** A region audience works well with an automation rule and an effect sized by a radius read from the status effect. See [[Tutorial 11]], example 4.
+
 ## Further Reading
 
 - **[[Appearance]]:** The Token Appearance settings (image, size, disposition and so on).
 - **[[Effects]]:** The Dynamic Ring, Light Source, visual and audio effects, TokenMagic filters, macros and the Timeline.
 - **[[Automation]]:** Rules that apply and remove the Visage automatically.
+- **[[Audiences]]:** Showing an overlay to only some tokens.

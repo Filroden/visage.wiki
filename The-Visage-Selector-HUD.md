@@ -1,59 +1,73 @@
-The **Visage Selector HUD** is the main tool for controlling your token's appearance during gameplay. It is designed to be lightweight and fast, allowing you to swap Identities or add/remove/hide Overlays without opening a configuration window and changing settings each time.
+The **Visage Selector HUD** is the main tool for controlling a token's appearance during play. It is designed to be lightweight and fast: swap Identities, add, hide or remove Overlays, and choose who sees them, all without opening a configuration window.
 
-To access the Visage Selector HUD, right-click any token you own on the canvas to open the standard Foundry Token HUD, then click the **Visage Icon**.
+To open it, right-click any token you own on the canvas to open Foundry's Token HUD, then click the **Visage Icon** (a domino mask).
 
 ![Visage icon on token HUD](https://raw.githubusercontent.com/wiki/Filroden/visage/images/local_library_token_control.png)
 
-The Selector HUD opens as a floating panel and positions itself next to the Token, either to its left or right depending on the space available. The HUD includes a **Pin toggle**, allowing you to switch it to a standard, resizable window.
+The Selector HUD opens as a floating panel beside the token, to its left or right depending on the space available, and above any window already open. It is never taller than the space left on screen. Clicking anywhere outside it closes it, so only one floating HUD is open at a time. The GM can also open any token's HUD from the [[The Visage Library|Library's]] Token Manager.
 
-## The Visage Selector HUD layout
+![Visage Selector HUD](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_selector_hud.png)
 
-![Visage Selector HUD](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_selector_layout.png)
+## The Header
 
-- **The Header:** This contains the Global Visage visibility toggle (to show/hide any Visages shared by the GM) and the Configure icon to open the Local Library for that token.
+- **The title** names the token.
+- **Open the library** (the book icon): opens the token's Local Library.
+- **Pin** (the pin icon): turns the floating panel into a standard, resizable window that stays open.
 
-  ![Visage Selector HUD Header](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_selector_header.png)
+## The Apply Tab
 
-- **Current Overlays layers:** Next, if any Overlays are active on the token, they are shown at the top. Each Overlay can be dismissed individually by clicking its Close icon (X), or all Overlays removed by clicking "Remove All Layers". Local Overlays are shown in 🟡 gold, and Global Overlays (applied by the GM) are shown in 🔵 blue. Overlays can be re-ordered by dragging and dropping them. You can also toggle an Overlay on/off. If any one-time effects are set up for the Overlay, they will replay if shown again.
-- **Local Identities:** Next is a grid of tiles which can be applied as Identities.
-- **Local Overlays:** Finally, there is a grid of tiles which can be applied as Overlays.
-- **Quick Visages:** If you have selected a **Quick Visage Image Directory** in the game settings, any images in that folder or its sub-folders that match the token's name will be shown in a simple grid below the Identities and Overlays. Clicking one of these images will create a new Local Identity and apply it to the token immediately.
+The **Apply** tab lists the Visages you can apply to this token.
+
+- **Search:** Filters the tiles by name and tag as you type.
+- **All / This actor's:** Shows every Visage this token can use (its own, and any Global Visages the GM has made public), or only its actor's own. Your choice is remembered.
+- **Apply as identity / Apply as overlay:** The tiles, grouped by mode. Click a tile to apply it straight away.
+- **Quick Visages:** If you have set a **Quick Visage Image Directory** in the game settings, any images in that folder or its sub-folders that match the token's name are shown below the tiles. Click one to create a new Local Identity from it and apply it at once. See [[Game Settings]].
 
   ![Visage Selector HUD in window mode showing the Quick Visage grid](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_selector_hud_quick_visages.png)
 
-### The Visage Tiles
+### Choosing Who Sees an Overlay
 
-Each tile is a live preview of what the token will look like if you apply it.
+An overlay can be shown to only some tokens, or to everyone except some. See [[Audiences]].
 
-- **Default Tile:** The first tile is always the **Default** form. Clicking this returns the token to its original (or prototype) appearance (stripping the active Identity but keeping any active Overlays).
-- **Live Preview:** The image shown is not just a thumbnail; it renders the actual token art, including any **Dynamic Ring** effects (Pulse, Wave, etc.) and video animations if you use a video file for the token image. It also shows the token at the selected opacity (against a chequerboard background to help see it is active).
+- **The "Show overlays to" bar** at the foot of the tab sets the audience for every overlay you apply while the HUD is open. Click its button to open **Show to**. The bar resets when the HUD closes. Identities, and Visages with their own region audience, ignore it.
+- **Right-click an overlay's tile** to open **Show to** for that Visage, with its own **Apply** button.
+- **Right-click an identity's tile** and Visage explains that identities are seen by everyone, and suggests an overlay instead.
 
-### Badges & Indicators
+![Show to](https://raw.githubusercontent.com/wiki/Filroden/visage/images/audiences_show_to.png)
 
-To help you identify forms at a glance, tiles display **Chips** and **Badges** around the border to indicate specific data changes.
+## The On This Token Tab
 
-**Chip** and **Badge** locations and descriptions:
+The **On this token** tab shows what the token is wearing. Its count says how many Visages are applied.
 
-- Top left corner: **Default** The top left tile is always the Default and shows a gold icon.
-- Top border: **Scale/Dimensions:** If a form changes the token's size (e.g., `2x2`) or scale (e.g., `150%`), a small chip will appear showing the new values. If the size is standard (`1x1`, `100%`), this chip is hidden to reduce clutter.
-- Top right corner: **Active Identity** A green icon is shown in the top right corner of the Identity currently applied to the token.
-- Bottom border: **Disposition:** If a disposition is set it will be shown here in the usual Foundry colours.
+![The On this token tab](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_selector_hud_stack.png)
 
-To the side of the image are additional icons, which show additional data changes:
+- **Overlays, highest priority first:** The top overlay is applied last, so it wins wherever two overlays change the same thing. For each overlay you can:
+  - **drag** it by its handle to change its priority;
+  - **show or hide** it with the eye, without removing it (any one-time effects play again when it is shown);
+  - **see and change who sees it:** an overlay with an audience shows a label under its name, such as *Seen by Aria* or *Hidden from Guard 2*. Hover over the label to see anything the audience leaves out; click it, or right-click the row, to change the audience;
+  - **remove** it with the close icon.
 
-- **Portrait**: If the Visage also changes the actor sheet portrait it will show a photo icon against a gold badge. Hovering over the icon will show the image.
-- **Effects**: If the Visage has visual or audio effects, switches a light source on, or switches the token's ring or light off, it will show a wand icon against a light blue badge. If you hover over the badge you will see a tooltip showing the effects.
-- **Automation:** If the Visage has automation conditions attached, it will show a power icon. This icon is green if the automation is currently active and grey if it is disabled.
-- **Rotation Lock**: If the token image has its rotation set.
-- **Random Image:** If your image includes wildcards an icon will show in the bottom left corner. Applying this Visage again will choose a random image matching your wildcard settings.
-- **Flip/Mirror:** If a Horizontal or Vertical flip has been applied, a purple icon will appear in the bottom right corner.
+  Local Overlays are gold and Global Overlays are blue. An overlay the GM has applied from a Hidden Visage shows a padlock: players can't move or remove it.
+- **Identity:** The identity applied, if any, with a button to remove it.
+- **The token's own look:** What the token looks like with no Visages, at the bottom of the stack.
+- **Remove all layers:** Removes every overlay.
 
-Most icons have a tooltip if hovered over them. The effects badge shows which effects will be applied for that Visage:
+To return the token to its original form, remove its identity and click **Remove all layers**.
 
-![Visage Selector HUD tile tooltip for effects](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_selector_hud_effects_tooltip.png)
+## The Visage Tiles
 
-## Restore Default Token
+Each tile is a live preview of the Visage: the token's art, its **Dynamic Ring** and any video, at the Visage's opacity (against a chequerboard background).
 
-If you want to reset the token to their "Original Form":
+- **The Default tile** (marked with stars) returns the token to its own look, removing its identity but keeping its overlays.
+- **The applied identity** is marked with a magenta tick.
+- **A stacked edge** means the Visage picks a random image (a wildcard) each time it is applied.
+- **The nameplate** across the foot of the art shows the token name the Visage sets, if it sets one.
+- **Icons in the corners:**
+  - **More changes** (a list with a tick): the Visage changes more than its art shows.
+  - **Region** (a grid): the Visage has its own region audience, so it is only seen inside its region.
+  - **Warning:** the Visage uses a module that isn't active (*Sequencer* or *Token Magic FX*).
+  - **Automation** (the power icon, bottom corner): the Visage has automation rules. It is filled green while automation is on. Click it to switch automation on or off.
 
-- Click the **Default Visage** (top left tile) and click the **Remove All Layers** button.
+**Hover over a tile's art** to see everything it changes, one line for each kind of change: image, portrait, ring, size and scale, disposition, light, effects, audience, automation and tags.
+
+![Visage Selector HUD tile tooltip](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_selector_hud_effects_tooltip.png)

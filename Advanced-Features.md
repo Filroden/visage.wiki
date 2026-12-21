@@ -65,6 +65,7 @@ Adds a Visage (Identity or Overlay) to the token's active stack.
 * **options**: Object containing modification flags:
   * `switchIdentity` (boolean): If `true`, forces this item to act as an **Identity** (swaps base texture). If `false`, forces **Overlay** (stacks on top). *Default: Auto-detected from item's `mode`.*
   * `clearStack` (boolean): If `true`, removes all existing layers before applying. *Default: `false`.* For a player, this is refused while the token has Visages the GM has hidden from them.
+  * `audience`: Who sees the overlay, in any of the forms `setAudience` takes (below). Left out, the Visage's own region audience is used if it has one; otherwise a Visage already applied keeps the audience it had, and a new one is seen by everyone. Only an overlay can have an audience. See [[Audiences]].
 * **Returns**: `Promise<boolean>`
 
 #### `remove(token, visageId)`
@@ -81,6 +82,36 @@ Clears the entire stack (Identities and Overlays) and restores the token to its 
 
 * **token**: `Token` object or ID.
 * **Returns**: `Promise<boolean>`
+
+#### `setAudience(token, visageId, audience)`
+
+Changes who sees an overlay already applied to the token, without applying it again. Only an overlay with something an audience can be shown can have an audience; showing a layer to everyone is always possible. A player can set audiences on tokens they own, unless the GM has turned off **Players can set audiences**.
+
+* **token**: `Token` object or ID.
+* **visageId**: `string` - The applied layer (the Visage's ID).
+* **audience**: One of:
+  * `null` or `"everyone"`: everyone;
+  * `{ only: tokens }`: only these tokens;
+  * `{ except: tokens }`: everyone except these tokens;
+  * `{ region: "name" }`: the tokens inside the region with that name (or ID) attached to the token wearing the overlay; `{ region: true }`: inside any region attached to it.
+
+  `tokens` is an array of token IDs, token documents or tokens on the canvas (all on the same scene as the token wearing the overlay), or `"targets"` for your targeted tokens.
+* **Returns**: `Promise<boolean>` - True if the overlay now has that audience.
+
+```javascript
+// Only the targeted tokens see the selected token's "Phantom" overlay
+await Visage.setAudience(token, "rx4wAmJiS8KLAGZ7", { only: "targets" });
+```
+
+#### `getAudience(token, visageId)`
+
+Returns who sees an applied layer: `{ kind: "only" | "except", tokens: [ids] }`, `{ kind: "region", region: name | null }`, or `null` when everyone sees it (or the token has no such layer).
+
+#### `isVisibleHere(token, visageId)`
+
+Whether this user's screen shows an applied layer right now, from the tokens they are looking through. See [[Audiences]] for who is looking.
+
+* **Returns**: `boolean`
 
 #### `isActive(token, visageId)`
 
@@ -106,6 +137,8 @@ Visage automatically broadcasts its state changes globally using standard Foundr
   * **Signature:** `Hooks.on("visageRemoved", (token, visageId) => { ... })`
 * **`visageReverted`**: Fires when a token's stack is completely cleared and restored to its default state.
   * **Signature:** `Hooks.on("visageReverted", (token) => { ... })`
+* **`visageViewChanged`**: Fires on one user's client when what that user sees of some tokens changes because of an audience (for example, they selected a different token, or their token walked into a region).
+  * **Signature:** `Hooks.on("visageViewChanged", (tokenDocuments) => { ... })`
 
 **Example Usage:**
 
@@ -135,6 +168,7 @@ When creating or manipulating Visage data directly via macros or the API, your p
 | `tags` | Array<String> | `[]` | Array of string tags for filtering. |
 | `mode` | String | `"identity"` | Must be `"identity"` or `"overlay"`. |
 | `public` | Boolean | `false` | If true, the Visage is visible in the player HUD. |
+| `audience` | Object | `null` | A region audience: `{ kind: "region", region: "name" }`, or `region: null` for any region attached to the token. Overlays only. See [[Audiences]]. |
 
 #### 2. Visual Changes (`changes` object)
 

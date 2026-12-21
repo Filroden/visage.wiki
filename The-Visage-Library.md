@@ -14,30 +14,30 @@ Accessed from the HUD, from an actor's sheet header or by right-clicking an acto
 
 Accessed via Scene Controls. Create Identities and Overlays usable by the GM on any token. Apply them to one or more selected tokens, or even **drag and drop** them onto tokens, to take immediate effect.
 
-The Global Gallery has a Token Manager which can be opened using the button in the top right of the window. This shows all tokens in the current scene, their Visage Identity and a count of any Overlays applied. You can filter the list by typing in the search bar or clicking "Active Visages Only".
+### The Token Manager
+
+The Global Library has a **Token Manager**, opened with the **Manage tokens** button at the top right. It lists every token on the current scene, with its thumbnail, its name and a line saying what it is wearing: its identity (or *Own look*), how many overlays it has, and how many of those have an audience (shown in magenta). Type in the search box to find a token, or tick **Active Visages only** to hide tokens wearing nothing.
 
 ![Visage Global Library showing the Token Manager open](https://raw.githubusercontent.com/wiki/Filroden/visage/images/global_library_token_manager.png)
 
-Each token card has two buttons:
+Each token's row has two buttons:
 
-- Open its Local Library
-- Ping the token on the canvas
-
-If you click the token card it will reveal a detailed view of the token's active stack and show available Local Visages which can be applied to the token (just like using [[The Visage Selector HUD]]).
-
-![Visage Global Library showing the token's detailed view](https://raw.githubusercontent.com/wiki/Filroden/visage/images/global_library_token_inspector.png)
+- **Ping this token** on the canvas.
+- **Open this token's selector:** opens the token's [[The Visage Selector HUD|Selector HUD]] beside the row, where you can apply, reorder, hide and remove its Visages and change who sees them. Pin it to keep it open.
 
 ## Browsing & Filtering
 
-The sidebar and top bar provides powerful tools to help you organise and find your assets:
+The sidebar and the filter bar along the top provide powerful tools to help you organise and find your assets:
 
-- **Search Bar:** Filters items by **Name** or **Tag**. This is a real-time filter that updates as you type.
+- **Search:** The box at the start of the filter bar filters items by **Name** or **Tag** as you type.
 - **Categories:** Click a category name (e.g., "Disguises", "Dispositions") to view only items in that group.
 - **Tags:** Tags appear as interactive pills on the cards and in the sidebar. Click a tag to filter by it. You can select multiple tags to refine your search (e.g., finding items tagged "Beast" and "Fire").
 - **Quick Filters:** There are three quick filters in the top bar:
   - Public Visages: This filter is only active in the Global Library and shows the GM which Global Visages they are sharing with players (Visages with sharing set to "Public")
   - Locked and Hidden Visages: This filter is only active in the Local Library if viewed by the GM. It shows the GM all Local Visages that have restrictions applied (set to "Locked" or "Hidden").
   - Automated Visages: This filter is always available to all users and shows any Visage where an automation is configured (whether they are enabled or not).
+
+**Narrow windows:** The Library works at any width. When there's no longer room for two columns of cards beside the sidebar (for example with the Token Manager open), the sidebar folds into a rail of icons: Library and Recycle Bin, New, **Categories** (a menu), Export and Import. Hover over an icon to see its name.
 
 How much you use Categories and Tags is up to you. If you only have a small library they are not needed, but they become more and more powerful the bigger the library becomes.
 
@@ -53,21 +53,27 @@ How much you use Categories and Tags is up to you. If you only have a small libr
 - When you import, the module detects how old your export file is. If there has been any changes to the data model, it will migrate it to the new format.
 - No Visage will be overwritten. The Import process detects if a Visage already exists with the same unique identifying number and will skip those.
 
+### Visage Cards
+
+Each card shows a live preview of the Visage, with the same marks as the tiles in the Selector HUD (the applied tick, the stacked edge of a random image, the nameplate, and the more changes, region, warning and automation icons). Hover over the art to see everything the Visage changes. See [[The Visage Selector HUD]].
+
+For the GM, the icon at the start of the card's actions shows its sharing: **Public** or **Private** in the Global Library, and **Visible**, **Locked** or **Hidden** in a Local Library.
+
 ### Visage Card Actions
 
-Each Visage Card contains actions. The first three (apply, edit and mode) are always visible. The other actions are inside a menu which is opened by clicking the third, "kebab", icon.
-
 - **Apply:** Apply works differently depending if you are in the Global or Local Library:
-  - In the Global library, you must first select one or more tokens on the canvas. Clicking the Apply (play) icon will apply that Visage to the selected token(s). You can also drag and drop the Visage card onto a token to apply it.
-  - In the Local library, clicking apply will apply it to its local token.
-- **Edit:** For existing Visages, click the **Pencil** icon on any Visage card to modify it. Note that changes to Visages update immediately for future applications, but do not retroactively change tokens that already have the Visage. If you want the changes to take effect you will need to apply it again.
-- **Mode:** You can quickly switch the Visage's mode (**Identity** or **Overlay**) without having to open the editor. Note that you can also apply the Visage in its opposite mode inside the Context Menu menu (see below).
+  - In the Global Library, you must first select one or more tokens on the canvas. Clicking the Apply (play) icon applies the Visage to the selected token(s). You can also drag and drop the Visage card onto a token to apply it.
+  - In a Local Library, clicking Apply applies it to its own token.
+- **Choosing who sees an overlay:** The **Show overlays to** bar at the foot of the Library sets the audience for every overlay you apply from the Library while it is open, and resets when it closes. To choose an audience for one Visage only, right-click its Apply button or its art: **Show to** opens with its own **Apply** button. Set the audience **before** applying and nobody else glimpses the overlay. With no tokens selected, Show to lists the scene's tokens, so you can set the bar first. See [[Audiences]].
+- **Edit:** Click the **Pencil** icon to open the Visage in the [[The Visage Editor|Editor]]. Changes to a Visage apply the next time it is applied, not to tokens already wearing it. Apply it again to update them.
+- **More actions:** The kebab icon opens a menu of further actions (see below).
 
 #### Visage Card Context Menu
 
 ![Visage Library popup context menu](https://raw.githubusercontent.com/wiki/Filroden/visage/images/visage_card_more_actions.png)
 
-- **Apply as {Identity/Overlay}:** Apply the Visage as an Identity (if it is setup as an Overlay) and as an Overlay (if setup as an Identity).
+- **Apply as {Identity/Overlay}:** Apply the Visage as an Identity (if it is set up as an Overlay) or as an Overlay (if set up as an Identity), without changing it.
+- **Make it an {overlay/identity}:** Switch the Visage's mode without opening the Editor.
 - **Duplicate**: Create a copy of an existing Visage.
 - **Copy Macro API:** Copy a formatted API command to your clipboard (complete with a human-readable comment), allowing you to trigger specific Visages from your own external scripts.
 
